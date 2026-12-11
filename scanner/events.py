@@ -67,8 +67,12 @@ def _as_list(v: Any) -> list[Any]:
         return []
     if isinstance(v, (list, tuple, set)):
         return list(v)
-    if isinstance(v, (np.ndarray, pd.Index, pd.Series)):
-        return list(np.ravel(np.asarray(v, dtype=object)))
+    if isinstance(v, (pd.Index, pd.Series)):
+        return v.tolist()
+    if isinstance(v, np.ndarray):
+        if np.issubdtype(v.dtype, np.datetime64):
+            return pd.DatetimeIndex(v.ravel()).tolist()
+        return list(np.ravel(v))
     return [v]
 
 

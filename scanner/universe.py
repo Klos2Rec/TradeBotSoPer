@@ -365,7 +365,7 @@ def constituents_from_text(html: str, index_key: str, suffix: str) -> pd.DataFra
 def read_html_tables(html: str) -> list[pd.DataFrame]:
     """pandas.read_html wrapper; [] when the page has no table."""
     try:
-        return pd.read_html(io.StringIO(html))
+        return pd.read_html(io.StringIO(html), flavor="lxml")
     except ValueError:  # "No tables found"
         return []
 
