@@ -40,7 +40,7 @@ CRITERIA_LABEL = {
 INDEX_LABEL = {
     "cac40": "CAC 40", "sbf120": "SBF 120", "dax40": "DAX 40", "eurostoxx50": "Euro Stoxx 50",
     "ftse100": "FTSE 100", "aex": "AEX", "sp500": "S&P 500", "nasdaq100": "Nasdaq 100",
-    "nikkei225": "Nikkei 225", "hangseng": "Hang Seng", "extra": "Hors indice",
+    "nikkei225": "Nikkei 225", "hangseng": "Hang Seng", "crypto": "Crypto", "extra": "Hors indice",
 }
 
 EVENT_EMOJI = {"earnings": "📢", "dividend": "💶", "split": "✂️", "other": "📅"}

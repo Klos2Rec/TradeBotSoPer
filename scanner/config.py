@@ -19,7 +19,8 @@ from typing import Any
 import yaml
 
 TIMEFRAMES = ("1d", "1wk")
-REGIONS = ("europe", "usa", "asia")
+REGIONS = ("europe", "usa", "asia", "crypto")
+CORE_REGIONS = ("europe", "usa", "asia")
 
 # Package directory -> repository root is its parent.
 PACKAGE_DIR = Path(__file__).resolve().parent
@@ -121,7 +122,7 @@ def validate_config(cfg: Any) -> list[str]:
 
     liq = cfg.get("liquidity_min_value")
     if isinstance(liq, dict):
-        for r in REGIONS:
+        for r in CORE_REGIONS:
             if r not in liq:
                 errors.append(f"'liquidity_min_value' : région '{r}' manquante.")
 

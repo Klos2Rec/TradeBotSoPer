@@ -68,7 +68,7 @@ def _fx_rate_to_eur(instrument: Instrument) -> float:
     for suffix, inferred in _SUFFIX_CURRENCY.items():
         if ticker.endswith(suffix):
             return FX_TO_EUR[inferred]
-    if instrument.region == "usa":
+    if instrument.region in ("usa", "crypto"):
         return FX_TO_EUR["USD"]
     return 1.0
 
@@ -193,7 +193,7 @@ def evaluate(
     if np.isfinite(value_avg):
         value_eur = value_avg * rate
         if timeframe == "1wk":
-            value_eur /= 5.0
+            value_eur /= 7.0 if instrument.region == "crypto" else 5.0
         liq_ok = bool(value_eur >= min_liq)
     else:
         liq_ok = False

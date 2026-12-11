@@ -3,6 +3,8 @@ name: Scanner d'actions
 on:
   schedule:
     # Heures en UTC :
+    # Crypto (clôture journalière UTC, 7j/7) : tous les jours 00:15 UTC (01h15/02h15 Paris)
+    - cron: '15 0 * * *'
     # Asie (clôture Tokyo/Hong Kong) : lun-ven 09:00 UTC (10h/11h Paris)
     - cron: '0 9 * * 1-5'
     # Europe (clôture Euronext/Xetra/LSE) : lun-ven 17:15 UTC (18h15/19h15 Paris)
@@ -23,6 +25,7 @@ on:
           - europe
           - usa
           - asia
+          - crypto
           - all
       timeframe:
         description: "Unité de temps"
@@ -85,6 +88,10 @@ jobs:
         run: |
           if [ "$EVENT_NAME" = "schedule" ]; then
             case "$SCHEDULE" in
+              "15 0 * * *")
+                REGION="crypto"
+                TIMEFRAME="1d"
+                ;;
               "0 9 * * 1-5")
                 REGION="asia"
                 TIMEFRAME="1d"

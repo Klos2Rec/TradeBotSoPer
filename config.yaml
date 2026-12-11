@@ -60,18 +60,30 @@ indices:
     label: Hang Seng
     wiki: https://en.wikipedia.org/wiki/Hang_Seng_Index
     suffix: .HK
+  crypto:
+    enabled: true
+    region: crypto
+    label: Crypto (BTC, ETH, XRP, SOL)
+    currency: USD
+    tickers:
+      - ticker: BTC-USD
+        name: Bitcoin
+      - ticker: ETH-USD
+        name: Ethereum
+      - ticker: XRP-USD
+        name: XRP
+      - ticker: SOL-USD
+        name: Solana
 extra_tickers:
   europe: []
-  usa:
-    - BTC-USD
-    - ETH-USD
-    - XRP-USD
-    - SOL-USD
+  usa: []
   asia: []
+  crypto: []
 market_index:
   europe: ^STOXX50E
   usa: ^GSPC
   asia: ^N225
+  crypto: BTC-USD
 universe_cache_days: 7
 data:
   history:
@@ -133,6 +145,7 @@ liquidity_min_value:
   europe: 2000000
   usa: 10000000
   asia: 2000000
+  crypto: 10000000
 earnings_warning_days: 5
 earnings_exclude: false
 patterns:

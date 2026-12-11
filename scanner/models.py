@@ -20,7 +20,7 @@ from typing import Any, Literal, Optional
 import pandas as pd
 
 Timeframe = Literal["1d", "1wk"]
-Region = Literal["europe", "usa", "asia"]
+Region = Literal["europe", "usa", "asia", "crypto"]
 
 
 @dataclass

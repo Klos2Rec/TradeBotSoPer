@@ -85,6 +85,8 @@ def setup_logging(verbose: bool = False) -> None:
 def guess_region(ticker: str) -> str:
     """Best-effort region from a Yahoo ticker suffix (for --tickers)."""
     t = ticker.upper()
+    if t.endswith(("-USD", "-EUR", "-USDT", "-BTC")):
+        return "crypto"
     if t.endswith((".T", ".HK", ".SS", ".SZ", ".KS", ".TW", ".SI", ".AX")):
         return "asia"
     if "." not in t or t.endswith((".TO", ".V")):

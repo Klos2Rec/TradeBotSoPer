@@ -53,7 +53,7 @@ SUFFIX_CURRENCY = {
     ".L": "GBp", ".SW": "CHF", ".CO": "DKK", ".ST": "SEK", ".OL": "NOK",
     ".T": "JPY", ".HK": "HKD",
 }
-REGION_CURRENCY = {"europe": "EUR", "usa": "USD", "asia": ""}
+REGION_CURRENCY = {"europe": "EUR", "usa": "USD", "asia": "", "crypto": "USD"}
 
 # Yahoo suffixes we recognise as "ticker already carries its exchange".
 KNOWN_SUFFIXES = tuple(sorted(SUFFIX_CURRENCY.keys(), key=len, reverse=True))
@@ -463,8 +463,27 @@ def _df_to_instruments(df: pd.DataFrame, index_key: str, icfg: dict) -> list[Ins
 # ------------------------------------------------------------ public API ----
 def get_index_constituents(index_key: str, cfg: dict, session: Optional[requests.Session] = None,
                            force: bool = False) -> list[Instrument]:
-    """Constituents of one index: fresh cache, else scrape, else stale cache, else []."""
+    """Constituents of one index: static list, or fresh cache, else scrape, else stale cache, else []."""
     icfg = (cfg.get("indices") or {}).get(index_key) or {}
+    static_tickers = icfg.get("tickers")
+    if isinstance(static_tickers, list) and static_tickers:
+        region = str(icfg.get("region", "") or "")
+        out: list[Instrument] = []
+        for item in static_tickers:
+            if isinstance(item, dict):
+                ticker = str(item.get("ticker", "")).strip()
+                name = str(item.get("name", "") or ticker)
+                cur = str(item.get("currency", "") or "")
+            else:
+                ticker = str(item).strip()
+                name, cur = ticker, ""
+            if not ticker:
+                continue
+            if not cur:
+                cur = index_currency(index_key, icfg, ticker)
+            out.append(Instrument(ticker=ticker, name=name, index=index_key, region=region, currency=cur))  # type: ignore[arg-type]
+        return out
+
     path = cache_path(cfg, index_key)
     max_age = float(cfg.get("universe_cache_days", 7))
     stale = read_cache(path) if path.exists() else None

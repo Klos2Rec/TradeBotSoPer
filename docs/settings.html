@@ -154,6 +154,7 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
             <option value="europe">Europe</option>
             <option value="usa">USA</option>
             <option value="asia">Asie</option>
+            <option value="crypto">🪙 Crypto</option>
             <option value="all">Toutes régions</option>
           </select>
         </div>
@@ -220,6 +221,10 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
       <div class="field">
         <label for="extra-asia">Asie</label>
         <input id="extra-asia" type="text" placeholder="ex. 7203.T, 0700.HK">
+      </div>
+      <div class="field">
+        <label for="extra-crypto">🪙 Crypto supplémentaires</label>
+        <input id="extra-crypto" type="text" placeholder="ex. ADA-USD, DOGE-USD, AVAX-USD">
       </div>
     </div>
   </section>
@@ -334,6 +339,10 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
           <label for="liq-asia">Liquidité min Asie (€/j)</label>
           <input id="liq-asia" type="number" min="0" step="100000">
         </div>
+        <div class="field">
+          <label for="liq-crypto">Liquidité min Crypto ($/j)</label>
+          <input id="liq-crypto" type="number" min="0" step="500000">
+        </div>
       </div>
     </div>
   </section>
@@ -388,7 +397,7 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
 <script>
 (function () {
   var STORAGE_KEY = "scanner_gh_auth_v1";
-  var REGION_LABELS = { europe: "🇪🇺 Europe", usa: "🇺🇸 USA", asia: "🌏 Asie" };
+  var REGION_LABELS = { europe: "🇪🇺 Europe", usa: "🇺🇸 USA", asia: "🌏 Asie", crypto: "🪙 Crypto" };
   var CRITERIA_LABELS = {
     trend_ma_order: ["Ordre des moyennes mobiles", "MM200 < MM50 < MM30"],
     rsi_range: ["Zone de RSI (14)", "Pullback dans la zone configurée"],
@@ -525,7 +534,7 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
     // Indices grouped by region
     var container = $("indices-container");
     container.innerHTML = "";
-    ["europe", "usa", "asia"].forEach(function (reg) {
+    ["europe", "usa", "asia", "crypto"].forEach(function (reg) {
       var keys = Object.keys(indices).filter(function (k) { return indices[k] && indices[k].region === reg; });
       if (!keys.length) return;
       var card = document.createElement("div");
@@ -561,6 +570,7 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
     $("extra-europe").value = (extra.europe || []).join(", ");
     $("extra-usa").value = (extra.usa || []).join(", ");
     $("extra-asia").value = (extra.asia || []).join(", ");
+    $("extra-crypto").value = (extra.crypto || []).join(", ");
 
     // Criteria & thresholds
     var cr = cfg.criteria || {};
@@ -633,6 +643,7 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
     $("liq-europe").value = liq.europe != null ? liq.europe : 2000000;
     $("liq-usa").value = liq.usa != null ? liq.usa : 10000000;
     $("liq-asia").value = liq.asia != null ? liq.asia : 2000000;
+    $("liq-crypto").value = liq.crypto != null ? liq.crypto : 10000000;
   }
 
   function parseTickersList(str) {
@@ -644,6 +655,7 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
     cfg.extra_tickers.europe = parseTickersList($("extra-europe").value);
     cfg.extra_tickers.usa = parseTickersList($("extra-usa").value);
     cfg.extra_tickers.asia = parseTickersList($("extra-asia").value);
+    cfg.extra_tickers.crypto = parseTickersList($("extra-crypto").value);
 
     cfg.min_score = Number($("min-score").value);
     cfg.criteria.rsi_range.min = Number($("rsi-min").value);
@@ -669,6 +681,7 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
     cfg.liquidity_min_value.europe = Number($("liq-europe").value);
     cfg.liquidity_min_value.usa = Number($("liq-usa").value);
     cfg.liquidity_min_value.asia = Number($("liq-asia").value);
+    cfg.liquidity_min_value.crypto = Number($("liq-crypto").value);
   }
 
   async function saveConfig() {
@@ -770,9 +783,9 @@ details.guide code { color: var(--text); background: #232836; padding: 1px 5px; 
     t.addEventListener("click", function () { switchTab(t.getAttribute("data-tab")); });
   });
 
-  ["extra-europe", "extra-usa", "extra-asia", "min-score", "rsi-min", "rsi-max", "mom-bars",
+  ["extra-europe", "extra-usa", "extra-asia", "extra-crypto", "min-score", "rsi-min", "rsi-max", "mom-bars",
    "vol-ratio-1d", "vol-ratio-1wk", "tg-enabled", "tg-chart", "tg-empty", "tg-max",
-   "atr-mult", "cd-1d", "cd-1wk", "earn-exclude", "earn-days", "liq-europe", "liq-usa", "liq-asia"
+   "atr-mult", "cd-1d", "cd-1wk", "earn-exclude", "earn-days", "liq-europe", "liq-usa", "liq-asia", "liq-crypto"
   ].forEach(function (id) {
     $(id).addEventListener("input", function () { markDirty(true); });
     $(id).addEventListener("change", function () { markDirty(true); });
