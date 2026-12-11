@@ -400,12 +400,19 @@ def render_chart(signal: Signal, df: pd.DataFrame, path: str, bars: Optional[int
     # --- titles ---
     inst = signal.instrument
     tf = TF_LABEL.get(timeframe, timeframe)
+    tf_badge = "JOURNALIER (1J)" if timeframe == "1d" else "HEBDO (1S)" if timeframe == "1wk" else str(timeframe).upper()
+    tf_color = "#42a5f5" if timeframe == "1d" else "#ffb74d"
     try:
         score = f"{float(signal.score):.0f}"
     except (TypeError, ValueError):
         score = "?"
     fig.suptitle(f"{inst.ticker} – {inst.name} – {tf} – score {score}/100",
                  x=0.04, y=0.975, ha="left", color=TEXT, fontsize=14, fontweight="bold")
+    fig.text(
+        0.93, 0.968, f"  {tf_badge}  ",
+        ha="right", va="center", color=tf_color, fontsize=11, fontweight="bold",
+        bbox=dict(boxstyle="round,pad=0.35", facecolor=PANEL, edgecolor=tf_color, linewidth=1.2),
+    )
     asof = _to_ts(signal.asof)
     sub = [f"Clôture {fmt_price(close)}"]
     if asof is not None:
