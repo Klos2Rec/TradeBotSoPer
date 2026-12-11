@@ -27,9 +27,13 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .wrap { max-width: 1320px; margin: 0 auto; padding: 24px 18px 48px; }
-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
          gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 24px; }
 header h1 { margin: 0; font-size: 1.5rem; }
+.nav-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 8px;
+           background: var(--card); border: 1px solid var(--border); color: var(--text);
+           font-size: 0.88rem; font-weight: 600; }
+.nav-btn:hover { background: #242a3a; text-decoration: none; }
 .meta { color: var(--muted); font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 14px; }
 h2 { font-size: 1.15rem; margin: 28px 0 14px; color: #eceff4; }
 .empty { background: var(--card); border: 1px solid var(--border); border-radius: 8px;
@@ -394,6 +398,9 @@ def write_report(
         "<head>\n"
         '<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        '<meta name="theme-color" content="#131722">\n'
+        '<link rel="manifest" href="manifest.json">\n'
+        '<link rel="icon" href="icon.svg" type="image/svg+xml">\n'
         "<title>Scanner d'actions – Rapport</title>\n"
         f"<style>{CSS}</style>\n"
         "</head>\n"
@@ -402,6 +409,7 @@ def write_report(
         "<header>\n"
         "<h1>Scanner d'actions</h1>\n"
         f'<div class="meta">{meta_html}</div>\n'
+        '<a class="nav-btn" href="settings.html">⚙️ Réglages</a>\n'
         "</header>\n"
         f"<section><h2>Signaux du dernier scan ({len(sigs)})</h2>{today_section}</section>\n"
         f"<section><h2>Historique des {hist_days} derniers jours</h2>{hist_section}</section>\n"

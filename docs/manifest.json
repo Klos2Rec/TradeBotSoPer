@@ -1,0 +1,17 @@
+{
+  "name": "Scanner d'actions",
+  "short_name": "Scanner",
+  "description": "Scanner d'actions Europe / USA / Asie et réglages",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#131722",
+  "theme_color": "#131722",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

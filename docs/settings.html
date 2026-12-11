@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#131722">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Scanner d'actions – Réglages</title>
+<script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+<style>
+:root {
+  --bg: #131722; --card: #1c212e; --card2: #181c28; --border: #2a2e39;
+  --text: #e2e5ed; --muted: #8a8f9c; --up: #26a69a; --down: #ef5350;
+  --accent: #42a5f5; --warn: #ffb74d;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.45; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 14px 110px; }
+
+header { display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  border-bottom: 1px solid var(--border); padding-bottom: 12px; margin-bottom: 16px; }
+header h1 { margin: 0; font-size: 1.25rem; display: flex; align-items: center; gap: 8px; }
+.nav-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px;
+  border-radius: 8px; background: var(--card); border: 1px solid var(--border);
+  color: var(--text); font-size: 0.88rem; font-weight: 600; }
+.nav-btn:hover { background: #242a3a; text-decoration: none; }
+
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 14px;
+  scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { flex: 0 0 auto; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--card); color: var(--muted); font-size: 0.9rem; font-weight: 600;
+  cursor: pointer; }
+.tab.active { background: rgba(66,165,245,0.16); color: var(--accent);
+  border-color: rgba(66,165,245,0.45); }
+
+.panel { display: none; flex-direction: column; gap: 14px; }
+.panel.active { display: flex; }
+
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+  padding: 14px 16px; }
+.card h2 { margin: 0 0 4px; font-size: 1.02rem; color: #f2f4f8; }
+.card .hint { margin: 0 0 12px; font-size: 0.84rem; color: var(--muted); }
+
+.row { display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 11px 0; border-top: 1px solid var(--border); }
+.row:first-of-type { border-top: none; padding-top: 4px; }
+.row:last-of-type { padding-bottom: 2px; }
+.row-info { flex: 1; min-width: 0; }
+.row-title { font-weight: 600; font-size: 0.94rem; }
+.row-sub { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 480px) { .grid-2 { grid-template-columns: 1fr; } }
+
+.field { display: flex; flex-direction: column; gap: 5px; margin-top: 8px; }
+.field label { font-size: 0.82rem; color: var(--muted); font-weight: 600; }
+input[type="text"], input[type="password"], input[type="number"], select {
+  width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--card2); color: var(--text); font-size: 16px; /* prevents iOS zoom */
+  outline: none;
+}
+input:focus, select:focus { border-color: var(--accent); }
+input.num-sm { width: 82px; text-align: right; padding: 7px 9px; }
+
+/* Mobile toggle switch */
+.switch { position: relative; display: inline-block; width: 48px; height: 28px; flex: 0 0 auto; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider { position: absolute; cursor: pointer; inset: 0; background: #313747;
+  border-radius: 999px; transition: 0.2s; }
+.slider::before { content: ""; position: absolute; height: 22px; width: 22px; left: 3px; bottom: 3px;
+  background: #fff; border-radius: 50%; transition: 0.2s; }
+.switch input:checked + .slider { background: var(--up); }
+.switch input:checked + .slider::before { transform: translateX(20px); }
+
+.crit-controls { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; }
+.pill-tag { font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; font-weight: 600; }
+.pill-req { background: rgba(38,166,154,0.18); color: var(--up); }
+.pill-opt { background: rgba(138,143,156,0.18); color: var(--muted); }
+
+.btn { display: inline-flex; justify-content: center; align-items: center; gap: 8px;
+  padding: 12px 16px; border-radius: 10px; border: none; font-size: 0.96rem; font-weight: 700;
+  cursor: pointer; width: 100%; }
+.btn-primary { background: var(--up); color: #0b1412; }
+.btn-primary:hover { filter: brightness(1.08); }
+.btn-accent { background: var(--accent); color: #09131d; }
+.btn-accent:hover { filter: brightness(1.08); }
+.btn-ghost { background: var(--card2); color: var(--text); border: 1px solid var(--border); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.status-pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px;
+  border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+.st-ok { background: rgba(38,166,154,0.16); color: var(--up); }
+.st-warn { background: rgba(255,183,77,0.16); color: var(--warn); }
+
+details.guide { margin-top: 12px; background: var(--card2); border: 1px solid var(--border);
+  border-radius: 8px; padding: 10px 12px; font-size: 0.85rem; }
+details.guide summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+details.guide ol { padding-left: 18px; margin: 8px 0 0; color: var(--muted); }
+details.guide li { margin-bottom: 5px; }
+details.guide code { color: var(--text); background: #232836; padding: 1px 5px; border-radius: 4px; }
+
+.save-bar { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(19,23,34,0.95);
+  backdrop-filter: blur(8px); border-top: 1px solid var(--border);
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); z-index: 20; }
+.save-bar-inner { max-width: 760px; margin: 0 auto; display: flex; align-items: center; gap: 10px; }
+.dirty-msg { font-size: 0.82rem; color: var(--warn); flex: 1; }
+.dirty-msg.clean { color: var(--muted); }
+.save-bar .btn { width: auto; min-width: 170px; padding: 11px 18px; }
+
+.toast { position: fixed; top: 14px; left: 50%; transform: translateX(-50%);
+  max-width: 92vw; padding: 11px 16px; border-radius: 10px; font-size: 0.9rem; font-weight: 600;
+  background: #232938; color: var(--text); border: 1px solid var(--border);
+  box-shadow: 0 8px 28px rgba(0,0,0,0.45); z-index: 50; display: none; }
+.toast.show { display: block; }
+.toast.ok { border-color: var(--up); color: #a7ffeb; }
+.toast.err { border-color: var(--down); color: #ffcdd2; }
+</style>
+</head>
+<body>
+<div id="toast" class="toast" role="status"></div>
+
+<div class="wrap">
+  <header>
+    <h1>⚙️ Réglages</h1>
+    <a class="nav-btn" href="index.html">← Rapport</a>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="scan">▶ Scanner</button>
+    <button class="tab" data-tab="indices">🌍 Indices</button>
+    <button class="tab" data-tab="criteria">🎯 Critères</button>
+    <button class="tab" data-tab="alerts">🔔 Alertes &amp; Risque</button>
+    <button class="tab" data-tab="auth">🔑 Connexion</button>
+  </div>
+
+  <!-- TAB 1: LANCER UN SCAN -->
+  <section id="tab-scan" class="panel active">
+    <div class="card">
+      <h2>Lancer un scan maintenant</h2>
+      <p class="hint">Déclenche immédiatement GitHub Actions sans quitter cette page.</p>
+      <div class="grid-2">
+        <div class="field">
+          <label for="scan-region">Région</label>
+          <select id="scan-region">
+            <option value="europe">Europe</option>
+            <option value="usa">USA</option>
+            <option value="asia">Asie</option>
+            <option value="all">Toutes régions</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="scan-tf">Unité de temps</label>
+          <select id="scan-tf">
+            <option value="1d">Journalier (1j)</option>
+            <option value="1wk">Hebdomadaire (1 sem.)</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="scan-tickers">Tickers précis (optionnel, ex. AIR.PA,AAPL)</label>
+        <input id="scan-tickers" type="text" placeholder="Laisser vide pour scanner tous les indices actifs">
+      </div>
+      <div class="row" style="margin-top:6px;">
+        <div class="row-info">
+          <div class="row-title">Mode test (dry-run)</div>
+          <div class="row-sub">N'envoie pas de message Telegram et ne modifie pas l'état</div>
+        </div>
+        <label class="switch"><input id="scan-dry" type="checkbox"><span class="slider"></span></label>
+      </div>
+      <div style="margin-top:12px;">
+        <button id="btn-run-scan" class="btn btn-accent">▶ Lancer le scan</button>
+      </div>
+      <p id="scan-link-wrap" class="hint" style="margin-top:10px;display:none;">
+        Suivre l'avancement : <a id="scan-actions-link" target="_blank" rel="noopener">Ouvrir GitHub Actions ↗</a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>État de la configuration</h2>
+      <div class="row">
+        <div class="row-info">
+          <div class="row-title">Dépôt GitHub</div>
+          <div id="info-repo" class="row-sub">–</div>
+        </div>
+        <span id="badge-auth" class="status-pill st-warn">Lecture seule</span>
+      </div>
+      <div class="row">
+        <div class="row-info">
+          <div class="row-title">Indices actifs</div>
+          <div id="info-indices" class="row-sub">Chargement…</div>
+        </div>
+        <button id="btn-reload" class="nav-btn" type="button">↻ Recharger</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: INDICES -->
+  <section id="tab-indices" class="panel">
+    <div id="indices-container"></div>
+    <div class="card">
+      <h2>Actions ajoutées manuellement</h2>
+      <p class="hint">Séparées par des virgules (ex. <code>MC.PA, NVDA</code>). Toujours scannées.</p>
+      <div class="field">
+        <label for="extra-europe">Europe</label>
+        <input id="extra-europe" type="text" placeholder="ex. AIR.PA, MC.PA">
+      </div>
+      <div class="field">
+        <label for="extra-usa">USA</label>
+        <input id="extra-usa" type="text" placeholder="ex. AAPL, MSFT">
+      </div>
+      <div class="field">
+        <label for="extra-asia">Asie</label>
+        <input id="extra-asia" type="text" placeholder="ex. 7203.T, 0700.HK">
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: CRITERES -->
+  <section id="tab-criteria" class="panel">
+    <div class="card">
+      <h2>Seuils principaux</h2>
+      <div class="grid-2">
+        <div class="field">
+          <label for="min-score">Score minimum (/100)</label>
+          <input id="min-score" type="number" min="0" max="100" step="1">
+        </div>
+        <div class="field">
+          <label for="mom-bars">Momentum &gt; 0 (max bougies)</label>
+          <input id="mom-bars" type="number" min="1" max="20" step="1">
+        </div>
+        <div class="field">
+          <label for="rsi-min">RSI minimum</label>
+          <input id="rsi-min" type="number" min="0" max="100" step="1">
+        </div>
+        <div class="field">
+          <label for="rsi-max">RSI maximum</label>
+          <input id="rsi-max" type="number" min="0" max="100" step="1">
+        </div>
+        <div class="field">
+          <label for="vol-ratio-1d">Ratio volume (1j)</label>
+          <input id="vol-ratio-1d" type="number" min="0.1" max="10" step="0.1">
+        </div>
+        <div class="field">
+          <label for="vol-ratio-1wk">Ratio volume (1 sem.)</label>
+          <input id="vol-ratio-1wk" type="number" min="0.1" max="10" step="0.1">
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Critères obligatoires &amp; poids</h2>
+      <p class="hint">Interrupteur activé = critère <strong>obligatoire</strong> (éliminatoire). Désactivé = <strong>bonus</strong> de score uniquement.</p>
+      <div id="criteria-container"></div>
+    </div>
+  </section>
+
+  <!-- TAB 4: ALERTES & RISQUE -->
+  <section id="tab-alerts" class="panel">
+    <div class="card">
+      <h2>Notifications Telegram</h2>
+      <div class="row">
+        <div class="row-info">
+          <div class="row-title">Alertes Telegram actives</div>
+          <div class="row-sub">Envoie les signaux détectés sur votre bot</div>
+        </div>
+        <label class="switch"><input id="tg-enabled" type="checkbox"><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="row-info">
+          <div class="row-title">Joindre le graphique annoté</div>
+          <div class="row-sub">Chandeliers, MM, RSI, niveaux clés et résultats</div>
+        </div>
+        <label class="switch"><input id="tg-chart" type="checkbox"><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="row-info">
+          <div class="row-title">Résumé même à 0 signal</div>
+          <div class="row-sub">Reçoit un récapitulatif après chaque scan</div>
+        </div>
+        <label class="switch"><input id="tg-empty" type="checkbox"><span class="slider"></span></label>
+      </div>
+      <div class="grid-2" style="margin-top:6px;">
+        <div class="field">
+          <label for="tg-max">Max signaux par scan</label>
+          <input id="tg-max" type="number" min="1" max="50" step="1">
+        </div>
+        <div class="field">
+          <label for="atr-mult">Stop ATR (multiplicateur)</label>
+          <input id="atr-mult" type="number" min="0.5" max="6" step="0.1">
+        </div>
+        <div class="field">
+          <label for="cd-1d">Carence anti-doublon 1j (jours)</label>
+          <input id="cd-1d" type="number" min="0" max="90" step="1">
+        </div>
+        <div class="field">
+          <label for="cd-1wk">Carence anti-doublon 1 sem. (jours)</label>
+          <input id="cd-1wk" type="number" min="0" max="180" step="1">
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Résultats &amp; Liquidité minimale</h2>
+      <div class="row">
+        <div class="row-info">
+          <div class="row-title">Exclure avant résultats</div>
+          <div class="row-sub">Désactivé = simple avertissement dans l'alerte</div>
+        </div>
+        <label class="switch"><input id="earn-exclude" type="checkbox"><span class="slider"></span></label>
+      </div>
+      <div class="grid-2" style="margin-top:6px;">
+        <div class="field">
+          <label for="earn-days">Avertissement résultats (jours)</label>
+          <input id="earn-days" type="number" min="0" max="30" step="1">
+        </div>
+        <div class="field">
+          <label for="liq-europe">Liquidité min Europe (€/j)</label>
+          <input id="liq-europe" type="number" min="0" step="100000">
+        </div>
+        <div class="field">
+          <label for="liq-usa">Liquidité min USA ($/j)</label>
+          <input id="liq-usa" type="number" min="0" step="500000">
+        </div>
+        <div class="field">
+          <label for="liq-asia">Liquidité min Asie (€/j)</label>
+          <input id="liq-asia" type="number" min="0" step="100000">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 5: CONNEXION GITHUB -->
+  <section id="tab-auth" class="panel">
+    <div class="card">
+      <h2>Connexion au dépôt GitHub</h2>
+      <p class="hint">Votre jeton reste stocké <strong>uniquement dans ce navigateur</strong> (<code>localStorage</code>), jamais dans le dépôt.</p>
+      <div class="grid-2">
+        <div class="field">
+          <label for="gh-owner">Utilisateur GitHub</label>
+          <input id="gh-owner" type="text">
+        </div>
+        <div class="field">
+          <label for="gh-repo">Nom du dépôt</label>
+          <input id="gh-repo" type="text">
+        </div>
+      </div>
+      <div class="field">
+        <label for="gh-token">Jeton GitHub (Fine-grained Personal Access Token)</label>
+        <input id="gh-token" type="password" placeholder="github_pat_...">
+      </div>
+      <div class="grid-2" style="margin-top:12px;">
+        <button id="btn-save-auth" class="btn btn-primary" type="button">Enregistrer le jeton</button>
+        <button id="btn-clear-auth" class="btn btn-ghost" type="button">Effacer le jeton</button>
+      </div>
+
+      <details class="guide">
+        <summary>Comment créer le jeton en 30 secondes ?</summary>
+        <ol>
+          <li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.</li>
+          <li>Nom : <code>Scanner mobile</code> · Expiration : par ex. 1 an.</li>
+          <li><strong>Repository access</strong> → choisissez <em>Only select repositories</em> → sélectionnez <code>TradeBotSoPer</code>.</li>
+          <li><strong>Repository permissions</strong> → mettez en <strong>Read and write</strong> :
+            <br>• <code>Contents</code> (pour modifier <code>config.yaml</code>)
+            <br>• <code>Actions</code> (pour le bouton « Lancer un scan »)</li>
+          <li>Cliquez sur <strong>Generate token</strong>, copiez-le et collez-le ci-dessus.</li>
+        </ol>
+      </details>
+    </div>
+  </section>
+</div>
+
+<div class="save-bar">
+  <div class="save-bar-inner">
+    <div id="dirty-msg" class="dirty-msg clean">Configuration synchronisée</div>
+    <button id="btn-save" class="btn btn-primary" disabled>💾 Enregistrer</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  var STORAGE_KEY = "scanner_gh_auth_v1";
+  var REGION_LABELS = { europe: "🇪🇺 Europe", usa: "🇺🇸 USA", asia: "🌏 Asie" };
+  var CRITERIA_LABELS = {
+    trend_ma_order: ["Ordre des moyennes mobiles", "MM200 < MM50 < MM30"],
+    rsi_range: ["Zone de RSI (14)", "Pullback dans la zone configurée"],
+    momentum_cross: ["Croisement Momentum (10)", "Passe au-dessus de 0 récemment"],
+    liquidity: ["Liquidité minimale", "Montant moyen échangé par jour"],
+    volume_confirmation: ["Confirmation par les volumes", "Volume supérieur à la moyenne"],
+    no_divergence: ["Absence de divergence RSI", "Exclut divergences haussières et baissières"],
+    reversal_pattern: ["Figure de retournement", "Figure chartiste ou chandelier haussier"],
+    weekly_trend: ["Tendance hebdomadaire", "Confirmation hebdo sur les signaux 1j"],
+    market_regime: ["Régime de marché", "Indice de la région au-dessus de sa MM200"]
+  };
+
+  var cfg = null;
+  var fileSha = null;
+  var dirty = false;
+
+  function $(id) { return document.getElementById(id); }
+
+  function toast(msg, kind) {
+    var el = $("toast");
+    el.textContent = msg;
+    el.className = "toast show " + (kind || "");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { el.className = "toast"; }, 4200);
+  }
+
+  function detectRepo() {
+    var owner = "Klos2Rec", repo = "TradeBotSoPer";
+    if (location.hostname.endsWith(".github.io")) {
+      owner = location.hostname.replace(/\.github\.io$/, "");
+      var seg = location.pathname.split("/").filter(Boolean)[0];
+      if (seg && seg !== "settings.html" && seg !== "index.html") repo = seg;
+    }
+    return { owner: owner, repo: repo };
+  }
+
+  function getAuth() {
+    var def = detectRepo();
+    try {
+      var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      return {
+        owner: saved.owner || def.owner,
+        repo: saved.repo || def.repo,
+        token: saved.token || ""
+      };
+    } catch (_) {
+      return { owner: def.owner, repo: def.repo, token: "" };
+    }
+  }
+
+  function setAuth(a) {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(a));
+    renderAuthStatus();
+  }
+
+  function renderAuthStatus() {
+    var a = getAuth();
+    $("gh-owner").value = a.owner;
+    $("gh-repo").value = a.repo;
+    $("gh-token").value = a.token;
+    $("info-repo").textContent = a.owner + "/" + a.repo;
+    $("scan-actions-link").href = "https://github.com/" + a.owner + "/" + a.repo + "/actions/workflows/scan.yml";
+    var badge = $("badge-auth");
+    if (a.token) {
+      badge.textContent = "Connecté ✓";
+      badge.className = "status-pill st-ok";
+    } else {
+      badge.textContent = "Lecture seule";
+      badge.className = "status-pill st-warn";
+    }
+  }
+
+  function markDirty(isDirty) {
+    dirty = isDirty;
+    var msg = $("dirty-msg");
+    if (dirty) {
+      msg.textContent = "Modifications non enregistrées";
+      msg.className = "dirty-msg";
+      $("btn-save").disabled = false;
+    } else {
+      msg.textContent = "Configuration synchronisée";
+      msg.className = "dirty-msg clean";
+      $("btn-save").disabled = true;
+    }
+  }
+
+  function b64DecodeUtf8(b64) {
+    var bin = atob(b64.replace(/\s/g, ""));
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder("utf-8").decode(bytes);
+  }
+
+  function b64EncodeUtf8(str) {
+    var bytes = new TextEncoder().encode(str);
+    var bin = "";
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  }
+
+  function ghHeaders(token) {
+    var h = { Accept: "application/vnd.github+json" };
+    if (token) h.Authorization = "Bearer " + token;
+    return h;
+  }
+
+  async function loadConfig() {
+    var a = getAuth();
+    $("info-indices").textContent = "Chargement…";
+    try {
+      var url = "https://api.github.com/repos/" + encodeURIComponent(a.owner) + "/" +
+                encodeURIComponent(a.repo) + "/contents/config.yaml?ref=main&_=" + Date.now();
+      var res = await fetch(url, { headers: ghHeaders(a.token) });
+      if (!res.ok) throw new Error("GitHub HTTP " + res.status);
+      var data = await res.json();
+      fileSha = data.sha;
+      var text = b64DecodeUtf8(data.content);
+      cfg = jsyaml.load(text);
+      renderForm();
+      markDirty(false);
+    } catch (err) {
+      $("info-indices").textContent = "Erreur de chargement";
+      toast("Impossible de charger config.yaml : " + err.message, "err");
+    }
+  }
+
+  function renderForm() {
+    if (!cfg) return;
+    // Summary count
+    var indices = cfg.indices || {};
+    var enabledCount = Object.keys(indices).filter(function (k) { return indices[k] && indices[k].enabled; }).length;
+    $("info-indices").textContent = enabledCount + " / " + Object.keys(indices).length + " actifs";
+
+    // Indices grouped by region
+    var container = $("indices-container");
+    container.innerHTML = "";
+    ["europe", "usa", "asia"].forEach(function (reg) {
+      var keys = Object.keys(indices).filter(function (k) { return indices[k] && indices[k].region === reg; });
+      if (!keys.length) return;
+      var card = document.createElement("div");
+      card.className = "card";
+      card.style.marginBottom = "14px";
+      var h2 = document.createElement("h2");
+      h2.textContent = REGION_LABELS[reg] || reg;
+      card.appendChild(h2);
+      keys.forEach(function (k) {
+        var idx = indices[k];
+        var row = document.createElement("div");
+        row.className = "row";
+        row.innerHTML =
+          '<div class="row-info">' +
+            '<div class="row-title"></div>' +
+            '<div class="row-sub"></div>' +
+          '</div>' +
+          '<label class="switch"><input type="checkbox"><span class="slider"></span></label>';
+        row.querySelector(".row-title").textContent = idx.label || k;
+        row.querySelector(".row-sub").textContent = k + (idx.suffix ? " (" + idx.suffix + ")" : "");
+        var cb = row.querySelector("input");
+        cb.checked = !!idx.enabled;
+        cb.addEventListener("change", function () {
+          idx.enabled = cb.checked;
+          markDirty(true);
+        });
+        card.appendChild(row);
+      });
+      container.appendChild(card);
+    });
+
+    var extra = cfg.extra_tickers || {};
+    $("extra-europe").value = (extra.europe || []).join(", ");
+    $("extra-usa").value = (extra.usa || []).join(", ");
+    $("extra-asia").value = (extra.asia || []).join(", ");
+
+    // Criteria & thresholds
+    var cr = cfg.criteria || {};
+    $("min-score").value = cfg.min_score != null ? cfg.min_score : 60;
+    $("rsi-min").value = (cr.rsi_range && cr.rsi_range.min != null) ? cr.rsi_range.min : 30;
+    $("rsi-max").value = (cr.rsi_range && cr.rsi_range.max != null) ? cr.rsi_range.max : 50;
+    $("mom-bars").value = (cr.momentum_cross && cr.momentum_cross.max_bars_since_cross != null) ? cr.momentum_cross.max_bars_since_cross : 3;
+    var vr = (cr.volume_confirmation && cr.volume_confirmation.ratio) || {};
+    $("vol-ratio-1d").value = vr["1d"] != null ? vr["1d"] : 1.2;
+    $("vol-ratio-1wk").value = vr["1wk"] != null ? vr["1wk"] : 1.0;
+
+    var cWrap = $("criteria-container");
+    cWrap.innerHTML = "";
+    Object.keys(cr).forEach(function (k) {
+      var item = cr[k];
+      if (!item || typeof item !== "object") return;
+      var meta = CRITERIA_LABELS[k] || [k, ""];
+      var row = document.createElement("div");
+      row.className = "row";
+      row.innerHTML =
+        '<div class="row-info">' +
+          '<div class="row-title"></div>' +
+          '<div class="row-sub"></div>' +
+        '</div>' +
+        '<div class="crit-controls">' +
+          '<input class="num-sm" type="number" min="0" max="100" step="1" title="Poids">' +
+          '<label class="switch"><input type="checkbox"><span class="slider"></span></label>' +
+        '</div>';
+      var titleEl = row.querySelector(".row-title");
+      titleEl.textContent = meta[0] + " ";
+      var tag = document.createElement("span");
+      function syncTag() {
+        tag.className = "pill-tag " + (item.required ? "pill-req" : "pill-opt");
+        tag.textContent = item.required ? "Obligatoire" : "Bonus";
+      }
+      syncTag();
+      titleEl.appendChild(tag);
+      row.querySelector(".row-sub").textContent = meta[1];
+
+      var wInput = row.querySelector('input[type="number"]');
+      wInput.value = item.weight != null ? item.weight : 0;
+      wInput.addEventListener("input", function () {
+        var v = Number(wInput.value);
+        if (!isNaN(v) && v >= 0) { item.weight = v; markDirty(true); }
+      });
+
+      var cb = row.querySelector('input[type="checkbox"]');
+      cb.checked = !!item.required;
+      cb.addEventListener("change", function () {
+        item.required = cb.checked;
+        syncTag();
+        markDirty(true);
+      });
+      cWrap.appendChild(row);
+    });
+
+    // Alerts & Risk
+    var tg = cfg.telegram || {};
+    $("tg-enabled").checked = !!tg.enabled;
+    $("tg-chart").checked = !!tg.send_chart;
+    $("tg-empty").checked = !!tg.send_empty_summary;
+    $("tg-max").value = tg.max_signals_per_run != null ? tg.max_signals_per_run : 15;
+    $("atr-mult").value = (cfg.risk && cfg.risk.atr_stop_mult != null) ? cfg.risk.atr_stop_mult : 2.0;
+    var cd = (cfg.dedup && cfg.dedup.cooldown_days) || {};
+    $("cd-1d").value = cd["1d"] != null ? cd["1d"] : 10;
+    $("cd-1wk").value = cd["1wk"] != null ? cd["1wk"] : 28;
+    $("earn-exclude").checked = !!cfg.earnings_exclude;
+    $("earn-days").value = cfg.earnings_warning_days != null ? cfg.earnings_warning_days : 5;
+    var liq = cfg.liquidity_min_value || {};
+    $("liq-europe").value = liq.europe != null ? liq.europe : 2000000;
+    $("liq-usa").value = liq.usa != null ? liq.usa : 10000000;
+    $("liq-asia").value = liq.asia != null ? liq.asia : 2000000;
+  }
+
+  function parseTickersList(str) {
+    return str.split(/[,;\s]+/).map(function (s) { return s.trim().toUpperCase(); }).filter(Boolean);
+  }
+
+  function applyInputsToCfg() {
+    cfg.extra_tickers = cfg.extra_tickers || {};
+    cfg.extra_tickers.europe = parseTickersList($("extra-europe").value);
+    cfg.extra_tickers.usa = parseTickersList($("extra-usa").value);
+    cfg.extra_tickers.asia = parseTickersList($("extra-asia").value);
+
+    cfg.min_score = Number($("min-score").value);
+    cfg.criteria.rsi_range.min = Number($("rsi-min").value);
+    cfg.criteria.rsi_range.max = Number($("rsi-max").value);
+    cfg.criteria.momentum_cross.max_bars_since_cross = parseInt($("mom-bars").value, 10);
+    cfg.criteria.volume_confirmation.ratio["1d"] = Number($("vol-ratio-1d").value);
+    cfg.criteria.volume_confirmation.ratio["1wk"] = Number($("vol-ratio-1wk").value);
+
+    cfg.telegram.enabled = $("tg-enabled").checked;
+    cfg.telegram.send_chart = $("tg-chart").checked;
+    cfg.telegram.send_empty_summary = $("tg-empty").checked;
+    cfg.telegram.max_signals_per_run = parseInt($("tg-max").value, 10);
+
+    cfg.risk = cfg.risk || {};
+    cfg.risk.atr_stop_mult = Number($("atr-mult").value);
+    cfg.dedup = cfg.dedup || { cooldown_days: {} };
+    cfg.dedup.cooldown_days["1d"] = parseInt($("cd-1d").value, 10);
+    cfg.dedup.cooldown_days["1wk"] = parseInt($("cd-1wk").value, 10);
+
+    cfg.earnings_exclude = $("earn-exclude").checked;
+    cfg.earnings_warning_days = parseInt($("earn-days").value, 10);
+    cfg.liquidity_min_value = cfg.liquidity_min_value || {};
+    cfg.liquidity_min_value.europe = Number($("liq-europe").value);
+    cfg.liquidity_min_value.usa = Number($("liq-usa").value);
+    cfg.liquidity_min_value.asia = Number($("liq-asia").value);
+  }
+
+  async function saveConfig() {
+    var a = getAuth();
+    if (!a.token) {
+      toast("Ajoutez d'abord votre jeton GitHub dans l'onglet 🔑 Connexion.", "err");
+      switchTab("auth");
+      return;
+    }
+    applyInputsToCfg();
+    if (cfg.criteria.rsi_range.min >= cfg.criteria.rsi_range.max) {
+      toast("RSI minimum doit être inférieur à RSI maximum.", "err");
+      return;
+    }
+    $("btn-save").disabled = true;
+    $("btn-save").textContent = "Enregistrement…";
+    try {
+      var yamlText = "# Configuration du scanner (modifiée depuis l'interface Réglages)\n" +
+                     jsyaml.dump(cfg, { lineWidth: 120, noRefs: true });
+      var url = "https://api.github.com/repos/" + encodeURIComponent(a.owner) + "/" +
+                encodeURIComponent(a.repo) + "/contents/config.yaml";
+      var res = await fetch(url, {
+        method: "PUT",
+        headers: Object.assign({ "Content-Type": "application/json" }, ghHeaders(a.token)),
+        body: JSON.stringify({
+          message: "chore(ui): mise à jour config.yaml",
+          content: b64EncodeUtf8(yamlText),
+          sha: fileSha,
+          branch: "main"
+        })
+      });
+      if (!res.ok) {
+        var errBody = await res.json().catch(function () { return {}; });
+        throw new Error(errBody.message || ("HTTP " + res.status));
+      }
+      var out = await res.json();
+      fileSha = out.content.sha;
+      renderForm();
+      markDirty(false);
+      toast("Configuration enregistrée sur GitHub ✓", "ok");
+    } catch (err) {
+      toast("Échec de l'enregistrement : " + err.message, "err");
+      $("btn-save").disabled = false;
+    } finally {
+      $("btn-save").textContent = "💾 Enregistrer";
+    }
+  }
+
+  async function triggerScan() {
+    var a = getAuth();
+    if (!a.token) {
+      toast("Ajoutez d'abord votre jeton GitHub dans l'onglet 🔑 Connexion.", "err");
+      switchTab("auth");
+      return;
+    }
+    var btn = $("btn-run-scan");
+    btn.disabled = true;
+    btn.textContent = "Lancement…";
+    try {
+      var url = "https://api.github.com/repos/" + encodeURIComponent(a.owner) + "/" +
+                encodeURIComponent(a.repo) + "/actions/workflows/scan.yml/dispatches";
+      var res = await fetch(url, {
+        method: "POST",
+        headers: Object.assign({ "Content-Type": "application/json" }, ghHeaders(a.token)),
+        body: JSON.stringify({
+          ref: "main",
+          inputs: {
+            region: $("scan-region").value,
+            timeframe: $("scan-tf").value,
+            tickers: $("scan-tickers").value.trim(),
+            dry_run: String($("scan-dry").checked)
+          }
+        })
+      });
+      if (res.status !== 204 && !res.ok) {
+        var errBody = await res.json().catch(function () { return {}; });
+        throw new Error(errBody.message || ("HTTP " + res.status));
+      }
+      $("scan-link-wrap").style.display = "block";
+      toast("Scan lancé ! Vous recevrez la notif Telegram dans ~1–3 min ✓", "ok");
+    } catch (err) {
+      toast("Impossible de lancer le scan : " + err.message, "err");
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "▶ Lancer le scan";
+    }
+  }
+
+  function switchTab(name) {
+    document.querySelectorAll(".tab").forEach(function (t) {
+      t.classList.toggle("active", t.getAttribute("data-tab") === name);
+    });
+    document.querySelectorAll(".panel").forEach(function (p) {
+      p.classList.toggle("active", p.id === "tab-" + name);
+    });
+  }
+
+  document.querySelectorAll(".tab").forEach(function (t) {
+    t.addEventListener("click", function () { switchTab(t.getAttribute("data-tab")); });
+  });
+
+  ["extra-europe", "extra-usa", "extra-asia", "min-score", "rsi-min", "rsi-max", "mom-bars",
+   "vol-ratio-1d", "vol-ratio-1wk", "tg-enabled", "tg-chart", "tg-empty", "tg-max",
+   "atr-mult", "cd-1d", "cd-1wk", "earn-exclude", "earn-days", "liq-europe", "liq-usa", "liq-asia"
+  ].forEach(function (id) {
+    $(id).addEventListener("input", function () { markDirty(true); });
+    $(id).addEventListener("change", function () { markDirty(true); });
+  });
+
+  $("btn-save").addEventListener("click", saveConfig);
+  $("btn-run-scan").addEventListener("click", triggerScan);
+  $("btn-reload").addEventListener("click", loadConfig);
+
+  $("btn-save-auth").addEventListener("click", function () {
+    setAuth({
+      owner: $("gh-owner").value.trim(),
+      repo: $("gh-repo").value.trim(),
+      token: $("gh-token").value.trim()
+    });
+    toast("Jeton enregistré sur cet appareil ✓", "ok");
+    loadConfig();
+  });
+
+  $("btn-clear-auth").addEventListener("click", function () {
+    var a = getAuth();
+    setAuth({ owner: a.owner, repo: a.repo, token: "" });
+    toast("Jeton effacé de cet appareil", "");
+  });
+
+  renderAuthStatus();
+  loadConfig();
+})();
+</script>
+</body>
+</html>
