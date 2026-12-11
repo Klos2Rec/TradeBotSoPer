@@ -1,6 +1,130 @@
 {
  "version": 1,
- "last_notified": {},
- "history": [],
+ "last_notified": {
+  "8795.T|1d": "2026-12-11"
+ },
+ "history": [
+  {
+   "instrument": {
+    "ticker": "8795.T",
+    "name": "T&D Holdings, Inc.",
+    "index": "nikkei225",
+    "region": "asia",
+    "currency": "JPY"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-10T00:00:00",
+   "close": 4856.0,
+   "score": 88.2,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 4883.333333333333,
+    "sma50": 4851.36,
+    "sma200": 4477.082872314453,
+    "rsi": 48.709782808160824,
+    "mom": 80.0,
+    "vol_ratio": 0.8869211931217544,
+    "value_avg": 7414234325.0,
+    "atr": 130.28439311513483,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.6414310197086547,
+     "neckline": 4941.0,
+     "target": 5214.0,
+     "points": [
+      [
+       "2026-10-05T00:00:00",
+       4680.0
+      ],
+      [
+       "2026-10-07T00:00:00",
+       4941.0
+      ],
+      [
+       "2026-10-23T00:00:00",
+       4668.0
+      ]
+     ],
+     "start": "2026-10-05T00:00:00",
+     "end": "2026-12-10T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 4490.402797734426,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 4635.510473067908,
+     "kind": "support",
+     "strength": 7
+    },
+    {
+     "price": 4767.79443359375,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 4937.010958564802,
+     "kind": "resistance",
+     "strength": 3
+    },
+    {
+     "price": 5043.213209202261,
+     "kind": "resistance",
+     "strength": 4
+    },
+    {
+     "price": 5128.0,
+     "kind": "high_52w",
+     "strength": 3
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-12",
+     "kind": "earnings",
+     "label": "Résultats"
+    },
+    {
+     "date": "2027-03-30",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    }
+   ],
+   "stop": 4668.0,
+   "target": 5214.0,
+   "risk_reward": 1.9,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/8795.T_1d.png",
+   "key": "8795.T|1d",
+   "date": "2026-12-11",
+   "notified": true
+  }
+ ],
  "last_run": {}
 }

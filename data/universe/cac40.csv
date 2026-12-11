@@ -1,0 +1,41 @@
+ticker,name,index,region,currency
+AC.PA,Accor,cac40,europe,EUR
+AI.PA,Air Liquide,cac40,europe,EUR
+AIR.PA,Airbus,cac40,europe,EUR
+MT.AS,ArcelorMittal,cac40,europe,EUR
+CS.PA,Axa,cac40,europe,EUR
+BNP.PA,BNP Paribas,cac40,europe,EUR
+EN.PA,Bouygues,cac40,europe,EUR
+BVI.PA,Bureau Veritas,cac40,europe,EUR
+CAP.PA,Capgemini,cac40,europe,EUR
+CA.PA,Carrefour,cac40,europe,EUR
+ACA.PA,Crédit Agricole,cac40,europe,EUR
+BN.PA,Danone,cac40,europe,EUR
+DSY.PA,Dassault Systèmes,cac40,europe,EUR
+FGR.PA,Eiffage,cac40,europe,EUR
+ENGI.PA,Engie,cac40,europe,EUR
+EL.PA,EssilorLuxottica,cac40,europe,EUR
+ERF.PA,Eurofins Scientific,cac40,europe,EUR
+ENX.PA,Euronext,cac40,europe,EUR
+RMS.PA,Hermès,cac40,europe,EUR
+KER.PA,Kering,cac40,europe,EUR
+OR.PA,L'Oréal,cac40,europe,EUR
+LR.PA,Legrand,cac40,europe,EUR
+MC.PA,LVMH,cac40,europe,EUR
+ML.PA,Michelin,cac40,europe,EUR
+ORA.PA,Orange,cac40,europe,EUR
+RI.PA,Pernod Ricard,cac40,europe,EUR
+PUB.PA,Publicis,cac40,europe,EUR
+RNO.PA,Renault,cac40,europe,EUR
+SAF.PA,Safran,cac40,europe,EUR
+SGO.PA,Saint-Gobain,cac40,europe,EUR
+SAN.PA,Sanofi,cac40,europe,EUR
+SU.PA,Schneider Electric,cac40,europe,EUR
+GLE.PA,Société Générale,cac40,europe,EUR
+STLAP.PA,Stellantis,cac40,europe,EUR
+STMPA.PA,STMicroelectronics,cac40,europe,EUR
+HO.PA,Thales,cac40,europe,EUR
+TTE.PA,TotalEnergies,cac40,europe,EUR
+URW.PA,Unibail-Rodamco-Westfield,cac40,europe,EUR
+VIE.PA,Veolia,cac40,europe,EUR
+DG.PA,Vinci,cac40,europe,EUR

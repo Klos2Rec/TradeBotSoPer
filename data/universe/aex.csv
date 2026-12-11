@@ -1,0 +1,26 @@
+ticker,name,index,region,currency
+ABN.AS,ABN AMRO,aex,europe,EUR
+ADYEN.AS,Adyen,aex,europe,EUR
+AGN.AS,Aegon,aex,europe,EUR
+AD.AS,Ahold Delhaize,aex,europe,EUR
+AKZA.AS,AkzoNobel,aex,europe,EUR
+MT.AS,ArcelorMittal,aex,europe,EUR
+ASM.AS,ASM International,aex,europe,EUR
+ASML.AS,ASML Holding,aex,europe,EUR
+ASRNL.AS,ASR Nederland,aex,europe,EUR
+BESI.AS,BE Semiconductors,aex,europe,EUR
+DSFIR.AS,DSM Firmenich AG,aex,europe,EUR
+EXO.AS,Exor,aex,europe,EUR
+HEIA.AS,Heineken,aex,europe,EUR
+IMCD.AS,IMCD,aex,europe,EUR
+INGA.AS,ING Group,aex,europe,EUR
+KPN.AS,KPN,aex,europe,EUR
+NN.AS,NN Group,aex,europe,EUR
+PHIA.AS,Philips,aex,europe,EUR
+PRX.AS,Prosus,aex,europe,EUR
+RAND.AS,Randstad,aex,europe,EUR
+REN.AS,RELX,aex,europe,EUR
+SHELL.AS,Shell plc,aex,europe,EUR
+UMG.AS,Universal Music Group,aex,europe,EUR
+UNA.AS,Unilever,aex,europe,EUR
+WKL.AS,Wolters Kluwer,aex,europe,EUR

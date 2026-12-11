@@ -1,0 +1,101 @@
+ticker,name,index,region,currency
+III.L,3i,ftse100,europe,GBp
+ABDN.L,Aberdeen Group,ftse100,europe,GBp
+ADM.L,Admiral Group,ftse100,europe,GBp
+AAF.L,Airtel Africa,ftse100,europe,GBp
+ALW.L,Alliance Witan,ftse100,europe,GBp
+AAL.L,Anglo American plc,ftse100,europe,GBp
+ANTO.L,Antofagasta plc,ftse100,europe,GBp
+ABF.L,Associated British Foods,ftse100,europe,GBp
+AZN.L,AstraZeneca,ftse100,europe,GBp
+AUTO.L,Autotrader Group,ftse100,europe,GBp
+AV.L,Aviva,ftse100,europe,GBp
+BAB.L,Babcock International,ftse100,europe,GBp
+BA.L,BAE Systems,ftse100,europe,GBp
+BBY.L,Balfour Beatty,ftse100,europe,GBp
+BARC.L,Barclays,ftse100,europe,GBp
+BTRW.L,Barratt Redrow,ftse100,europe,GBp
+BP.L,BP,ftse100,europe,GBp
+BATS.L,British American Tobacco,ftse100,europe,GBp
+BLND.L,British Land,ftse100,europe,GBp
+BT-A.L,BT Group,ftse100,europe,GBp
+BNZL.L,Bunzl,ftse100,europe,GBp
+BRBY.L,Burberry Group,ftse100,europe,GBp
+CNA.L,Centrica,ftse100,europe,GBp
+CCEP.L,Coca-Cola Europacific Partners,ftse100,europe,GBp
+CCH.L,Coca-Cola HBC,ftse100,europe,GBp
+CPG.L,Compass Group,ftse100,europe,GBp
+CCC.L,Computacenter,ftse100,europe,GBp
+CTEC.L,Convatec,ftse100,europe,GBp
+CRDA.L,Croda International,ftse100,europe,GBp
+DCC.L,DCC Energy,ftse100,europe,GBp
+DGE.L,Diageo,ftse100,europe,GBp
+DPLM.L,Diploma,ftse100,europe,GBp
+EZJ.L,EasyJet,ftse100,europe,GBp
+EDV.L,Endeavour Mining,ftse100,europe,GBp
+EXPN.L,Experian,ftse100,europe,GBp
+FCIT.L,F & C Investment Trust,ftse100,europe,GBp
+FRES.L,Fresnillo plc,ftse100,europe,GBp
+GAW.L,Games Workshop,ftse100,europe,GBp
+GLEN.L,Glencore,ftse100,europe,GBp
+GSK.L,GSK plc,ftse100,europe,GBp
+HLN.L,Haleon,ftse100,europe,GBp
+HLMA.L,Halma plc,ftse100,europe,GBp
+HSX.L,Hiscox,ftse100,europe,GBp
+HWDN.L,Howdens Joinery,ftse100,europe,GBp
+HSBA.L,HSBC,ftse100,europe,GBp
+ICG.L,ICG,ftse100,europe,GBp
+IGG.L,IG Group,ftse100,europe,GBp
+IHG.L,IHG Hotels & Resorts,ftse100,europe,GBp
+IMI.L,IMI,ftse100,europe,GBp
+IMB.L,Imperial Brands,ftse100,europe,GBp
+INF.L,Informa,ftse100,europe,GBp
+IAG.L,International Airlines Group,ftse100,europe,GBp
+ITRK.L,Intertek,ftse100,europe,GBp
+INVP.L,Investec,ftse100,europe,GBp
+ITH.L,Ithaca Energy,ftse100,europe,GBp
+JD.L,JD Sports,ftse100,europe,GBp
+BGEO.L,Lion Finance Group,ftse100,europe,GBp
+KGF.L,Kingfisher plc,ftse100,europe,GBp
+LAND.L,Land Securities,ftse100,europe,GBp
+LGEN.L,Legal & General,ftse100,europe,GBp
+LLOY.L,Lloyds Banking Group,ftse100,europe,GBp
+LMP.L,LondonMetric Property,ftse100,europe,GBp
+LSEG.L,London Stock Exchange Group,ftse100,europe,GBp
+MNG.L,M&G,ftse100,europe,GBp
+MKS.L,Marks & Spencer,ftse100,europe,GBp
+MRO.L,Melrose Industries,ftse100,europe,GBp
+MTLN.L,Metlen Energy & Metals,ftse100,europe,GBp
+NG.L,National Grid plc,ftse100,europe,GBp
+NWG.L,NatWest Group,ftse100,europe,GBp
+NXT.L,Next plc,ftse100,europe,GBp
+PSON.L,Pearson plc,ftse100,europe,GBp
+PSH.L,Pershing Square Holdings,ftse100,europe,GBp
+PCT.L,Polar Capital Technology Trust,ftse100,europe,GBp
+PRU.L,Prudential plc,ftse100,europe,GBp
+RKT.L,Reckitt,ftse100,europe,GBp
+REL.L,RELX,ftse100,europe,GBp
+RTO.L,Rentokil Initial,ftse100,europe,GBp
+RIO.L,Rio Tinto,ftse100,europe,GBp
+RR.L,Rolls-Royce Holdings,ftse100,europe,GBp
+SGE.L,Sage Group,ftse100,europe,GBp
+SBRY.L,Sainsbury's,ftse100,europe,GBp
+SMT.L,Scottish Mortgage Investment Trust,ftse100,europe,GBp
+SGRO.L,Segro,ftse100,europe,GBp
+SVT.L,Severn Trent,ftse100,europe,GBp
+SHEL.L,Shell plc,ftse100,europe,GBp
+SMIN.L,Smiths Group,ftse100,europe,GBp
+SN.L,Smith & Nephew,ftse100,europe,GBp
+SPX.L,Spirax Group,ftse100,europe,GBp
+SSE.L,SSE plc,ftse100,europe,GBp
+STAN.L,Standard Chartered,ftse100,europe,GBp
+SDLF.L,Standard Life,ftse100,europe,GBp
+STJ.L,St. James's Place,ftse100,europe,GBp
+TSCO.L,Tesco,ftse100,europe,GBp
+BBOX.L,Tritax Big Box REIT,ftse100,europe,GBp
+ULVR.L,Unilever,ftse100,europe,GBp
+UU.L,United Utilities,ftse100,europe,GBp
+VOD.L,Vodafone Group,ftse100,europe,GBp
+WEIR.L,Weir,ftse100,europe,GBp
+WTB.L,Whitbread,ftse100,europe,GBp
+WPP.L,WPP,ftse100,europe,GBp

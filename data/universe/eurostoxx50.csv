@@ -1,0 +1,51 @@
+ticker,name,index,region,currency
+ADS.DE,Adidas,eurostoxx50,europe,EUR
+ADYEN.AS,Adyen,eurostoxx50,europe,EUR
+AD.AS,Ahold Delhaize,eurostoxx50,europe,EUR
+AI.PA,Air Liquide,eurostoxx50,europe,EUR
+AIR.PA,Airbus,eurostoxx50,europe,EUR
+ALV.DE,Allianz,eurostoxx50,europe,EUR
+ABI.BR,Anheuser-Busch InBev,eurostoxx50,europe,EUR
+ARGX.BR,Argenx,eurostoxx50,europe,EUR
+ASML.AS,ASML Holding,eurostoxx50,europe,EUR
+CS.PA,Axa,eurostoxx50,europe,EUR
+BAS.DE,BASF,eurostoxx50,europe,EUR
+BAYN.DE,Bayer,eurostoxx50,europe,EUR
+BBVA.MC,BBVA,eurostoxx50,europe,EUR
+SAN.MC,Banco Santander,eurostoxx50,europe,EUR
+BMW.DE,BMW,eurostoxx50,europe,EUR
+BNP.PA,BNP Paribas,eurostoxx50,europe,EUR
+BN.PA,Danone,eurostoxx50,europe,EUR
+DBK.DE,Deutsche Bank,eurostoxx50,europe,EUR
+DB1.DE,Deutsche Börse,eurostoxx50,europe,EUR
+DHL.DE,Deutsche Post,eurostoxx50,europe,EUR
+DTE.DE,Deutsche Telekom,eurostoxx50,europe,EUR
+ENEL.MI,Enel,eurostoxx50,europe,EUR
+ENGI.PA,Engie,eurostoxx50,europe,EUR
+ENI.MI,Eni,eurostoxx50,europe,EUR
+EL.PA,EssilorLuxottica,eurostoxx50,europe,EUR
+RACE.MI,Ferrari,eurostoxx50,europe,EUR
+RMS.PA,Hermès,eurostoxx50,europe,EUR
+IBE.MC,Iberdrola,eurostoxx50,europe,EUR
+ITX.MC,Inditex,eurostoxx50,europe,EUR
+IFX.DE,Infineon Technologies,eurostoxx50,europe,EUR
+INGA.AS,ING Group,eurostoxx50,europe,EUR
+ISP.MI,Intesa Sanpaolo,eurostoxx50,europe,EUR
+OR.PA,L'Oréal,eurostoxx50,europe,EUR
+MC.PA,LVMH Moët Hennessy Louis Vuitton,eurostoxx50,europe,EUR
+MBG.DE,Mercedes-Benz Group,eurostoxx50,europe,EUR
+MUV2.DE,Munich Re,eurostoxx50,europe,EUR
+NOKIA.HE,Nokia,eurostoxx50,europe,EUR
+NDA-FI.HE,Nordea,eurostoxx50,europe,EUR
+PRX.AS,Prosus,eurostoxx50,europe,EUR
+RHM.DE,Rheinmetall,eurostoxx50,europe,EUR
+SAF.PA,Safran,eurostoxx50,europe,EUR
+SGO.PA,Saint-Gobain,eurostoxx50,europe,EUR
+SAN.PA,Sanofi,eurostoxx50,europe,EUR
+SAP.DE,SAP,eurostoxx50,europe,EUR
+SU.PA,Schneider Electric,eurostoxx50,europe,EUR
+SIE.DE,Siemens,eurostoxx50,europe,EUR
+ENR.DE,Siemens Energy,eurostoxx50,europe,EUR
+TTE.PA,TotalEnergies,eurostoxx50,europe,EUR
+DG.PA,Vinci SA,eurostoxx50,europe,EUR
+UCG.MI,UniCredit,eurostoxx50,europe,EUR

@@ -1,0 +1,41 @@
+ticker,name,index,region,currency
+ADS.DE,Adidas,dax40,europe,EUR
+AIR.PA,Airbus,dax40,europe,EUR
+ALV.DE,Allianz,dax40,europe,EUR
+BAS.DE,BASF,dax40,europe,EUR
+BAYN.DE,Bayer,dax40,europe,EUR
+BEI.DE,Beiersdorf,dax40,europe,EUR
+BMW.DE,BMW,dax40,europe,EUR
+BNR.DE,Brenntag,dax40,europe,EUR
+CBK.DE,Commerzbank,dax40,europe,EUR
+CON.DE,Continental,dax40,europe,EUR
+DTG.DE,Daimler Truck,dax40,europe,EUR
+DBK.DE,Deutsche Bank,dax40,europe,EUR
+DB1.DE,Deutsche Börse,dax40,europe,EUR
+DHL.DE,Deutsche Post,dax40,europe,EUR
+DTE.DE,Deutsche Telekom,dax40,europe,EUR
+EOAN.DE,E.ON,dax40,europe,EUR
+FRE.DE,Fresenius,dax40,europe,EUR
+FME.DE,Fresenius Medical Care,dax40,europe,EUR
+G1A.DE,GEA Group,dax40,europe,EUR
+HNR1.DE,Hannover Re,dax40,europe,EUR
+HEI.DE,Heidelberg Materials,dax40,europe,EUR
+HEN3.DE,Henkel,dax40,europe,EUR
+IFX.DE,Infineon Technologies,dax40,europe,EUR
+MBG.DE,Mercedes-Benz Group,dax40,europe,EUR
+MRK.DE,Merck,dax40,europe,EUR
+MTX.DE,MTU Aero Engines,dax40,europe,EUR
+MUV2.DE,Munich Re,dax40,europe,EUR
+PAH3.DE,Porsche SE,dax40,europe,EUR
+QIA.DE,Qiagen,dax40,europe,EUR
+RHM.DE,Rheinmetall,dax40,europe,EUR
+RWE.DE,RWE,dax40,europe,EUR
+SAP.DE,SAP,dax40,europe,EUR
+G24.DE,Scout24,dax40,europe,EUR
+SIE.DE,Siemens,dax40,europe,EUR
+ENR.DE,Siemens Energy,dax40,europe,EUR
+SHL.DE,Siemens Healthineers,dax40,europe,EUR
+SY1.DE,Symrise,dax40,europe,EUR
+VOW3.DE,Volkswagen Group,dax40,europe,EUR
+VNA.DE,Vonovia,dax40,europe,EUR
+ZAL.DE,Zalando,dax40,europe,EUR
