@@ -92,7 +92,7 @@ risk:
 telegram:
   enabled: true                  # TELEGRAM_BOT_TOKEN et TELEGRAM_CHAT_ID en variables d'environnement
   send_chart: true
-  send_empty_summary: false      # message même sans signal
+  send_empty_summary: true       # message même sans signal
   max_signals_per_run: 15
 
 dedup:
