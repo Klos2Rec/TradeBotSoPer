@@ -1,110 +1,173 @@
-# Configuration du scanner. Tous les seuils sont modifiables ici.
-# OWNED BY THE COORDINATOR (contract). Workers may ADD keys under their own
-# section but must not rename existing keys without asking on the board.
-
-# ---------------------------------------------------------------- univers ----
-# Chaque indice : enabled (true/false), region, source Wikipédia, suffixe Yahoo.
+# Configuration du scanner (modifiée depuis l'interface Réglages)
 indices:
-  cac40:       { enabled: true,  region: europe, label: "CAC 40",        wiki: "https://en.wikipedia.org/wiki/CAC_40",                 suffix: ".PA" }
-  sbf120:      { enabled: true,  region: europe, label: "SBF 120",       wiki: "https://fr.wikipedia.org/wiki/SBF_120",                suffix: ".PA" }
-  dax40:       { enabled: true,  region: europe, label: "DAX 40",        wiki: "https://en.wikipedia.org/wiki/DAX",                    suffix: ".DE" }
-  eurostoxx50: { enabled: true,  region: europe, label: "Euro Stoxx 50", wiki: "https://en.wikipedia.org/wiki/EURO_STOXX_50",          suffix: "" }   # tickers already carry exchange suffix
-  ftse100:     { enabled: true,  region: europe, label: "FTSE 100",      wiki: "https://en.wikipedia.org/wiki/FTSE_100_Index",         suffix: ".L" }
-  aex:         { enabled: true,  region: europe, label: "AEX",           wiki: "https://en.wikipedia.org/wiki/AEX_index",              suffix: ".AS" }
-  sp500:       { enabled: true,  region: usa,    label: "S&P 500",       wiki: "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies", suffix: "" }
-  nasdaq100:   { enabled: true,  region: usa,    label: "Nasdaq 100",    wiki: "https://en.wikipedia.org/wiki/Nasdaq-100",             suffix: "" }
-  nikkei225:   { enabled: true,  region: asia,   label: "Nikkei 225",    wiki: "https://en.wikipedia.org/wiki/Nikkei_225",             suffix: ".T" }
-  hangseng:    { enabled: true,  region: asia,   label: "Hang Seng",     wiki: "https://en.wikipedia.org/wiki/Hang_Seng_Index",        suffix: ".HK" }
-
-# Tickers ajoutés à la main (toujours scannés), par région.
+  cac40:
+    enabled: true
+    region: europe
+    label: CAC 40
+    wiki: https://en.wikipedia.org/wiki/CAC_40
+    suffix: .PA
+  sbf120:
+    enabled: true
+    region: europe
+    label: SBF 120
+    wiki: https://fr.wikipedia.org/wiki/SBF_120
+    suffix: .PA
+  dax40:
+    enabled: true
+    region: europe
+    label: DAX 40
+    wiki: https://en.wikipedia.org/wiki/DAX
+    suffix: .DE
+  eurostoxx50:
+    enabled: true
+    region: europe
+    label: Euro Stoxx 50
+    wiki: https://en.wikipedia.org/wiki/EURO_STOXX_50
+    suffix: ''
+  ftse100:
+    enabled: true
+    region: europe
+    label: FTSE 100
+    wiki: https://en.wikipedia.org/wiki/FTSE_100_Index
+    suffix: .L
+  aex:
+    enabled: true
+    region: europe
+    label: AEX
+    wiki: https://en.wikipedia.org/wiki/AEX_index
+    suffix: .AS
+  sp500:
+    enabled: true
+    region: usa
+    label: S&P 500
+    wiki: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+    suffix: ''
+  nasdaq100:
+    enabled: true
+    region: usa
+    label: Nasdaq 100
+    wiki: https://en.wikipedia.org/wiki/Nasdaq-100
+    suffix: ''
+  nikkei225:
+    enabled: true
+    region: asia
+    label: Nikkei 225
+    wiki: https://en.wikipedia.org/wiki/Nikkei_225
+    suffix: .T
+  hangseng:
+    enabled: true
+    region: asia
+    label: Hang Seng
+    wiki: https://en.wikipedia.org/wiki/Hang_Seng_Index
+    suffix: .HK
 extra_tickers:
   europe: []
-  usa: []
+  usa:
+    - BTC-USD
+    - ETH-USD
+    - XRP-USD
+    - SOL-USD
   asia: []
-
-# Indice de référence par région (filtre de marché : indice > MM200).
 market_index:
-  europe: "^STOXX50E"
-  usa: "^GSPC"
-  asia: "^N225"
-
-universe_cache_days: 7          # re-télécharger les listes Wikipédia après N jours
-
-# ---------------------------------------------------------------- données ----
+  europe: ^STOXX50E
+  usa: ^GSPC
+  asia: ^N225
+universe_cache_days: 7
 data:
-  history:                      # profondeur d'historique Yahoo
-    "1d": "2y"                  # >= 200 bougies + marge
-    "1wk": "10y"
-  batch_size: 50                # tickers par requête yfinance
+  history:
+    1d: 2y
+    1wk: 10y
+  batch_size: 50
   retries: 3
-  pause_seconds: 2              # pause entre lots (anti-blocage)
+  pause_seconds: 2
   fallback_stooq: true
-  min_bars: 220                 # instruments avec moins de bougies ignorés
-
-# ------------------------------------------------------------- indicateurs ---
+  min_bars: 220
 indicators:
-  sma: [30, 50, 200]
+  sma:
+    - 30
+    - 50
+    - 200
   rsi_period: 14
   momentum_period: 10
   atr_period: 14
-  volume_avg: { "1d": 20, "1wk": 10 }
-
-# ---------------------------------------------------------------- critères ---
-# required: true => critère éliminatoire ; false => bonus de score seulement.
+  volume_avg:
+    1d: 20
+    1wk: 10
 criteria:
-  trend_ma_order:      { required: true,  weight: 20 }   # MM200 < MM50 < MM30
-  rsi_range:           { required: true,  weight: 15, min: 30, max: 50 }
-  momentum_cross:      { required: true,  weight: 15, max_bars_since_cross: 3 }  # mom10 passe > 0, <= 3 bougies
-  liquidity:           { required: true,  weight: 10 }   # montant échangé moyen >= seuil région
-  volume_confirmation: { required: false, weight: 10, ratio: { "1d": 1.2, "1wk": 1.0 } }
-  no_divergence:       { required: true,  weight: 10, lookback: 60 }  # ni haussière ni baissière
-  reversal_pattern:    { required: true,  weight: 15 }   # figure terminée ou en formation
-  weekly_trend:        { required: false, weight: 5 }    # (signaux journaliers) tendance hebdo haussière
-  market_regime:       { required: false, weight: 0 }    # indice de la région > MM200 (avertissement)
-
+  trend_ma_order:
+    required: true
+    weight: 20
+  rsi_range:
+    required: true
+    weight: 15
+    min: 30
+    max: 50
+  momentum_cross:
+    required: true
+    weight: 15
+    max_bars_since_cross: 3
+  liquidity:
+    required: true
+    weight: 10
+  volume_confirmation:
+    required: false
+    weight: 10
+    ratio:
+      1d: 1.2
+      1wk: 1
+  no_divergence:
+    required: true
+    weight: 10
+    lookback: 60
+  reversal_pattern:
+    required: true
+    weight: 15
+  weekly_trend:
+    required: false
+    weight: 5
+  market_regime:
+    required: false
+    weight: 0
 min_score: 60
-
-liquidity_min_value:            # montant échangé moyen (prix x volume) par jour, devise locale convertie en EUR
+liquidity_min_value:
   europe: 2000000
-  usa: 10000000                 # en USD
+  usa: 10000000
   asia: 2000000
-
-earnings_warning_days: 5        # avertissement si résultats dans N jours
-earnings_exclude: false         # true => éliminer au lieu d'avertir
-
-# ---------------------------------------------------------- figures/niveaux --
+earnings_warning_days: 5
+earnings_exclude: false
 patterns:
-  pivot_order: { "1d": 5, "1wk": 3 }     # largeur des pivots (bougies de chaque côté)
-  lookback: { "1d": 120, "1wk": 104 }
-  forming_tolerance_pct: 3.0             # "prête à casser" si prix à <= 3 % de la ligne de cou
-  completed_max_bars: 5                  # cassure récente (<= N bougies)
-  tolerance_pct: 3.0                     # égalité de deux creux
-
+  pivot_order:
+    1d: 5
+    1wk: 3
+  lookback:
+    1d: 120
+    1wk: 104
+  forming_tolerance_pct: 3
+  completed_max_bars: 5
+  tolerance_pct: 3
 levels:
-  lookback: { "1d": 250, "1wk": 156 }
+  lookback:
+    1d: 250
+    1wk: 156
   cluster_pct: 1.5
   max_levels: 6
-
 risk:
-  atr_stop_mult: 2.0
-
-# ------------------------------------------------------------ notifications --
+  atr_stop_mult: 2
 telegram:
-  enabled: true                  # TELEGRAM_BOT_TOKEN et TELEGRAM_CHAT_ID en variables d'environnement
+  enabled: true
   send_chart: true
-  send_empty_summary: true       # message même sans signal
+  send_empty_summary: true
   max_signals_per_run: 15
-
 dedup:
-  cooldown_days: { "1d": 10, "1wk": 28 }
-
+  cooldown_days:
+    1d: 10
+    1wk: 28
 report:
   enabled: true
-  output_dir: "docs"             # publié par GitHub Pages
+  output_dir: docs
   history_days: 30
-
 paths:
-  cache_dir: "data/cache"
-  universe_dir: "data/universe"
-  state_file: "state/signals.json"
-  charts_dir: "docs/charts"
+  cache_dir: data/cache
+  universe_dir: data/universe
+  state_file: state/signals.json
+  charts_dir: docs/charts
