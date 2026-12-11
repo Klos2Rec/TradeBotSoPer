@@ -178,15 +178,19 @@ def _style_axis(ax: Any) -> None:
 _BOX = dict(boxstyle="round,pad=0.2", facecolor=BG, edgecolor="none", alpha=0.75)
 
 
+DEFAULT_BARS = {"1d": 252, "1wk": 54}  # ~12 derniers mois
+
+
 # ------------------------------------------------------------------- main ---
-def render_chart(signal: Signal, df: pd.DataFrame, path: str, bars: int = 160) -> str:
+def render_chart(signal: Signal, df: pd.DataFrame, path: str, bars: Optional[int] = None) -> str:
     """Render the signal chart to ``path`` (PNG) and return the path.
 
     Also sets ``signal.chart_path``. Raises ValueError if ``df`` is empty.
     """
     if df is None or len(df) == 0:
         raise ValueError("Aucune donnée pour le graphique")
-    d = _prepare(df, bars)
+    n_bars = int(bars) if bars is not None else DEFAULT_BARS.get(signal.timeframe, 252)
+    d = _prepare(df, n_bars)
     if len(d) == 0:
         raise ValueError("Aucune donnée exploitable pour le graphique")
 
