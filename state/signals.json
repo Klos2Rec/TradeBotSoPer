@@ -1,7 +1,9 @@
 {
  "version": 1,
  "last_notified": {
-  "8795.T|1d": "2026-12-11"
+  "8795.T|1d": "2026-12-11",
+  "ETR|1wk": "2026-12-11",
+  "FDX|1wk": "2026-12-11"
  },
  "history": [
   {
@@ -122,6 +124,218 @@
    ],
    "chart_path": "docs/charts/8795.T_1d.png",
    "key": "8795.T|1d",
+   "date": "2026-12-11",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "ETR",
+    "name": "Entergy",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-07T00:00:00",
+   "close": 101.69999694824219,
+   "score": 100.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 107.44743270874024,
+    "sma50": 105.79521423339844,
+    "sma200": 72.95874181747436,
+    "rsi": 44.329074180615414,
+    "mom": 1.4029312133789062,
+    "vol_ratio": 0.9542555696877003,
+    "value_avg": 1730318832.3706086,
+    "atr": 4.948700559789144,
+    "bars_since_cross": 2.0
+   },
+   "patterns": [
+    {
+     "name": "morning_star",
+     "label": "Étoile du matin",
+     "status": "completed",
+     "confidence": 0.5,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-11-30T00:00:00",
+       107.43000030517578
+      ]
+     ],
+     "start": "2026-11-16T00:00:00",
+     "end": "2026-11-30T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 88.71137225258266,
+     "kind": "low_52w",
+     "strength": 4
+    },
+    {
+     "price": 96.01752874804289,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 97.51965811705311,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 103.67375331747202,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 112.9000015258789,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 117.03188452502654,
+     "kind": "high_52w",
+     "strength": 3
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-11",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 91.8025958286639,
+   "target": 103.67375331747202,
+   "risk_reward": 0.2,
+   "warnings": [],
+   "chart_path": "docs/charts/ETR_1wk.png",
+   "key": "ETR|1wk",
+   "date": "2026-12-11",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "FDX",
+    "name": "FedEx",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-07T00:00:00",
+   "close": 300.5199890136719,
+   "score": 100.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 313.0819132486979,
+    "sma50": 301.7744174194336,
+    "sma200": 221.38917503356933,
+    "rsi": 47.980029621515804,
+    "mom": 10.160003662109375,
+    "vol_ratio": 1.0953778875959865,
+    "value_avg": 1937157356.4254518,
+    "atr": 17.868802581116334,
+    "bars_since_cross": 2.0
+   },
+   "patterns": [
+    {
+     "name": "morning_star",
+     "label": "Étoile du matin",
+     "status": "completed",
+     "confidence": 0.5,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-11-30T00:00:00",
+       310.010009765625
+      ]
+     ],
+     "start": "2026-11-16T00:00:00",
+     "end": "2026-11-30T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 272.880187024967,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 281.20882524791574,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 301.81514885063194,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 312.8815766996162,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 323.08212995654134,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 332.0,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-02",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 264.7823838514392,
+   "target": 301.81514885063194,
+   "risk_reward": 0.04,
+   "warnings": [],
+   "chart_path": "docs/charts/FDX_1wk.png",
+   "key": "FDX|1wk",
    "date": "2026-12-11",
    "notified": true
   }
