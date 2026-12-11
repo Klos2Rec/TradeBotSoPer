@@ -1,0 +1,226 @@
+ticker,name,index,region,currency
+6857.T,"the divisor is 29.66435840. That is, every ¥100 change in the adjusted price of a constituent stock results in a 3.3710 unit movement in the index. As of 29 October 2026[update], the company with the largest influence on the index is Advantest",nikkei225,asia,JPY
+9202.T,[clarification needed] Constituents must be highly traded,nikkei225,asia,JPY
+9201.T,"Japan Airlines Co., Ltd.",nikkei225,asia,JPY
+543A.T,Archion Corp.,nikkei225,asia,JPY
+7267.T,"Honda Motor Co., Ltd.",nikkei225,asia,JPY
+7202.T,Isuzu Motors Ltd.,nikkei225,asia,JPY
+7261.T,Mazda Motor Corp.,nikkei225,asia,JPY
+7211.T,Mitsubishi Motors Corp.,nikkei225,asia,JPY
+7201.T,"Nissan Motor Co., Ltd.",nikkei225,asia,JPY
+7270.T,Subaru Corp.,nikkei225,asia,JPY
+7269.T,Suzuki Motor Corp.,nikkei225,asia,JPY
+7203.T,Toyota Motor Corp.,nikkei225,asia,JPY
+7272.T,"Yamaha Motor Company, Ltd.",nikkei225,asia,JPY
+8304.T,"Aozora Bank, Ltd.",nikkei225,asia,JPY
+8331.T,"The Chiba Bank, Ltd.",nikkei225,asia,JPY
+8354.T,"Fukuoka Financial Group, Inc.",nikkei225,asia,JPY
+8306.T,"Mitsubishi UFJ Financial Group, Inc.",nikkei225,asia,JPY
+8411.T,"Mizuho Financial Group, Inc.",nikkei225,asia,JPY
+8308.T,"Resona Holdings, Inc.",nikkei225,asia,JPY
+5831.T,Shizuoka Financial Group,nikkei225,asia,JPY
+8316.T,"Sumitomo Mitsui Financial Group, Inc.",nikkei225,asia,JPY
+8309.T,"Sumitomo Mitsui Trust Holdings, Inc.",nikkei225,asia,JPY
+7186.T,Yokohama Financial Group,nikkei225,asia,JPY
+3407.T,Asahi Kasei Corp.,nikkei225,asia,JPY
+4061.T,"Denka Co., Ltd.",nikkei225,asia,JPY
+4901.T,Fujifilm Holdings Corp.,nikkei225,asia,JPY
+4452.T,Kao Corp.,nikkei225,asia,JPY
+3405.T,"Kuraray Co., Ltd.",nikkei225,asia,JPY
+4188.T,Mitsubishi Chemical Holdings Corp.,nikkei225,asia,JPY
+4183.T,"Mitsui Chemicals, Inc.",nikkei225,asia,JPY
+4021.T,"Nissan Chemical Industries, Ltd.",nikkei225,asia,JPY
+6988.T,Nitto Denko,nikkei225,asia,JPY
+4004.T,Resonac Corp.,nikkei225,asia,JPY
+4063.T,"Shin-Etsu Chemical Co., Ltd.",nikkei225,asia,JPY
+4911.T,"Shiseido Co., Ltd.",nikkei225,asia,JPY
+4005.T,"Sumitomo Chemical Co., Ltd.",nikkei225,asia,JPY
+4043.T,Tokuyama Corporation,nikkei225,asia,JPY
+4042.T,Tosoh Corp.,nikkei225,asia,JPY
+4208.T,"Ube Industries, Ltd.",nikkei225,asia,JPY
+9433.T,KDDI Corp.,nikkei225,asia,JPY
+9432.T,Nippon Telegraph & Telephone Corp.,nikkei225,asia,JPY
+9434.T,SoftBank Corp.,nikkei225,asia,JPY
+9984.T,SoftBank Group Corp.,nikkei225,asia,JPY
+1721.T,Comsys Holdings Corp.,nikkei225,asia,JPY
+1925.T,"Daiwa House Industry Co., Ltd.",nikkei225,asia,JPY
+1808.T,Haseko Corp.,nikkei225,asia,JPY
+1963.T,JGC Corporation,nikkei225,asia,JPY
+1812.T,Kajima Corp.,nikkei225,asia,JPY
+1802.T,Obayashi Corp.,nikkei225,asia,JPY
+1928.T,"Sekisui House, Ltd.",nikkei225,asia,JPY
+1803.T,Shimizu Corp.,nikkei225,asia,JPY
+1801.T,Taisei Corp.,nikkei225,asia,JPY
+6770.T,"Alps Alpine Co., Ltd.",nikkei225,asia,JPY
+7751.T,Canon Inc.,nikkei225,asia,JPY
+6902.T,Denso Corp.,nikkei225,asia,JPY
+6954.T,FANUC Corp.,nikkei225,asia,JPY
+6504.T,"Fuji Electric Co., Ltd.",nikkei225,asia,JPY
+6702.T,Fujitsu Ltd.,nikkei225,asia,JPY
+6501.T,"Hitachi, Ltd.",nikkei225,asia,JPY
+6861.T,Keyence Corp.,nikkei225,asia,JPY
+285A.T,Kioxia Holdings Corp.,nikkei225,asia,JPY
+6971.T,Kyocera Corp.,nikkei225,asia,JPY
+6920.T,Lasertec,nikkei225,asia,JPY
+6479.T,"MinebeaMitsumi, Inc.",nikkei225,asia,JPY
+6503.T,Mitsubishi Electric Corp.,nikkei225,asia,JPY
+6981.T,"Murata Manufacturing Co., Ltd.",nikkei225,asia,JPY
+6701.T,NEC Corp.,nikkei225,asia,JPY
+6594.T,Nidec,nikkei225,asia,JPY
+6645.T,Omron Corp.,nikkei225,asia,JPY
+6752.T,Panasonic Corp.,nikkei225,asia,JPY
+6723.T,Renesas Electronics,nikkei225,asia,JPY
+7752.T,"Ricoh Co., Ltd.",nikkei225,asia,JPY
+6963.T,"Rohm Co., Ltd.",nikkei225,asia,JPY
+7735.T,SCREEN Holdings,nikkei225,asia,JPY
+6724.T,Seiko Epson Corp.,nikkei225,asia,JPY
+6753.T,Sharp Corporation,nikkei225,asia,JPY
+6758.T,Sony Corp.,nikkei225,asia,JPY
+6526.T,Socionext Inc.,nikkei225,asia,JPY
+6976.T,"Taiyo Yuden Co., Ltd.",nikkei225,asia,JPY
+6762.T,TDK Corp.,nikkei225,asia,JPY
+8035.T,Tokyo Electron Ltd.,nikkei225,asia,JPY
+6506.T,"Yaskawa Electric Corporation, Limited",nikkei225,asia,JPY
+6841.T,Yokogawa Electric Corp.,nikkei225,asia,JPY
+9502.T,"Chubu Electric Power Co., Inc.",nikkei225,asia,JPY
+9503.T,"The Kansai Electric Power Co., Inc.",nikkei225,asia,JPY
+9501.T,"Tokyo Electric Power Company Holdings, Incorporated",nikkei225,asia,JPY
+1332.T,Nissui Corporation,nikkei225,asia,JPY
+2802.T,"Ajinomoto Co., Inc.",nikkei225,asia,JPY
+2502.T,"Asahi Group Holdings, Ltd.",nikkei225,asia,JPY
+2914.T,Japan Tobacco Inc.,nikkei225,asia,JPY
+2801.T,Kikkoman Corp.,nikkei225,asia,JPY
+2503.T,"Kirin Holdings Co, Ltd",nikkei225,asia,JPY
+2269.T,"Meiji Holdings Company, Limited",nikkei225,asia,JPY
+2282.T,NH Foods Ltd.,nikkei225,asia,JPY
+2871.T,Nichirei Corp.,nikkei225,asia,JPY
+2002.T,Nisshin Seifun Group Inc.,nikkei225,asia,JPY
+2501.T,Sapporo Holdings Ltd.,nikkei225,asia,JPY
+9532.T,"Osaka Gas Co., Ltd.",nikkei225,asia,JPY
+9531.T,"Tokyo Gas Co., Ltd.",nikkei225,asia,JPY
+5201.T,AGC Inc.,nikkei225,asia,JPY
+5333.T,"NGK Insulators, Ltd.",nikkei225,asia,JPY
+5214.T,"Nippon Electric Glass Co., Ltd.",nikkei225,asia,JPY
+5233.T,Taiheiyo Cement Corp.,nikkei225,asia,JPY
+5301.T,"Tokai Carbon Co., Ltd.",nikkei225,asia,JPY
+5332.T,Toto Ltd.,nikkei225,asia,JPY
+8750.T,"Dai-ichi Life Insurance Company, Limited",nikkei225,asia,JPY
+8725.T,"MS&AD Insurance Group, Inc.",nikkei225,asia,JPY
+8630.T,"Sompo Holdings, Inc.",nikkei225,asia,JPY
+8795.T,"T&D Holdings, Inc.",nikkei225,asia,JPY
+8766.T,"Tokio Marine Holdings, Inc.",nikkei225,asia,JPY
+9147.T,Nippon Express Holdings Inc.,nikkei225,asia,JPY
+9064.T,"Yamato Holdings Co., Ltd.",nikkei225,asia,JPY
+6113.T,Amada Co. Ltd.,nikkei225,asia,JPY
+6367.T,"Daikin Industries, Ltd.",nikkei225,asia,JPY
+6361.T,Ebara Corp.,nikkei225,asia,JPY
+6305.T,"Hitachi Construction Machinery Co., Ltd.",nikkei225,asia,JPY
+7004.T,Kanadevia Corp.,nikkei225,asia,JPY
+7013.T,IHI Corp.,nikkei225,asia,JPY
+5631.T,"The Japan Steel Works, Ltd.",nikkei225,asia,JPY
+6473.T,JTEKT Corp.,nikkei225,asia,JPY
+6301.T,Komatsu Ltd.,nikkei225,asia,JPY
+6326.T,Kubota Corp.,nikkei225,asia,JPY
+7011.T,"Mitsubishi Heavy Industries, Ltd.",nikkei225,asia,JPY
+6471.T,NSK Ltd.,nikkei225,asia,JPY
+6472.T,NTN Corp.,nikkei225,asia,JPY
+6103.T,"Okuma Holdings, Inc.",nikkei225,asia,JPY
+6302.T,"Sumitomo Heavy Industries, Ltd.",nikkei225,asia,JPY
+6273.T,SMC Corporation,nikkei225,asia,JPY
+9107.T,"Kawasaki Kisen Kaisha, Ltd.",nikkei225,asia,JPY
+9104.T,"Mitsui O.S.K. Lines, Ltd.",nikkei225,asia,JPY
+9101.T,Nippon Yusen K.K.,nikkei225,asia,JPY
+1605.T,Inpex Corp.,nikkei225,asia,JPY
+5714.T,"Dowa Holdings Co., Ltd.",nikkei225,asia,JPY
+5803.T,Fujikura Ltd.,nikkei225,asia,JPY
+5801.T,"The Furukawa Electric Co., Ltd.",nikkei225,asia,JPY
+5711.T,Mitsubishi Materials Corp.,nikkei225,asia,JPY
+5706.T,"Mitsui Mining & Smelting Co., Ltd.",nikkei225,asia,JPY
+3436.T,SUMCO Corp.,nikkei225,asia,JPY
+5802.T,"Sumitomo Electric Industries, Ltd.",nikkei225,asia,JPY
+5713.T,"Sumitomo Metal Mining Co., Ltd.",nikkei225,asia,JPY
+8253.T,"Credit Saison Co., Ltd.",nikkei225,asia,JPY
+8697.T,Japan Exchange Group Inc.,nikkei225,asia,JPY
+8591.T,Orix Co.,nikkei225,asia,JPY
+7832.T,"Bandai Namco Holdings, Inc.",nikkei225,asia,JPY
+7912.T,"Dai Nippon Printing Co., Ltd.",nikkei225,asia,JPY
+7911.T,"Toppan Printing Co., Ltd.",nikkei225,asia,JPY
+7951.T,Yamaha Corporation,nikkei225,asia,JPY
+5020.T,Eneos Holdings,nikkei225,asia,JPY
+5019.T,"Idemitsu Kosan Co., Ltd",nikkei225,asia,JPY
+4503.T,Astellas Pharma Inc.,nikkei225,asia,JPY
+4519.T,"Chugai Pharmaceutical Co., Ltd.",nikkei225,asia,JPY
+4568.T,"Daiichi Sankyo Company, Limited",nikkei225,asia,JPY
+4523.T,"Eisai Co., Ltd.",nikkei225,asia,JPY
+4151.T,"Kyowa Hakko Kirin Co., Ltd.",nikkei225,asia,JPY
+4578.T,"Otsuka Holdings Co., Ltd.",nikkei225,asia,JPY
+4506.T,"Sumitomo Dainippon Pharma Co., Ltd.",nikkei225,asia,JPY
+4507.T,"Shionogi & Co., Ltd.",nikkei225,asia,JPY
+4502.T,Takeda Pharmaceutical Company Limited,nikkei225,asia,JPY
+6146.T,Disco Corporation Ltd.,nikkei225,asia,JPY
+7741.T,Hoya Corporation,nikkei225,asia,JPY
+4902.T,"Konica Minolta Holdings, Inc.",nikkei225,asia,JPY
+7731.T,Nikon Corp.,nikkei225,asia,JPY
+7733.T,Olympus Corp.,nikkei225,asia,JPY
+4543.T,Terumo Corp.,nikkei225,asia,JPY
+3861.T,Oji Holdings Corporation,nikkei225,asia,JPY
+9022.T,Central Japan Railway Company,nikkei225,asia,JPY
+9020.T,East Japan Railway Company,nikkei225,asia,JPY
+9008.T,Keio Corp.,nikkei225,asia,JPY
+9009.T,"Keisei Electric Railway Co., Ltd.",nikkei225,asia,JPY
+9007.T,"Odakyu Electric Railway Co., Ltd.",nikkei225,asia,JPY
+9001.T,"Tobu Railway Co., Ltd.",nikkei225,asia,JPY
+9005.T,Tokyu Corp.,nikkei225,asia,JPY
+9021.T,West Japan Railway Company,nikkei225,asia,JPY
+8802.T,"Mitsubishi Estate Co., Ltd.",nikkei225,asia,JPY
+8801.T,"Mitsui Fudosan Co., Ltd",nikkei225,asia,JPY
+8830.T,"Sumitomo Realty & Development Co., Ltd.",nikkei225,asia,JPY
+8804.T,"Tokyo Tatemono Co., Ltd.",nikkei225,asia,JPY
+3289.T,Tokyu Land Corp.,nikkei225,asia,JPY
+8267.T,"Aeon Co., Ltd.",nikkei225,asia,JPY
+9983.T,"Fast Retailing Co., Ltd.",nikkei225,asia,JPY
+3099.T,Isetan Mitsukoshi Holdings Ltd.,nikkei225,asia,JPY
+3086.T,"J. Front Retailing Co., Ltd.",nikkei225,asia,JPY
+8252.T,"Marui Group Co., Ltd.",nikkei225,asia,JPY
+7453.T,"Muji Co., Ltd",nikkei225,asia,JPY
+9843.T,"Nitori Holdings Co., Ltd.",nikkei225,asia,JPY
+7532.T,Pan Pacific International Holdings Corp.,nikkei225,asia,JPY
+3382.T,"Seven & I Holdings Co., Ltd.",nikkei225,asia,JPY
+8233.T,"Takashimaya Co., Ltd.",nikkei225,asia,JPY
+3092.T,"ZOZO Co., Ltd",nikkei225,asia,JPY
+5108.T,Bridgestone Corp.,nikkei225,asia,JPY
+5101.T,"The Yokohama Rubber Co., Ltd.",nikkei225,asia,JPY
+8601.T,Daiwa Securities Group Inc.,nikkei225,asia,JPY
+8604.T,"Nomura Holdings, Inc.",nikkei225,asia,JPY
+6532.T,Baycurrent Inc.,nikkei225,asia,JPY
+4751.T,CyberAgent Inc.,nikkei225,asia,JPY
+2432.T,"Dena Co., Ltd.",nikkei225,asia,JPY
+4324.T,Dentsu Inc.,nikkei225,asia,JPY
+6178.T,"Japan Post Holdings Co., Ltd.",nikkei225,asia,JPY
+9766.T,Konami Corp.,nikkei225,asia,JPY
+4689.T,LY Corporation,nikkei225,asia,JPY
+4385.T,Mercari Inc.,nikkei225,asia,JPY
+2413.T,M3 Inc.,nikkei225,asia,JPY
+3659.T,"Nexon Co., Ltd.",nikkei225,asia,JPY
+7974.T,"Nintendo Co., Ltd.",nikkei225,asia,JPY
+4307.T,Nomura Research Institute Ltd.,nikkei225,asia,JPY
+4661.T,"Oriental Land Co., Ltd.",nikkei225,asia,JPY
+4755.T,Rakuten Inc.,nikkei225,asia,JPY
+6098.T,"Recruit Holdings Co., Ltd.",nikkei225,asia,JPY
+9735.T,"Secom Co., Ltd.",nikkei225,asia,JPY
+3697.T,SHIFT Inc.,nikkei225,asia,JPY
+9602.T,"Toho Co., Ltd.",nikkei225,asia,JPY
+4704.T,Trend Micro Inc.,nikkei225,asia,JPY
+7012.T,"Kawasaki Heavy Industries, Ltd.",nikkei225,asia,JPY
+5411.T,"JFE Holdings, Inc.",nikkei225,asia,JPY
+5406.T,"Kobe Steel, Ltd.",nikkei225,asia,JPY
+5401.T,Nippon Steel Corp.,nikkei225,asia,JPY
+3401.T,Teijin Ltd.,nikkei225,asia,JPY
+3402.T,"Toray Industries, Inc.",nikkei225,asia,JPY
+8001.T,Itochu Corp.,nikkei225,asia,JPY
+8002.T,Marubeni Corp.,nikkei225,asia,JPY
+8058.T,Mitsubishi Corp.,nikkei225,asia,JPY
+8031.T,"Mitsui & Co., Ltd.",nikkei225,asia,JPY
+2768.T,Sojitz Corp.,nikkei225,asia,JPY
+8053.T,Sumitomo Corp.,nikkei225,asia,JPY
+8015.T,Toyota Tsusho Corp.,nikkei225,asia,JPY
