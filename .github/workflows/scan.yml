@@ -166,7 +166,11 @@ jobs:
               exit 0
             fi
             echo "Conflit détecté, rebase (tentative ${attempt}/4)..."
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            if ! git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"; then
+              git checkout --theirs -- docs/ state/ data/universe/ 2>/dev/null || true
+              git add docs/ state/ data/universe/
+              GIT_EDITOR=true git rebase --continue || git rebase --abort
+            fi
             sleep 3
           done
           echo "Échec du push après 4 tentatives."
