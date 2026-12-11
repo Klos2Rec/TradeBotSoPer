@@ -1,0 +1,504 @@
+ticker,name,index,region,currency
+MMM,3M,sp500,usa,USD
+AOS,A. O. Smith,sp500,usa,USD
+ABT,Abbott Laboratories,sp500,usa,USD
+ABBV,AbbVie,sp500,usa,USD
+ACN,Accenture,sp500,usa,USD
+ADBE,Adobe Inc.,sp500,usa,USD
+AMD,Advanced Micro Devices,sp500,usa,USD
+AFL,Aflac,sp500,usa,USD
+A,Agilent Technologies,sp500,usa,USD
+APD,Air Products,sp500,usa,USD
+ABNB,Airbnb,sp500,usa,USD
+AKAM,Akamai Technologies,sp500,usa,USD
+ALB,Albemarle Corporation,sp500,usa,USD
+ARE,Alexandria Real Estate Equities,sp500,usa,USD
+ALGN,Align Technology,sp500,usa,USD
+ALLE,Allegion,sp500,usa,USD
+LNT,Alliant Energy,sp500,usa,USD
+ALL,Allstate,sp500,usa,USD
+GOOGL,Alphabet Inc. (Class A),sp500,usa,USD
+GOOG,Alphabet Inc. (Class C),sp500,usa,USD
+MO,Altria,sp500,usa,USD
+AMZN,Amazon,sp500,usa,USD
+AMCR,Amcor,sp500,usa,USD
+AEE,Ameren,sp500,usa,USD
+AEP,American Electric Power,sp500,usa,USD
+AXP,American Express,sp500,usa,USD
+AIG,American International Group,sp500,usa,USD
+AMT,American Tower,sp500,usa,USD
+AWK,American Water Works,sp500,usa,USD
+AMP,Ameriprise Financial,sp500,usa,USD
+AME,Ametek,sp500,usa,USD
+AMGN,Amgen,sp500,usa,USD
+APH,Amphenol,sp500,usa,USD
+ADI,Analog Devices,sp500,usa,USD
+AON,Aon plc,sp500,usa,USD
+APA,APA Corporation,sp500,usa,USD
+APO,Apollo Global Management,sp500,usa,USD
+AAPL,Apple Inc.,sp500,usa,USD
+AMAT,Applied Materials,sp500,usa,USD
+APP,AppLovin,sp500,usa,USD
+APTV,Aptiv,sp500,usa,USD
+ACGL,Arch Capital Group,sp500,usa,USD
+ADM,Archer Daniels Midland,sp500,usa,USD
+ARES,Ares Management,sp500,usa,USD
+ANET,Arista Networks,sp500,usa,USD
+AJG,Arthur J. Gallagher & Co.,sp500,usa,USD
+AIZ,Assurant,sp500,usa,USD
+T,AT&T,sp500,usa,USD
+ATO,Atmos Energy,sp500,usa,USD
+ADSK,Autodesk,sp500,usa,USD
+ADP,Automatic Data Processing,sp500,usa,USD
+AZO,AutoZone,sp500,usa,USD
+AVY,Avery Dennison,sp500,usa,USD
+AXON,Axon Enterprise,sp500,usa,USD
+BKR,Baker Hughes,sp500,usa,USD
+BALL,Ball Corporation,sp500,usa,USD
+BAC,Bank of America,sp500,usa,USD
+BAX,Baxter International,sp500,usa,USD
+BDX,Becton Dickinson,sp500,usa,USD
+BRK-B,Berkshire Hathaway,sp500,usa,USD
+BBY,Best Buy,sp500,usa,USD
+BIIB,Biogen,sp500,usa,USD
+BLK,BlackRock,sp500,usa,USD
+BX,Blackstone Inc.,sp500,usa,USD
+XYZ,"Block, Inc.",sp500,usa,USD
+BE,Bloom Energy,sp500,usa,USD
+BNY,BNY Mellon,sp500,usa,USD
+BA,Boeing,sp500,usa,USD
+BKNG,Booking Holdings,sp500,usa,USD
+BSX,Boston Scientific,sp500,usa,USD
+BMY,Bristol Myers Squibb,sp500,usa,USD
+AVGO,Broadcom,sp500,usa,USD
+BR,Broadridge Financial Solutions,sp500,usa,USD
+BRO,Brown & Brown,sp500,usa,USD
+BF-B,Brown–Forman,sp500,usa,USD
+BG,Bunge Global,sp500,usa,USD
+BXP,"BXP, Inc.",sp500,usa,USD
+CHRW,C.H. Robinson,sp500,usa,USD
+CDNS,Cadence Design Systems,sp500,usa,USD
+CPT,Camden Property Trust,sp500,usa,USD
+COF,Capital One,sp500,usa,USD
+CAH,Cardinal Health,sp500,usa,USD
+CCL,Carnival Corporation,sp500,usa,USD
+CARR,Carrier Global,sp500,usa,USD
+CVNA,Carvana,sp500,usa,USD
+CASY,Casey's,sp500,usa,USD
+CAT,Caterpillar Inc.,sp500,usa,USD
+CBOE,Cboe Global Markets,sp500,usa,USD
+CBRE,CBRE Group,sp500,usa,USD
+CDW,CDW Corporation,sp500,usa,USD
+COR,Cencora,sp500,usa,USD
+CNC,Centene Corporation,sp500,usa,USD
+CNP,CenterPoint Energy,sp500,usa,USD
+CF,CF Industries,sp500,usa,USD
+CRL,Charles River Laboratories,sp500,usa,USD
+SCHW,Charles Schwab Corporation,sp500,usa,USD
+CHTR,Charter Communications,sp500,usa,USD
+CVX,Chevron Corporation,sp500,usa,USD
+CMG,Chipotle Mexican Grill,sp500,usa,USD
+CB,Chubb Limited,sp500,usa,USD
+CHD,Church & Dwight,sp500,usa,USD
+CIEN,Ciena,sp500,usa,USD
+CI,Cigna,sp500,usa,USD
+CINF,Cincinnati Financial,sp500,usa,USD
+CTAS,Cintas,sp500,usa,USD
+CSCO,Cisco,sp500,usa,USD
+C,Citigroup,sp500,usa,USD
+CFG,Citizens Financial Group,sp500,usa,USD
+CLX,Clorox,sp500,usa,USD
+CME,CME Group,sp500,usa,USD
+CMS,CMS Energy,sp500,usa,USD
+KO,Coca-Cola Company (The),sp500,usa,USD
+CTSH,Cognizant,sp500,usa,USD
+COHR,Coherent Corp.,sp500,usa,USD
+COIN,Coinbase,sp500,usa,USD
+CL,Colgate-Palmolive,sp500,usa,USD
+CMCSA,Comcast,sp500,usa,USD
+FIX,Comfort Systems USA,sp500,usa,USD
+COP,ConocoPhillips,sp500,usa,USD
+ED,Consolidated Edison,sp500,usa,USD
+STZ,Constellation Brands,sp500,usa,USD
+CEG,Constellation Energy,sp500,usa,USD
+COO,Cooper Companies (The),sp500,usa,USD
+CPRT,Copart,sp500,usa,USD
+GLW,Corning Inc.,sp500,usa,USD
+CPAY,Corpay,sp500,usa,USD
+CSGP,CoStar Group,sp500,usa,USD
+COST,Costco,sp500,usa,USD
+CRH,CRH plc,sp500,usa,USD
+CRWD,CrowdStrike,sp500,usa,USD
+CCI,Crown Castle,sp500,usa,USD
+CSX,CSX Corporation,sp500,usa,USD
+CMI,Cummins,sp500,usa,USD
+CVS,CVS Health,sp500,usa,USD
+DHR,Danaher Corporation,sp500,usa,USD
+DRI,Darden Restaurants,sp500,usa,USD
+DDOG,Datadog,sp500,usa,USD
+DVA,DaVita,sp500,usa,USD
+DECK,Deckers Brands,sp500,usa,USD
+DE,Deere & Company,sp500,usa,USD
+DELL,Dell Technologies,sp500,usa,USD
+DAL,Delta Air Lines,sp500,usa,USD
+DVN,Devon Energy,sp500,usa,USD
+DXCM,Dexcom,sp500,usa,USD
+FANG,Diamondback Energy,sp500,usa,USD
+DLR,Digital Realty,sp500,usa,USD
+DG,Dollar General,sp500,usa,USD
+DLTR,Dollar Tree,sp500,usa,USD
+D,Dominion Energy,sp500,usa,USD
+DPZ,Domino's,sp500,usa,USD
+DASH,DoorDash,sp500,usa,USD
+DOV,Dover Corporation,sp500,usa,USD
+DOW,Dow Inc.,sp500,usa,USD
+DHI,D. R. Horton,sp500,usa,USD
+DTE,DTE Energy,sp500,usa,USD
+DUK,Duke Energy,sp500,usa,USD
+DD,DuPont,sp500,usa,USD
+ETN,Eaton Corporation,sp500,usa,USD
+EBAY,eBay Inc.,sp500,usa,USD
+ECHO,EchoStar,sp500,usa,USD
+ECL,Ecolab,sp500,usa,USD
+EIX,Edison International,sp500,usa,USD
+EW,Edwards Lifesciences,sp500,usa,USD
+ELV,Elevance Health,sp500,usa,USD
+EME,Emcor,sp500,usa,USD
+EMR,Emerson Electric,sp500,usa,USD
+ETR,Entergy,sp500,usa,USD
+EOG,EOG Resources,sp500,usa,USD
+EQT,EQT Corporation,sp500,usa,USD
+EFX,Equifax,sp500,usa,USD
+EQIX,Equinix,sp500,usa,USD
+ERIE,Erie Indemnity,sp500,usa,USD
+ESS,Essex Property Trust,sp500,usa,USD
+EL,Estée Lauder Companies (The),sp500,usa,USD
+EG,Everest Group,sp500,usa,USD
+EVRG,Evergy,sp500,usa,USD
+P,Everpure,sp500,usa,USD
+ES,Eversource Energy,sp500,usa,USD
+EXC,Exelon,sp500,usa,USD
+EXE,Expand Energy,sp500,usa,USD
+EXPE,Expedia Group,sp500,usa,USD
+EXPD,Expeditors International,sp500,usa,USD
+EXR,Extra Space Storage,sp500,usa,USD
+XOM,ExxonMobil,sp500,usa,USD
+FFIV,"F5, Inc.",sp500,usa,USD
+FDS,FactSet,sp500,usa,USD
+FICO,Fair Isaac,sp500,usa,USD
+FAST,Fastenal,sp500,usa,USD
+FRT,Federal Realty Investment Trust,sp500,usa,USD
+FDX,FedEx,sp500,usa,USD
+FDXF,FedEx Freight,sp500,usa,USD
+FERG,Ferguson Enterprises,sp500,usa,USD
+FIS,Fidelity National Information Services,sp500,usa,USD
+FITB,Fifth Third Bancorp,sp500,usa,USD
+FSLR,First Solar,sp500,usa,USD
+FE,FirstEnergy,sp500,usa,USD
+FISV,Fiserv,sp500,usa,USD
+FLEX,Flex Ltd.,sp500,usa,USD
+F,Ford Motor Company,sp500,usa,USD
+FTNT,Fortinet,sp500,usa,USD
+FTV,Fortive,sp500,usa,USD
+FOXA,Fox Corporation (Class A),sp500,usa,USD
+FOX,Fox Corporation (Class B),sp500,usa,USD
+BEN,Franklin Resources,sp500,usa,USD
+FCX,Freeport-McMoRan,sp500,usa,USD
+GRMN,Garmin,sp500,usa,USD
+IT,Gartner,sp500,usa,USD
+GE,GE Aerospace,sp500,usa,USD
+GEHC,GE HealthCare,sp500,usa,USD
+GEV,GE Vernova,sp500,usa,USD
+GEN,Gen Digital,sp500,usa,USD
+GNRC,Generac,sp500,usa,USD
+GD,General Dynamics,sp500,usa,USD
+GIS,General Mills,sp500,usa,USD
+GM,General Motors,sp500,usa,USD
+GPC,Genuine Parts Company,sp500,usa,USD
+GILD,Gilead Sciences,sp500,usa,USD
+GPN,Global Payments,sp500,usa,USD
+GL,Globe Life,sp500,usa,USD
+GDDY,GoDaddy,sp500,usa,USD
+GS,Goldman Sachs,sp500,usa,USD
+HAL,Halliburton,sp500,usa,USD
+HIG,Hartford (The),sp500,usa,USD
+HAS,Hasbro,sp500,usa,USD
+HCA,HCA Healthcare,sp500,usa,USD
+DOC,Healthpeak Properties,sp500,usa,USD
+HSIC,Henry Schein,sp500,usa,USD
+HSY,Hershey Company (The),sp500,usa,USD
+HPE,Hewlett Packard Enterprise,sp500,usa,USD
+HLT,Hilton Worldwide,sp500,usa,USD
+HD,Home Depot (The),sp500,usa,USD
+HONA,Honeywell Aerospace,sp500,usa,USD
+HON,Honeywell Technologies,sp500,usa,USD
+HRL,Hormel Foods,sp500,usa,USD
+HST,Host Hotels & Resorts,sp500,usa,USD
+HWM,Howmet Aerospace,sp500,usa,USD
+HPQ,HP Inc.,sp500,usa,USD
+HUBB,Hubbell Incorporated,sp500,usa,USD
+HUM,Humana,sp500,usa,USD
+HBAN,Huntington Bancshares,sp500,usa,USD
+HII,Huntington Ingalls Industries,sp500,usa,USD
+IBM,IBM,sp500,usa,USD
+IEX,IDEX Corporation,sp500,usa,USD
+IDXX,Idexx Laboratories,sp500,usa,USD
+ITW,Illinois Tool Works,sp500,usa,USD
+ILMN,"Illumina, Inc.",sp500,usa,USD
+INCY,Incyte,sp500,usa,USD
+IR,Ingersoll Rand,sp500,usa,USD
+PODD,Insulet Corporation,sp500,usa,USD
+INTC,Intel,sp500,usa,USD
+IBKR,Interactive Brokers,sp500,usa,USD
+ICE,Intercontinental Exchange,sp500,usa,USD
+IFF,International Flavors & Fragrances,sp500,usa,USD
+IP,International Paper,sp500,usa,USD
+INTU,Intuit,sp500,usa,USD
+ISRG,Intuitive Surgical,sp500,usa,USD
+IVZ,Invesco,sp500,usa,USD
+INVH,Invitation Homes,sp500,usa,USD
+IQV,IQVIA,sp500,usa,USD
+IRM,Iron Mountain,sp500,usa,USD
+JBHT,J.B. Hunt,sp500,usa,USD
+JBL,Jabil,sp500,usa,USD
+JKHY,Jack Henry & Associates,sp500,usa,USD
+J,Jacobs Solutions,sp500,usa,USD
+JNJ,Johnson & Johnson,sp500,usa,USD
+JCI,Johnson Controls,sp500,usa,USD
+JPM,JPMorgan Chase,sp500,usa,USD
+KDP,Keurig Dr Pepper,sp500,usa,USD
+KEY,KeyCorp,sp500,usa,USD
+KEYS,Keysight Technologies,sp500,usa,USD
+KMB,Kimberly-Clark,sp500,usa,USD
+KIM,Kimco Realty,sp500,usa,USD
+KMI,Kinder Morgan,sp500,usa,USD
+KKR,KKR & Co.,sp500,usa,USD
+KLAC,KLA Corporation,sp500,usa,USD
+KHC,Kraft Heinz,sp500,usa,USD
+KR,Kroger,sp500,usa,USD
+LHX,L3Harris,sp500,usa,USD
+LH,Labcorp,sp500,usa,USD
+LRCX,Lam Research,sp500,usa,USD
+LVS,Las Vegas Sands,sp500,usa,USD
+LDOS,Leidos,sp500,usa,USD
+LEN,Lennar,sp500,usa,USD
+LII,Lennox International,sp500,usa,USD
+LLY,Lilly (Eli),sp500,usa,USD
+LIN,Linde plc,sp500,usa,USD
+LYV,Live Nation Entertainment,sp500,usa,USD
+LMT,Lockheed Martin,sp500,usa,USD
+L,Loews Corporation,sp500,usa,USD
+LOW,Lowe's,sp500,usa,USD
+LULU,Lululemon Athletica,sp500,usa,USD
+LITE,Lumentum,sp500,usa,USD
+LYB,LyondellBasell,sp500,usa,USD
+MTB,M&T Bank,sp500,usa,USD
+MPC,Marathon Petroleum,sp500,usa,USD
+MAR,Marriott International,sp500,usa,USD
+MRSH,Marsh McLennan,sp500,usa,USD
+MLM,Martin Marietta Materials,sp500,usa,USD
+MRVL,Marvell Technology,sp500,usa,USD
+MAS,Masco,sp500,usa,USD
+MA,Mastercard,sp500,usa,USD
+MKC,McCormick & Company,sp500,usa,USD
+MCD,McDonald's,sp500,usa,USD
+MCK,McKesson,sp500,usa,USD
+MDT,Medtronic,sp500,usa,USD
+MRK,Merck & Co.,sp500,usa,USD
+META,Meta Platforms,sp500,usa,USD
+MET,MetLife,sp500,usa,USD
+MTD,Mettler Toledo,sp500,usa,USD
+MGM,MGM Resorts,sp500,usa,USD
+MCHP,Microchip Technology,sp500,usa,USD
+MU,Micron Technology,sp500,usa,USD
+MSFT,Microsoft,sp500,usa,USD
+MAA,Mid-America Apartment Communities,sp500,usa,USD
+MRNA,Moderna,sp500,usa,USD
+MDLZ,Mondelez International,sp500,usa,USD
+MPWR,Monolithic Power Systems,sp500,usa,USD
+MNST,Monster Beverage,sp500,usa,USD
+MCO,Moody's Corporation,sp500,usa,USD
+MS,Morgan Stanley,sp500,usa,USD
+MOS,Mosaic Company (The),sp500,usa,USD
+MSI,Motorola Solutions,sp500,usa,USD
+MSCI,MSCI,sp500,usa,USD
+NDAQ,"Nasdaq, Inc.",sp500,usa,USD
+NTAP,NetApp,sp500,usa,USD
+NFLX,Netflix,sp500,usa,USD
+NEM,Newmont,sp500,usa,USD
+NWSA,News Corp (Class A),sp500,usa,USD
+NWS,News Corp (Class B),sp500,usa,USD
+NEE,NextEra Energy,sp500,usa,USD
+NKE,"Nike, Inc.",sp500,usa,USD
+NI,NiSource,sp500,usa,USD
+NDSN,Nordson Corporation,sp500,usa,USD
+NSC,Norfolk Southern,sp500,usa,USD
+NTRS,Northern Trust,sp500,usa,USD
+NOC,Northrop Grumman,sp500,usa,USD
+NCLH,Norwegian Cruise Line Holdings,sp500,usa,USD
+NRG,NRG Energy,sp500,usa,USD
+NUE,Nucor,sp500,usa,USD
+NVDA,Nvidia,sp500,usa,USD
+NVR,"NVR, Inc.",sp500,usa,USD
+NXPI,NXP Semiconductors,sp500,usa,USD
+ORLY,O'Reilly Automotive,sp500,usa,USD
+OXY,Occidental Petroleum,sp500,usa,USD
+OKTA,"Okta, Inc.",sp500,usa,USD
+ODFL,Old Dominion,sp500,usa,USD
+OMC,Omnicom Group,sp500,usa,USD
+ON,ON Semiconductor,sp500,usa,USD
+OKE,Oneok,sp500,usa,USD
+ORCL,Oracle Corporation,sp500,usa,USD
+OTIS,Otis Worldwide,sp500,usa,USD
+PCAR,Paccar,sp500,usa,USD
+PKG,Packaging Corporation of America,sp500,usa,USD
+PLTR,Palantir Technologies,sp500,usa,USD
+PANW,Palo Alto Networks,sp500,usa,USD
+PH,Parker Hannifin,sp500,usa,USD
+PAYX,Paychex,sp500,usa,USD
+PYPL,PayPal,sp500,usa,USD
+PNR,Pentair,sp500,usa,USD
+PEP,PepsiCo,sp500,usa,USD
+PFE,Pfizer,sp500,usa,USD
+PCG,PG&E Corporation,sp500,usa,USD
+PM,Philip Morris International,sp500,usa,USD
+PSX,Phillips 66,sp500,usa,USD
+PNW,Pinnacle West Capital,sp500,usa,USD
+PNC,PNC Financial Services,sp500,usa,USD
+PPG,PPG Industries,sp500,usa,USD
+PPL,PPL Corporation,sp500,usa,USD
+PFG,Principal Financial Group,sp500,usa,USD
+PG,Procter & Gamble,sp500,usa,USD
+PGR,Progressive Corporation,sp500,usa,USD
+PLD,Prologis,sp500,usa,USD
+PRU,Prudential Financial,sp500,usa,USD
+PTC,PTC Inc.,sp500,usa,USD
+PEG,Public Service Enterprise Group,sp500,usa,USD
+PSA,Public Storage,sp500,usa,USD
+PHM,PulteGroup,sp500,usa,USD
+Q,Qnity Electronics,sp500,usa,USD
+QCOM,Qualcomm,sp500,usa,USD
+PWR,Quanta Services,sp500,usa,USD
+DGX,Quest Diagnostics,sp500,usa,USD
+RL,Ralph Lauren Corporation,sp500,usa,USD
+RJF,Raymond James Financial,sp500,usa,USD
+RDDT,Reddit,sp500,usa,USD
+O,Realty Income,sp500,usa,USD
+REG,Regency Centers,sp500,usa,USD
+REGN,Regeneron Pharmaceuticals,sp500,usa,USD
+RF,Regions Financial Corporation,sp500,usa,USD
+RSG,Republic Services,sp500,usa,USD
+RMD,ResMed,sp500,usa,USD
+RVTY,Revvity,sp500,usa,USD
+HOOD,Robinhood Markets,sp500,usa,USD
+RKT,Rocket Companies,sp500,usa,USD
+ROK,Rockwell Automation,sp500,usa,USD
+ROL,"Rollins, Inc.",sp500,usa,USD
+ROP,Roper Technologies,sp500,usa,USD
+ROST,Ross Stores,sp500,usa,USD
+RCL,Royal Caribbean Group,sp500,usa,USD
+RTX,RTX Corporation,sp500,usa,USD
+SPGI,S&P Global,sp500,usa,USD
+CRM,Salesforce,sp500,usa,USD
+SNDK,Sandisk,sp500,usa,USD
+SBAC,SBA Communications,sp500,usa,USD
+SLB,Schlumberger,sp500,usa,USD
+STX,Seagate Technology,sp500,usa,USD
+SRE,Sempra,sp500,usa,USD
+NOW,ServiceNow,sp500,usa,USD
+SN,SharkNinja,sp500,usa,USD
+SHW,Sherwin-Williams,sp500,usa,USD
+SPG,Simon Property Group,sp500,usa,USD
+SKYD,Skydance,sp500,usa,USD
+SWKS,Skyworks Solutions,sp500,usa,USD
+SJM,J.M. Smucker Company (The),sp500,usa,USD
+SW,Smurfit Westrock,sp500,usa,USD
+SNA,Snap-on,sp500,usa,USD
+SOLV,Solventum,sp500,usa,USD
+SO,Southern Company,sp500,usa,USD
+LUV,Southwest Airlines,sp500,usa,USD
+SWK,Stanley Black & Decker,sp500,usa,USD
+SBUX,Starbucks,sp500,usa,USD
+STT,State Street Corporation,sp500,usa,USD
+STLD,Steel Dynamics,sp500,usa,USD
+STE,Steris,sp500,usa,USD
+SYK,Stryker Corporation,sp500,usa,USD
+SMCI,Supermicro,sp500,usa,USD
+SYF,Synchrony Financial,sp500,usa,USD
+SNPS,Synopsys,sp500,usa,USD
+SYY,Sysco,sp500,usa,USD
+TMUS,T-Mobile US,sp500,usa,USD
+TROW,T. Rowe Price,sp500,usa,USD
+TTWO,Take-Two Interactive,sp500,usa,USD
+TPR,"Tapestry, Inc.",sp500,usa,USD
+TRGP,Targa Resources,sp500,usa,USD
+TGT,Target Corporation,sp500,usa,USD
+TEL,TE Connectivity,sp500,usa,USD
+TDY,Teledyne Technologies,sp500,usa,USD
+TER,Teradyne,sp500,usa,USD
+TSLA,"Tesla, Inc.",sp500,usa,USD
+TXN,Texas Instruments,sp500,usa,USD
+TPL,Texas Pacific Land Corporation,sp500,usa,USD
+TXT,Textron,sp500,usa,USD
+TMO,Thermo Fisher Scientific,sp500,usa,USD
+TJX,TJX Companies,sp500,usa,USD
+TKO,TKO Group Holdings,sp500,usa,USD
+TSCO,Tractor Supply,sp500,usa,USD
+TT,Trane Technologies,sp500,usa,USD
+TDG,TransDigm Group,sp500,usa,USD
+TRV,Travelers Companies (The),sp500,usa,USD
+TRMB,Trimble Inc.,sp500,usa,USD
+TFC,Truist Financial,sp500,usa,USD
+TWLO,Twilio,sp500,usa,USD
+TYL,Tyler Technologies,sp500,usa,USD
+TSN,Tyson Foods,sp500,usa,USD
+USB,U.S. Bancorp,sp500,usa,USD
+UBER,Uber,sp500,usa,USD
+UDR,"UDR, Inc.",sp500,usa,USD
+ULTA,Ulta Beauty,sp500,usa,USD
+UNP,Union Pacific Corporation,sp500,usa,USD
+UAL,United Airlines Holdings,sp500,usa,USD
+UPS,United Parcel Service,sp500,usa,USD
+URI,United Rentals,sp500,usa,USD
+UNH,UnitedHealth Group,sp500,usa,USD
+UHS,Universal Health Services,sp500,usa,USD
+VLO,Valero Energy,sp500,usa,USD
+VEEV,Veeva Systems,sp500,usa,USD
+VTR,Ventas,sp500,usa,USD
+VLTO,Veralto,sp500,usa,USD
+VRSN,Verisign,sp500,usa,USD
+VRSK,Verisk Analytics,sp500,usa,USD
+VZ,Verizon,sp500,usa,USD
+VRTX,Vertex Pharmaceuticals,sp500,usa,USD
+VRT,Vertiv,sp500,usa,USD
+VTRS,Viatris,sp500,usa,USD
+VICI,Vici Properties,sp500,usa,USD
+V,Visa Inc.,sp500,usa,USD
+VST,Vistra Corp.,sp500,usa,USD
+VMRK,Vivmark Residential,sp500,usa,USD
+VMC,Vulcan Materials Company,sp500,usa,USD
+VYLR,Vylor,sp500,usa,USD
+WRB,W. R. Berkley Corporation,sp500,usa,USD
+GWW,W. W. Grainger,sp500,usa,USD
+WAB,Wabtec,sp500,usa,USD
+WMT,Walmart,sp500,usa,USD
+DIS,Walt Disney Company (The),sp500,usa,USD
+WM,Waste Management,sp500,usa,USD
+WAT,Waters Corporation,sp500,usa,USD
+WEC,WEC Energy Group,sp500,usa,USD
+WFC,Wells Fargo,sp500,usa,USD
+WELL,Welltower,sp500,usa,USD
+WST,West Pharmaceutical Services,sp500,usa,USD
+WDC,Western Digital,sp500,usa,USD
+WY,Weyerhaeuser,sp500,usa,USD
+WSM,"Williams-Sonoma, Inc.",sp500,usa,USD
+WMB,Williams Companies,sp500,usa,USD
+WTW,Willis Towers Watson,sp500,usa,USD
+WDAY,"Workday, Inc.",sp500,usa,USD
+WYNN,Wynn Resorts,sp500,usa,USD
+XEL,Xcel Energy,sp500,usa,USD
+XYL,Xylem Inc.,sp500,usa,USD
+YUM,Yum! Brands,sp500,usa,USD
+ZBRA,Zebra Technologies,sp500,usa,USD
+ZBH,Zimmer Biomet,sp500,usa,USD
+ZTS,Zoetis,sp500,usa,USD

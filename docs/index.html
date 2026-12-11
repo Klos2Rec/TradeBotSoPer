@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanner d'actions – Rapport</title>
+<style>
+:root {
+  --bg: #131722; --card: #1c212e; --card2: #181c28; --border: #2a2e39;
+  --text: #d1d4dc; --muted: #8a8f9c; --up: #26a69a; --down: #ef5350; --accent: #42a5f5; --warn: #ffb74d;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+       background: var(--bg); color: var(--text); line-height: 1.45; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 24px 18px 48px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+         gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 24px; }
+header h1 { margin: 0; font-size: 1.5rem; }
+.meta { color: var(--muted); font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 14px; }
+h2 { font-size: 1.15rem; margin: 28px 0 14px; color: #eceff4; }
+.empty { background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+         padding: 18px; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+        overflow: hidden; display: flex; flex-direction: column; }
+.card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;
+             padding: 14px 16px 10px; border-bottom: 1px solid var(--border); }
+.ticker { font-weight: 700; font-size: 1.1rem; }
+.sub { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
+.badge { padding: 4px 9px; border-radius: 999px; font-weight: 700; font-size: 0.85rem; white-space: nowrap; }
+.badge-high { background: rgba(38,166,154,0.18); color: var(--up); border: 1px solid rgba(38,166,154,0.4); }
+.badge-mid { background: rgba(255,183,77,0.16); color: var(--warn); border: 1px solid rgba(255,183,77,0.4); }
+.thumb { display: block; background: #0f131c; border-bottom: 1px solid var(--border); }
+.thumb img { width: 100%; height: auto; display: block; }
+.card-body { padding: 12px 16px 14px; font-size: 0.88rem; display: flex; flex-direction: column; gap: 8px; }
+.kv { display: flex; flex-wrap: wrap; gap: 12px; }
+.kv span { color: var(--muted); }
+.kv strong { color: var(--text); }
+.pills { display: flex; flex-wrap: wrap; gap: 5px; }
+.pill { font-size: 0.75rem; padding: 2px 7px; border-radius: 4px; background: var(--card2); border: 1px solid var(--border); }
+.pill-ok { border-color: rgba(38,166,154,0.45); color: #80cbc4; }
+.pill-ko { border-color: rgba(239,83,80,0.45); color: #ef9a9a; }
+.warn { color: var(--warn); font-size: 0.84rem; }
+.ev { color: #81d4fa; font-size: 0.84rem; }
+.toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+.toolbar input { background: var(--card); color: var(--text); border: 1px solid var(--border);
+                 border-radius: 6px; padding: 6px 10px; font-size: 0.9rem; min-width: 240px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; background: var(--card); }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+th, td { padding: 9px 11px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+th { background: var(--card2); color: var(--muted); font-weight: 600; cursor: pointer; user-select: none; }
+th:hover { color: var(--text); }
+th.asc::after { content: " ▲"; font-size: 0.7rem; }
+th.desc::after { content: " ▼"; font-size: 0.7rem; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: rgba(255,255,255,0.025); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--border);
+         color: var(--muted); font-size: 0.82rem; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Scanner d'actions</h1>
+<div class="meta"><span>Mis à jour le 11/12/2026</span><span>Région : Usa</span><span>Unité : Journalier</span><span>500 actions analysées</span><span>0 signal(aux)</span><span>3 erreur(s)</span><span>Durée : 62 s</span></div>
+</header>
+<section><h2>Signaux du dernier scan (0)</h2><div class="empty">Aucun signal détecté lors de ce scan.</div></section>
+<section><h2>Historique des 30 derniers jours</h2><div class="empty">Aucun signal enregistré sur cette période.</div></section>
+<footer>Information automatique à titre indicatif uniquement — ne constitue pas un conseil en investissement.</footer>
+</div>
+<script>
+(function () {
+  var table = document.getElementById('history-table');
+  if (!table) return;
+  var tbody = table.querySelector('tbody');
+  var headers = table.querySelectorAll('th[data-col]');
+  headers.forEach(function (th, idx) {
+    th.addEventListener('click', function () {
+      var asc = !th.classList.contains('asc');
+      headers.forEach(function (h) { h.classList.remove('asc', 'desc'); });
+      th.classList.add(asc ? 'asc' : 'desc');
+      var rows = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
+      var isNum = th.getAttribute('data-type') === 'num';
+      rows.sort(function (a, b) {
+        var av = a.children[idx].getAttribute('data-sort') || a.children[idx].textContent.trim();
+        var bv = b.children[idx].getAttribute('data-sort') || b.children[idx].textContent.trim();
+        if (isNum) {
+          var an = parseFloat(av); var bn = parseFloat(bv);
+          if (isNaN(an)) an = -1e18;
+          if (isNaN(bn)) bn = -1e18;
+          return asc ? an - bn : bn - an;
+        }
+        return asc ? av.localeCompare(bv, 'fr') : bv.localeCompare(av, 'fr');
+      });
+      rows.forEach(function (r) { tbody.appendChild(r); });
+    });
+  });
+  var filter = document.getElementById('history-filter');
+  if (filter) {
+    filter.addEventListener('input', function () {
+      var q = filter.value.toLowerCase();
+      tbody.querySelectorAll('tr').forEach(function (r) {
+        r.style.display = r.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
