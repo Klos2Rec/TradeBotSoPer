@@ -1,0 +1,173 @@
+name: Scanner d'actions
+
+on:
+  schedule:
+    # Heures en UTC :
+    # Asie (clôture Tokyo/Hong Kong) : lun-ven 09:00 UTC (10h/11h Paris)
+    - cron: '0 9 * * 1-5'
+    # Europe (clôture Euronext/Xetra/LSE) : lun-ven 17:15 UTC (18h15/19h15 Paris)
+    - cron: '15 17 * * 1-5'
+    # USA (clôture NYSE/Nasdaq) : lun-ven 21:45 UTC (22h45/23h45 Paris)
+    - cron: '45 21 * * 1-5'
+    # Hebdomadaire (toutes régions) : samedi 08:00 UTC (09h/10h Paris)
+    - cron: '0 8 * * 6'
+
+  workflow_dispatch:
+    inputs:
+      region:
+        description: "Région à scanner"
+        required: true
+        default: "europe"
+        type: choice
+        options:
+          - europe
+          - usa
+          - asia
+          - all
+      timeframe:
+        description: "Unité de temps"
+        required: true
+        default: "1d"
+        type: choice
+        options:
+          - "1d"
+          - "1wk"
+      tickers:
+        description: "Tickers spécifiques (optionnel, ex: AIR.PA,AAPL)"
+        required: false
+        default: ""
+        type: string
+      dry_run:
+        description: "Mode test (aucun envoi Telegram, aucune sauvegarde)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Installer Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Installer les dépendances
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Déterminer les paramètres du scan
+        id: params
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_REGION: ${{ inputs.region }}
+          INPUT_TIMEFRAME: ${{ inputs.timeframe }}
+          INPUT_TICKERS: ${{ inputs.tickers }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            case "$SCHEDULE" in
+              "0 9 * * 1-5")
+                REGION="asia"
+                TIMEFRAME="1d"
+                ;;
+              "15 17 * * 1-5")
+                REGION="europe"
+                TIMEFRAME="1d"
+                ;;
+              "45 21 * * 1-5")
+                REGION="usa"
+                TIMEFRAME="1d"
+                ;;
+              "0 8 * * 6")
+                REGION="all"
+                TIMEFRAME="1wk"
+                ;;
+              *)
+                REGION="all"
+                TIMEFRAME="1d"
+                ;;
+            esac
+            TICKERS=""
+            DRY_RUN="false"
+          else
+            REGION="${INPUT_REGION:-europe}"
+            TIMEFRAME="${INPUT_TIMEFRAME:-1d}"
+            TICKERS="${INPUT_TICKERS:-}"
+            DRY_RUN="${INPUT_DRY_RUN:-false}"
+          fi
+          echo "region=$REGION" >> "$GITHUB_OUTPUT"
+          echo "timeframe=$TIMEFRAME" >> "$GITHUB_OUTPUT"
+          echo "tickers=$TICKERS" >> "$GITHUB_OUTPUT"
+          echo "dry_run=$DRY_RUN" >> "$GITHUB_OUTPUT"
+          echo "Paramètres : region=$REGION timeframe=$TIMEFRAME tickers='$TICKERS' dry_run=$DRY_RUN"
+
+      - name: Lancer le scanner
+        shell: bash
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MPLBACKEND: Agg
+          REGION: ${{ steps.params.outputs.region }}
+          TIMEFRAME: ${{ steps.params.outputs.timeframe }}
+          TICKERS: ${{ steps.params.outputs.tickers }}
+          DRY_RUN: ${{ steps.params.outputs.dry_run }}
+        run: |
+          ARGS=(--region "$REGION" --timeframe "$TIMEFRAME")
+          if [ -n "$TICKERS" ]; then
+            ARGS+=(--tickers "$TICKERS")
+          fi
+          if [ "$DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          python -m scanner "${ARGS[@]}"
+
+      - name: Enregistrer l'état, les graphiques et le rapport
+        if: steps.params.outputs.dry_run != 'true'
+        shell: bash
+        env:
+          REGION: ${{ steps.params.outputs.region }}
+          TIMEFRAME: ${{ steps.params.outputs.timeframe }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          mkdir -p state docs data/universe
+          git add state/ docs/ data/universe/
+
+          if git diff --cached --quiet; then
+            echo "Aucun changement à enregistrer."
+            exit 0
+          fi
+
+          git commit -m "chore(scan): ${REGION} ${TIMEFRAME} $(date -u +%Y-%m-%d)"
+
+          for attempt in 1 2 3 4; do
+            if git push; then
+              echo "Push réussi."
+              exit 0
+            fi
+            echo "Conflit détecté, rebase (tentative ${attempt}/4)..."
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            sleep 3
+          done
+          echo "Échec du push après 4 tentatives."
+          exit 1
