@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#131722">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <title>Scanner d'actions – Rapport</title>
 <style>
 :root {
@@ -15,9 +18,13 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .wrap { max-width: 1320px; margin: 0 auto; padding: 24px 18px 48px; }
-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
          gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 24px; }
 header h1 { margin: 0; font-size: 1.5rem; }
+.nav-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 8px;
+           background: var(--card); border: 1px solid var(--border); color: var(--text);
+           font-size: 0.88rem; font-weight: 600; }
+.nav-btn:hover { background: #242a3a; text-decoration: none; }
 .meta { color: var(--muted); font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 14px; }
 h2 { font-size: 1.15rem; margin: 28px 0 14px; color: #eceff4; }
 .empty { background: var(--card); border: 1px solid var(--border); border-radius: 8px;
@@ -65,9 +72,10 @@ footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--border
 <div class="wrap">
 <header>
 <h1>Scanner d'actions</h1>
-<div class="meta"><span>Mis à jour le 11/12/2026</span><span>Région : All</span><span>Unité : Journalier</span><span>1025 actions analysées</span><span>1 signal(aux)</span><span>4 erreur(s)</span><span>Durée : 348 s</span></div>
+<div class="meta"><span>Mis à jour le 11/12/2026</span><span>Région : Europe</span><span>Unité : Journalier</span><span>216 actions analysées</span><span>0 signal(aux)</span><span>Durée : 27 s</span></div>
+<a class="nav-btn" href="settings.html">⚙️ Réglages</a>
 </header>
-<section><h2>Signaux du dernier scan (1)</h2><div class="grid"><article class="card"><div class="card-head"><div><div class="ticker"><a href="https://finance.yahoo.com/quote/8795.T" target="_blank" rel="noopener">8795.T</a></div><div class="sub">T&amp;D Holdings, Inc. · Nikkei 225 · Journalier</div></div><span class="badge badge-high">88/100</span></div><a class="thumb" href="charts/8795.T_1d.png" target="_blank" rel="noopener"><img src="charts/8795.T_1d.png" alt="Graphique 8795.T" loading="lazy"></a><div class="card-body"><div class="kv"><span>Clôture <strong>4 856 JPY</strong></span><span>Date <strong>10/12/2026</strong></span><span>RSI <strong>48.7</strong></span><span>Stop <strong>4 668</strong></span><span>Objectif <strong>5 214</strong></span><span>R:R <strong>1.9</strong></span></div><div><strong>Figures :</strong> Double creux (en formation)</div><div class="ev">📅 Résultats (12/02/2027) · Ex-dividende (30/03/2027)</div><div class="warn">⚠️ Indice de référence sous sa MM200 (marché baissier)</div><div class="pills"><span class="pill pill-ok">✅ Tendance MM200 &lt; MM50 &lt; MM30</span><span class="pill pill-ok">✅ RSI entre 30 et 50</span><span class="pill pill-ok">✅ Momentum 10 repasse au-dessus de 0</span><span class="pill pill-ok">✅ Liquidité suffisante</span><span class="pill pill-ko">❌ Volume en hausse</span><span class="pill pill-ok">✅ Aucune divergence RSI</span><span class="pill pill-ok">✅ Figure de retournement haussière</span><span class="pill pill-ko">❌ Tendance hebdomadaire haussière</span><span class="pill pill-ko">❌ Marché au-dessus de sa MM200</span></div></div></article></div></section>
+<section><h2>Signaux du dernier scan (0)</h2><div class="empty">Aucun signal détecté lors de ce scan.</div></section>
 <section><h2>Historique des 30 derniers jours</h2><div class="toolbar"><input id="history-filter" type="search" placeholder="Filtrer (ticker, nom, indice, figure…)" aria-label="Filtrer"><span class="sub">1 entrée(s)</span></div><div class="table-wrap"><table id="history-table"><thead><tr><th data-col="0">Date</th><th data-col="1">Ticker</th><th data-col="2">Nom</th><th data-col="3">Indice</th><th data-col="4">Unité</th><th data-col="5" data-type="num" class="num">Score</th><th data-col="6" data-type="num" class="num">Clôture</th><th data-col="7" data-type="num" class="num">RSI</th><th data-col="8">Figure</th><th data-col="9">Stop / Objectif</th><th>Graphique</th></tr></thead><tbody><tr><td data-sort="2026-12-11">11/12/2026</td><td><a href="https://finance.yahoo.com/quote/8795.T" target="_blank" rel="noopener"><strong>8795.T</strong></a></td><td>T&amp;D Holdings, Inc.</td><td>Nikkei 225</td><td>Journalier</td><td class="num" data-sort="88.2">88</td><td class="num" data-sort="4856.0">4 856</td><td class="num" data-sort="48.709782808160824">48.7</td><td>Double creux (en formation)</td><td>S 4 668 / O 5 214 / R:R 1.9</td><td><a href="charts/8795.T_1d.png" target="_blank" rel="noopener">Voir</a></td></tr></tbody></table></div></section>
 <footer>Information automatique à titre indicatif uniquement — ne constitue pas un conseil en investissement.</footer>
 </div>
