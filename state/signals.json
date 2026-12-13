@@ -3,7 +3,8 @@
  "last_notified": {
   "8795.T|1d": "2026-12-11",
   "ETR|1wk": "2026-12-11",
-  "FDX|1wk": "2026-12-11"
+  "FDX|1wk": "2026-12-11",
+  "BXP|1wk": "2026-12-12"
  },
  "history": [
   {
@@ -337,6 +338,132 @@
    "chart_path": "docs/charts/FDX_1wk.png",
    "key": "FDX|1wk",
    "date": "2026-12-11",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "BXP",
+    "name": "BXP, Inc.",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-07T00:00:00",
+   "close": 63.02000045776367,
+   "score": 100.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 64.19040171305339,
+    "sma50": 61.490873641967774,
+    "sma200": 59.9410650062561,
+    "rsi": 49.79216531383152,
+    "mom": 2.5699996948242188,
+    "vol_ratio": 1.0891436972962651,
+    "value_avg": 417429852.7887058,
+    "atr": 3.51843871357022,
+    "bars_since_cross": 2.0
+   },
+   "patterns": [
+    {
+     "name": "falling_wedge",
+     "label": "Biseau descendant",
+     "status": "forming",
+     "confidence": 0.5,
+     "neckline": 64.44172694388244,
+     "target": 74.08993265785207,
+     "points": [
+      [
+       "2025-11-03T00:00:00",
+       64.97468299281353
+      ],
+      [
+       "2026-03-09T00:00:00",
+       47.985890553077276
+      ],
+      [
+       "2026-07-27T00:00:00",
+       74.08993265785207
+      ],
+      [
+       "2026-08-24T00:00:00",
+       71.43044032678726
+      ],
+      [
+       "2026-10-12T00:00:00",
+       57.33000183105469
+      ],
+      [
+       "2026-11-02T00:00:00",
+       67.0199966430664
+      ]
+     ],
+     "start": "2025-11-03T00:00:00",
+     "end": "2026-12-07T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 58.040309981173905,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 61.96279466082027,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 63.10627957345019,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 64.97468299281353,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 66.66609554941017,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 68.19507443795699,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-26",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 55.98312303062323,
+   "target": 74.08993265785207,
+   "risk_reward": 1.57,
+   "warnings": [],
+   "chart_path": "docs/charts/BXP_1wk.png",
+   "key": "BXP|1wk",
+   "date": "2026-12-12",
    "notified": true
   }
  ],
