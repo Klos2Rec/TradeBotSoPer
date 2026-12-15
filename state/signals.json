@@ -4,7 +4,9 @@
   "8795.T|1d": "2026-12-11",
   "ETR|1wk": "2026-12-11",
   "FDX|1wk": "2026-12-11",
-  "BXP|1wk": "2026-12-12"
+  "BXP|1wk": "2026-12-12",
+  "0002.HK|1d": "2026-12-15",
+  "0386.HK|1d": "2026-12-15"
  },
  "history": [
   {
@@ -464,6 +466,250 @@
    "chart_path": "docs/charts/BXP_1wk.png",
    "key": "BXP|1wk",
    "date": "2026-12-12",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "0002.HK",
+    "name": "CLP Holdings Limited",
+    "index": "hangseng",
+    "region": "asia",
+    "currency": "HKD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-15T00:00:00",
+   "close": 78.19999694824219,
+   "score": 100.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 79.66434834798177,
+    "sma50": 78.27749710083008,
+    "sma200": 75.29621337890624,
+    "rsi": 44.11614497464047,
+    "mom": 0.17999267578125,
+    "vol_ratio": 0.4436696051691884,
+    "value_avg": 342461977.4430935,
+    "atr": 1.2473634185304316,
+    "bars_since_cross": 2.0
+   },
+   "patterns": [
+    {
+     "name": "triple_bottom",
+     "label": "Triple creux",
+     "status": "forming",
+     "confidence": 0.6419123214895167,
+     "neckline": 78.71439361572266,
+     "target": 83.42634306528511,
+     "points": [
+      [
+       "2026-09-02T00:00:00",
+       75.24242730314504
+      ],
+      [
+       "2026-09-10T00:00:00",
+       78.71439361572266
+      ],
+      [
+       "2026-09-17T00:00:00",
+       75.29203322187438
+      ],
+      [
+       "2026-10-07T00:00:00",
+       74.0024441661602
+      ]
+     ],
+     "start": "2026-09-02T00:00:00",
+     "end": "2026-12-15T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 70.39365104030823,
+     "kind": "support",
+     "strength": 6
+    },
+    {
+     "price": 72.50931578012673,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 74.53175981857534,
+     "kind": "support",
+     "strength": 9
+    },
+    {
+     "price": 76.78577683207365,
+     "kind": "support",
+     "strength": 5
+    },
+    {
+     "price": 78.61729125935983,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 81.54156531478881,
+     "kind": "high_52w",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-25",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 75.70527011118132,
+   "target": 83.42634306528511,
+   "risk_reward": 2.09,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/0002.HK_1d.png",
+   "key": "0002.HK|1d",
+   "date": "2026-12-15",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "0386.HK",
+    "name": "Sinopec Corp",
+    "index": "hangseng",
+    "region": "asia",
+    "currency": "HKD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-15T00:00:00",
+   "close": 4.445000171661377,
+   "score": 87.2,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 4.585166676839193,
+    "sma50": 4.577200002670288,
+    "sma200": 4.392404923439026,
+    "rsi": 44.78402842505215,
+    "mom": 0.03500032424926758,
+    "vol_ratio": 0.5494775944973352,
+    "value_avg": 466878353.4175398,
+    "atr": 0.09620474469789117,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "bullish_engulfing",
+     "label": "Avalement haussier",
+     "status": "completed",
+     "confidence": 0.45,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-15T00:00:00",
+       4.349999904632568
+      ]
+     ],
+     "start": "2026-12-11T00:00:00",
+     "end": "2026-12-15T00:00:00"
+    },
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-14T00:00:00",
+       4.315000057220459
+      ]
+     ],
+     "start": "2026-12-10T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 4.2228483213967465,
+     "kind": "support",
+     "strength": 5
+    },
+    {
+     "price": 4.335542037677871,
+     "kind": "support",
+     "strength": 5
+    },
+    {
+     "price": 4.414999961853027,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 4.498227196047524,
+     "kind": "resistance",
+     "strength": 3
+    },
+    {
+     "price": 4.627500057220459,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 4.7914465169597795,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-03-22",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 4.349999904632568,
+   "target": 4.498227196047524,
+   "risk_reward": 0.56,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/0386.HK_1d.png",
+   "key": "0386.HK|1d",
+   "date": "2026-12-15",
    "notified": true
   }
  ],
