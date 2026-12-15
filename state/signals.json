@@ -9,7 +9,9 @@
   "0386.HK|1d": "2026-12-15",
   "RACE.MI|1d": "2026-12-15",
   "ITX.MC|1d": "2026-12-15",
-  "DSY.PA|1d": "2026-12-15"
+  "DSY.PA|1d": "2026-12-15",
+  "VRTX|1d": "2026-12-15",
+  "MDT|1d": "2026-12-15"
  },
  "history": [
   {
@@ -1088,6 +1090,251 @@
    ],
    "chart_path": "docs/charts/DSY.PA_1d.png",
    "key": "DSY.PA|1d",
+   "date": "2026-12-15",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "VRTX",
+    "name": "Vertex Pharmaceuticals",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-15T00:00:00",
+   "close": 527.7479248046875,
+   "score": 93.1,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 537.6472635904948,
+    "sma50": 529.4073596191406,
+    "sma200": 489.63184020996096,
+    "rsi": 47.28905010321215,
+    "mom": 8.0179443359375,
+    "vol_ratio": 0.11653342464931332,
+    "value_avg": 708191797.9321167,
+    "atr": 16.49597697654711,
+    "bars_since_cross": 1.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.6173484770806722,
+     "neckline": 529.8900146484375,
+     "target": 563.6300354003906,
+     "points": [
+      [
+       "2026-09-21T00:00:00",
+       501.010009765625
+      ],
+      [
+       "2026-09-28T00:00:00",
+       529.8900146484375
+      ],
+      [
+       "2026-10-05T00:00:00",
+       496.1499938964844
+      ]
+     ],
+     "start": "2026-09-21T00:00:00",
+     "end": "2026-12-15T00:00:00"
+    },
+    {
+     "name": "morning_star",
+     "label": "Étoile du matin",
+     "status": "completed",
+     "confidence": 0.5,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-14T00:00:00",
+       521.1699829101562
+      ]
+     ],
+     "start": "2026-12-10T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 485.5333251953125,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 499.2633310953776,
+     "kind": "support",
+     "strength": 6
+    },
+    {
+     "price": 507.9200134277344,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 531.7799987792969,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 547.2949829101562,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 557.9700012207031,
+     "kind": "resistance",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-11",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 496.1499938964844,
+   "target": 563.6300354003906,
+   "risk_reward": 1.14,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/VRTX_1d.png",
+   "key": "VRTX|1d",
+   "date": "2026-12-15",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "MDT",
+    "name": "Medtronic",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-15T00:00:00",
+   "close": 93.20999908447266,
+   "score": 92.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 97.76999969482422,
+    "sma50": 96.00379974365234,
+    "sma200": 86.99592685699463,
+    "rsi": 43.90491444453069,
+    "mom": 0.09999847412109375,
+    "vol_ratio": 0.1166317890355896,
+    "value_avg": 846720658.4985657,
+    "atr": 2.5074199685679748,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "piercing",
+     "label": "Ligne pénétrante",
+     "status": "completed",
+     "confidence": 0.4,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-11T00:00:00",
+       89.63999938964844
+      ]
+     ],
+     "start": "2026-12-09T00:00:00",
+     "end": "2026-12-11T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 83.73827534266405,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 85.25524882907683,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 87.51307038738203,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 89.36706844678812,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 93.62068883528589,
+     "kind": "resistance",
+     "strength": 6
+    },
+    {
+     "price": 98.79058950887702,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2026-12-23",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    },
+    {
+     "date": "2027-02-23",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 89.63999938964844,
+   "target": 93.62068883528589,
+   "risk_reward": 0.12,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/MDT_1d.png",
+   "key": "MDT|1d",
    "date": "2026-12-15",
    "notified": true
   }
