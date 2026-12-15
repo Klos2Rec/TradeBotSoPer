@@ -6,7 +6,10 @@
   "FDX|1wk": "2026-12-11",
   "BXP|1wk": "2026-12-12",
   "0002.HK|1d": "2026-12-15",
-  "0386.HK|1d": "2026-12-15"
+  "0386.HK|1d": "2026-12-15",
+  "RACE.MI|1d": "2026-12-15",
+  "ITX.MC|1d": "2026-12-15",
+  "DSY.PA|1d": "2026-12-15"
  },
  "history": [
   {
@@ -709,6 +712,382 @@
    ],
    "chart_path": "docs/charts/0386.HK_1d.png",
    "key": "0386.HK|1d",
+   "date": "2026-12-15",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "RACE.MI",
+    "name": "Ferrari",
+    "index": "eurostoxx50",
+    "region": "europe",
+    "currency": "EUR"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-15T00:00:00",
+   "close": 366.95001220703125,
+   "score": 93.3,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 371.6583312988281,
+    "sma50": 364.2589984130859,
+    "sma200": 330.9432786560059,
+    "rsi": 47.68863993733303,
+    "mom": 1.6500244140625,
+    "vol_ratio": 0.18669225819741048,
+    "value_avg": 143913103.09499207,
+    "atr": 8.631812057382326,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "triple_bottom",
+     "label": "Triple creux",
+     "status": "forming",
+     "confidence": 0.6613258770468081,
+     "neckline": 375.6000061035156,
+     "target": 410.75,
+     "points": [
+      [
+       "2026-09-09T00:00:00",
+       344.3999938964844
+      ],
+      [
+       "2026-10-05T00:00:00",
+       340.45001220703125
+      ],
+      [
+       "2026-11-03T00:00:00",
+       375.6000061035156
+      ],
+      [
+       "2026-11-03T00:00:00",
+       341.8999938964844
+      ]
+     ],
+     "start": "2026-09-09T00:00:00",
+     "end": "2026-12-15T00:00:00"
+    },
+    {
+     "name": "bullish_engulfing",
+     "label": "Avalement haussier",
+     "status": "completed",
+     "confidence": 0.45,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-11T00:00:00",
+       368.70001220703125
+      ]
+     ],
+     "start": "2026-12-09T00:00:00",
+     "end": "2026-12-11T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 326.4825598011196,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 340.7874984741211,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 351.46665445963544,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 360.78333536783856,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 370.6999969482422,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 390.70001220703125,
+     "kind": "high_52w",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-09",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 349.6863880922666,
+   "target": 410.75,
+   "risk_reward": 2.54,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/RACE.MI_1d.png",
+   "key": "RACE.MI|1d",
+   "date": "2026-12-15",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "ITX.MC",
+    "name": "Inditex",
+    "index": "eurostoxx50",
+    "region": "europe",
+    "currency": "EUR"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-15T00:00:00",
+   "close": 58.400001525878906,
+   "score": 93.2,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 59.048000208536784,
+    "sma50": 57.41411247253418,
+    "sma200": 54.06696102142334,
+    "rsi": 49.21882738714558,
+    "mom": 0.7000007629394531,
+    "vol_ratio": 0.11726044108204592,
+    "value_avg": 94970169.03158359,
+    "atr": 1.091076141903814,
+    "bars_since_cross": 1.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.6359847082416082,
+     "neckline": 59.400001525878906,
+     "target": 61.720001220703125,
+     "points": [
+      [
+       "2026-11-20T00:00:00",
+       57.31999969482422
+      ],
+      [
+       "2026-11-25T00:00:00",
+       59.400001525878906
+      ],
+      [
+       "2026-12-01T00:00:00",
+       57.08000183105469
+      ]
+     ],
+     "start": "2026-11-20T00:00:00",
+     "end": "2026-12-15T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 52.15109385855859,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 53.595673735131854,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 56.20196577982227,
+     "kind": "support",
+     "strength": 6
+    },
+    {
+     "price": 57.45913682633084,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 58.509128663092035,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 60.79999923706055,
+     "kind": "high_52w",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-03-10",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 57.08000183105469,
+   "target": 61.720001220703125,
+   "risk_reward": 2.52,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/ITX.MC_1d.png",
+   "key": "ITX.MC|1d",
+   "date": "2026-12-15",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "DSY.PA",
+    "name": "Dassault Systèmes",
+    "index": "cac40",
+    "region": "europe",
+    "currency": "EUR"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-15T00:00:00",
+   "close": 23.1200008392334,
+   "score": 92.2,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 23.770000139872234,
+    "sma50": 23.676400146484376,
+    "sma200": 20.4654825592041,
+    "rsi": 48.180645184890835,
+    "mom": 0.5300006866455078,
+    "vol_ratio": 0.08142260386576673,
+    "value_avg": 67808335.21763372,
+    "atr": 0.6154527475512357,
+    "bars_since_cross": 1.0
+   },
+   "patterns": [
+    {
+     "name": "bullish_engulfing",
+     "label": "Avalement haussier",
+     "status": "completed",
+     "confidence": 0.45,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-14T00:00:00",
+       22.420000076293945
+      ]
+     ],
+     "start": "2026-12-10T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    },
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-11T00:00:00",
+       22.25
+      ]
+     ],
+     "start": "2026-12-09T00:00:00",
+     "end": "2026-12-11T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 21.770000457763672,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 22.43000030517578,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 22.8080128782826,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 23.18000030517578,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 23.908204767374517,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 24.628507883811583,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-03",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 22.420000076293945,
+   "target": 23.18000030517578,
+   "risk_reward": 0.09,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/DSY.PA_1d.png",
+   "key": "DSY.PA|1d",
    "date": "2026-12-15",
    "notified": true
   }
