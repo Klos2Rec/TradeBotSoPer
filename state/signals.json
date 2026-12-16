@@ -11,7 +11,8 @@
   "ITX.MC|1d": "2026-12-15",
   "DSY.PA|1d": "2026-12-15",
   "VRTX|1d": "2026-12-15",
-  "MDT|1d": "2026-12-15"
+  "MDT|1d": "2026-12-15",
+  "9007.T|1d": "2026-12-16"
  },
  "history": [
   {
@@ -1336,6 +1337,131 @@
    "chart_path": "docs/charts/MDT_1d.png",
    "key": "MDT|1d",
    "date": "2026-12-15",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "9007.T",
+    "name": "Odakyu Electric Railway Co., Ltd.",
+    "index": "nikkei225",
+    "region": "asia",
+    "currency": "JPY"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-16T00:00:00",
+   "close": 1772.5,
+   "score": 93.4,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 1790.5333333333333,
+    "sma50": 1768.7,
+    "sma200": 1691.0392749023438,
+    "rsi": 48.73867520275809,
+    "mom": 10.5,
+    "vol_ratio": 0.35459500660994947,
+    "value_avg": 2242267492.5,
+    "atr": 34.37770155455635,
+    "bars_since_cross": 2.0
+   },
+   "patterns": [
+    {
+     "name": "triple_bottom",
+     "label": "Triple creux",
+     "status": "forming",
+     "confidence": 0.671417307313227,
+     "neckline": 1796.0,
+     "target": 1901.0,
+     "points": [
+      [
+       "2026-09-30T00:00:00",
+       1692.0
+      ],
+      [
+       "2026-10-08T00:00:00",
+       1691.0
+      ],
+      [
+       "2026-10-26T00:00:00",
+       1796.0
+      ],
+      [
+       "2026-10-29T00:00:00",
+       1705.5
+      ]
+     ],
+     "start": "2026-09-30T00:00:00",
+     "end": "2026-12-16T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 1616.2640692773596,
+     "kind": "support",
+     "strength": 6
+    },
+    {
+     "price": 1678.0450510113526,
+     "kind": "support",
+     "strength": 6
+    },
+    {
+     "price": 1709.4315004939897,
+     "kind": "support",
+     "strength": 5
+    },
+    {
+     "price": 1745.1287969405955,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 1788.187190674233,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 1864.0,
+     "kind": "high_52w",
+     "strength": 6
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-11",
+     "kind": "earnings",
+     "label": "Résultats"
+    },
+    {
+     "date": "2027-03-30",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    }
+   ],
+   "stop": 1703.7445968908874,
+   "target": 1901.0,
+   "risk_reward": 1.87,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/9007.T_1d.png",
+   "key": "9007.T|1d",
+   "date": "2026-12-16",
    "notified": true
   }
  ],
