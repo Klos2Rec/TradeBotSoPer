@@ -13,7 +13,8 @@
   "VRTX|1d": "2026-12-15",
   "MDT|1d": "2026-12-15",
   "9007.T|1d": "2026-12-16",
-  "SGE.L|1d": "2026-12-16"
+  "SGE.L|1d": "2026-12-16",
+  "BEI.DE|1d": "2026-12-16"
  },
  "history": [
   {
@@ -1630,6 +1631,114 @@
    ],
    "chart_path": "docs/charts/SGE.L_1d.png",
    "key": "SGE.L|1d",
+   "date": "2026-12-16",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "BEI.DE",
+    "name": "Beiersdorf",
+    "index": "dax40",
+    "region": "europe",
+    "currency": "EUR"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-15T00:00:00",
+   "close": 80.80000305175781,
+   "score": 96.8,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 82.14866663614909,
+    "sma50": 81.7363998413086,
+    "sma200": 76.8155288696289,
+    "rsi": 47.77284334453888,
+    "mom": 0.26000213623046875,
+    "vol_ratio": 1.2142518615156355,
+    "value_avg": 33963370.05346527,
+    "atr": 1.6493440360701999,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-15T00:00:00",
+       79.37999725341797
+      ]
+     ],
+     "start": "2026-12-11T00:00:00",
+     "end": "2026-12-15T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 74.91333516438802,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 76.9346268014841,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 78.57714826672196,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 80.61000061035156,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 82.92500114440918,
+     "kind": "resistance",
+     "strength": 4
+    },
+    {
+     "price": 85.04000091552734,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-03-01",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 79.37999725341797,
+   "target": 82.92500114440918,
+   "risk_reward": 1.5,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/BEI.DE_1d.png",
+   "key": "BEI.DE|1d",
    "date": "2026-12-16",
    "notified": true
   }
