@@ -12,7 +12,8 @@
   "DSY.PA|1d": "2026-12-15",
   "VRTX|1d": "2026-12-15",
   "MDT|1d": "2026-12-15",
-  "9007.T|1d": "2026-12-16"
+  "9007.T|1d": "2026-12-16",
+  "SGE.L|1d": "2026-12-16"
  },
  "history": [
   {
@@ -1461,6 +1462,174 @@
    ],
    "chart_path": "docs/charts/9007.T_1d.png",
    "key": "9007.T|1d",
+   "date": "2026-12-16",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "SGE.L",
+    "name": "Sage Group",
+    "index": "ftse100",
+    "region": "europe",
+    "currency": "GBp"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-14T00:00:00",
+   "close": 1150.0,
+   "score": 93.2,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 1156.3333333333333,
+    "sma50": 1141.68,
+    "sma200": 966.5063760375976,
+    "rsi": 49.97133787995781,
+    "mom": 1.0,
+    "vol_ratio": 1.1501185752066119,
+    "value_avg": 3675346358.875,
+    "atr": 28.881493086521296,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.6349033816425121,
+     "neckline": 1176.5,
+     "target": 1249.0,
+     "points": [
+      [
+       "2026-11-19T00:00:00",
+       1104.0
+      ],
+      [
+       "2026-11-27T00:00:00",
+       1176.5
+      ],
+      [
+       "2026-12-03T00:00:00",
+       1109.0
+      ]
+     ],
+     "start": "2026-11-19T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    },
+    {
+     "name": "falling_wedge",
+     "label": "Biseau descendant",
+     "status": "forming",
+     "confidence": 0.5,
+     "neckline": 1154.4209183673463,
+     "target": 1208.0,
+     "points": [
+      [
+       "2026-10-29T00:00:00",
+       1124.5
+      ],
+      [
+       "2026-11-05T00:00:00",
+       1208.0
+      ],
+      [
+       "2026-11-13T00:00:00",
+       1193.0
+      ],
+      [
+       "2026-11-19T00:00:00",
+       1104.0
+      ],
+      [
+       "2026-11-27T00:00:00",
+       1176.5
+      ],
+      [
+       "2026-12-03T00:00:00",
+       1109.0
+      ]
+     ],
+     "start": "2026-10-29T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    },
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-11T00:00:00",
+       1121.0
+      ]
+     ],
+     "start": "2026-12-09T00:00:00",
+     "end": "2026-12-11T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 956.7999877929688,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 1038.159392629521,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 1105.9292238188625,
+     "kind": "support",
+     "strength": 5
+    },
+    {
+     "price": 1125.696805839659,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 1189.3333333333333,
+     "kind": "resistance",
+     "strength": 3
+    },
+    {
+     "price": 1208.0,
+     "kind": "high_52w",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-07",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    }
+   ],
+   "stop": 1104.0,
+   "target": 1249.0,
+   "risk_reward": 2.15,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/SGE.L_1d.png",
+   "key": "SGE.L|1d",
    "date": "2026-12-16",
    "notified": true
   }
