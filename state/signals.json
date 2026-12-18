@@ -15,7 +15,9 @@
   "9007.T|1d": "2026-12-16",
   "SGE.L|1d": "2026-12-16",
   "BEI.DE|1d": "2026-12-16",
-  "KR|1d": "2026-12-18"
+  "KR|1d": "2026-12-18",
+  "3861.T|1d": "2026-12-18",
+  "7974.T|1d": "2026-12-18"
  },
  "history": [
   {
@@ -1848,6 +1850,272 @@
    ],
    "chart_path": "docs/charts/KR_1d.png",
    "key": "KR|1d",
+   "date": "2026-12-18",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "3861.T",
+    "name": "Oji Holdings Corporation",
+    "index": "nikkei225",
+    "region": "asia",
+    "currency": "JPY"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-17T00:00:00",
+   "close": 838.2999877929688,
+   "score": 88.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 836.2633341471354,
+    "sma50": 833.3380017089844,
+    "sma200": 830.5546633911133,
+    "rsi": 49.36173172352022,
+    "mom": 4.20001220703125,
+    "vol_ratio": 1.0339682994366466,
+    "value_avg": 2805659882.7478027,
+    "atr": 13.59305192100876,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "inverse_head_shoulders",
+     "label": "Épaule-Tête-Épaule inversée",
+     "status": "forming",
+     "confidence": 0.6,
+     "neckline": 848.1571306501116,
+     "target": 906.2142857142858,
+     "points": [
+      [
+       "2026-10-08T00:00:00",
+       818.9000244140625
+      ],
+      [
+       "2026-11-05T00:00:00",
+       852.2999877929688
+      ],
+      [
+       "2026-11-06T00:00:00",
+       794.0999755859375
+      ],
+      [
+       "2026-11-16T00:00:00",
+       851.2999877929688
+      ],
+      [
+       "2026-11-24T00:00:00",
+       807.0999755859375
+      ]
+     ],
+     "start": "2026-10-08T00:00:00",
+     "end": "2026-12-17T00:00:00"
+    },
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.5954308844407668,
+     "neckline": 851.2999877929688,
+     "target": 908.5,
+     "points": [
+      [
+       "2026-11-06T00:00:00",
+       794.0999755859375
+      ],
+      [
+       "2026-11-16T00:00:00",
+       851.2999877929688
+      ],
+      [
+       "2026-11-24T00:00:00",
+       807.0999755859375
+      ]
+     ],
+     "start": "2026-11-06T00:00:00",
+     "end": "2026-12-17T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 799.4625337024291,
+     "kind": "support",
+     "strength": 6
+    },
+    {
+     "price": 825.0387623241191,
+     "kind": "support",
+     "strength": 6
+    },
+    {
+     "price": 850.607130005387,
+     "kind": "resistance",
+     "strength": 8
+    },
+    {
+     "price": 874.790136274882,
+     "kind": "resistance",
+     "strength": 3
+    },
+    {
+     "price": 889.924684799822,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 919.6495485327291,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-04",
+     "kind": "earnings",
+     "label": "Résultats"
+    },
+    {
+     "date": "2027-03-30",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    }
+   ],
+   "stop": 811.1138839509513,
+   "target": 906.2142857142858,
+   "risk_reward": 2.5,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/3861.T_1d.png",
+   "key": "3861.T|1d",
+   "date": "2026-12-18",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "7974.T",
+    "name": "Nintendo Co., Ltd.",
+    "index": "nikkei225",
+    "region": "asia",
+    "currency": "JPY"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-17T00:00:00",
+   "close": 8559.0,
+   "score": 86.8,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 8716.6,
+    "sma50": 8554.1,
+    "sma200": 8081.446833496094,
+    "rsi": 48.36329665789557,
+    "mom": 15.0,
+    "vol_ratio": 0.7639316573426316,
+    "value_avg": 95118656445.0,
+    "atr": 325.284478225785,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-16T00:00:00",
+       8108.0
+      ]
+     ],
+     "start": "2026-12-14T00:00:00",
+     "end": "2026-12-16T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 8116.355975415936,
+     "kind": "support",
+     "strength": 5
+    },
+    {
+     "price": 8372.105753076605,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 8585.296560640283,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 8919.60409932156,
+     "kind": "resistance",
+     "strength": 5
+    },
+    {
+     "price": 9092.779151189854,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 9305.5,
+     "kind": "resistance",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-04",
+     "kind": "earnings",
+     "label": "Résultats"
+    },
+    {
+     "date": "2027-03-30",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    }
+   ],
+   "stop": 8108.0,
+   "target": 8585.296560640283,
+   "risk_reward": 0.06,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/7974.T_1d.png",
+   "key": "7974.T|1d",
    "date": "2026-12-18",
    "notified": true
   }
