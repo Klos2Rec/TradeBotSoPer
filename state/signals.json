@@ -14,7 +14,8 @@
   "MDT|1d": "2026-12-15",
   "9007.T|1d": "2026-12-16",
   "SGE.L|1d": "2026-12-16",
-  "BEI.DE|1d": "2026-12-16"
+  "BEI.DE|1d": "2026-12-16",
+  "KR|1d": "2026-12-18"
  },
  "history": [
   {
@@ -1740,6 +1741,114 @@
    "chart_path": "docs/charts/BEI.DE_1d.png",
    "key": "BEI.DE|1d",
    "date": "2026-12-16",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "KR",
+    "name": "Kroger",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-16T00:00:00",
+   "close": 67.3499984741211,
+   "score": 87.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 68.53116200764974,
+    "sma50": 66.68409065246583,
+    "sma200": 63.370734996795655,
+    "rsi": 48.75311414339513,
+    "mom": 0.40999603271484375,
+    "vol_ratio": 1.1626734400986785,
+    "value_avg": 466353448.0268097,
+    "atr": 2.0110221344758483,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "piercing",
+     "label": "Ligne pénétrante",
+     "status": "completed",
+     "confidence": 0.4,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-16T00:00:00",
+       65.30000305175781
+      ]
+     ],
+     "start": "2026-12-14T00:00:00",
+     "end": "2026-12-16T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 62.44472234295993,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 64.43965269641923,
+     "kind": "support",
+     "strength": 6
+    },
+    {
+     "price": 66.45999908447266,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 68.14595450675202,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 71.49962412087024,
+     "kind": "resistance",
+     "strength": 6
+    },
+    {
+     "price": 73.14999586829808,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-03-04",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 65.30000305175781,
+   "target": 68.14595450675202,
+   "risk_reward": 0.39,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/KR_1d.png",
+   "key": "KR|1d",
+   "date": "2026-12-18",
    "notified": true
   }
  ],
