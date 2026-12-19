@@ -17,7 +17,8 @@
   "BEI.DE|1d": "2026-12-16",
   "KR|1d": "2026-12-18",
   "3861.T|1d": "2026-12-18",
-  "7974.T|1d": "2026-12-18"
+  "7974.T|1d": "2026-12-18",
+  "ABT|1d": "2026-12-19"
  },
  "history": [
   {
@@ -2117,6 +2118,135 @@
    "chart_path": "docs/charts/7974.T_1d.png",
    "key": "7974.T|1d",
    "date": "2026-12-18",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "ABT",
+    "name": "Abbott Laboratories",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-18T00:00:00",
+   "close": 104.93000030517578,
+   "score": 97.5,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 105.81200002034505,
+    "sma50": 105.43459686279297,
+    "sma200": 99.81625823974609,
+    "rsi": 49.65734894480643,
+    "mom": 1.1200027465820312,
+    "vol_ratio": 2.33773320829785,
+    "value_avg": 782557870.4769287,
+    "atr": 2.7359694102601835,
+    "bars_since_cross": 1.0
+   },
+   "patterns": [
+    {
+     "name": "morning_star",
+     "label": "Étoile du matin",
+     "status": "completed",
+     "confidence": 0.5,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-16T00:00:00",
+       102.25
+      ]
+     ],
+     "start": "2026-12-14T00:00:00",
+     "end": "2026-12-16T00:00:00"
+    },
+    {
+     "name": "bullish_engulfing",
+     "label": "Avalement haussier",
+     "status": "completed",
+     "confidence": 0.45,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-16T00:00:00",
+       102.25
+      ]
+     ],
+     "start": "2026-12-14T00:00:00",
+     "end": "2026-12-16T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 99.6827443521471,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 102.35741289685836,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 103.90039332229489,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 106.3499984741211,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 109.16248678735167,
+     "kind": "resistance",
+     "strength": 4
+    },
+    {
+     "price": 111.56337909616603,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-15",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    },
+    {
+     "date": "2027-01-28",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 102.25,
+   "target": 106.3499984741211,
+   "risk_reward": 0.53,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/ABT_1d.png",
+   "key": "ABT|1d",
+   "date": "2026-12-19",
    "notified": true
   }
  ],
