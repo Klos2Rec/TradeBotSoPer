@@ -18,7 +18,12 @@
   "KR|1d": "2026-12-18",
   "3861.T|1d": "2026-12-18",
   "7974.T|1d": "2026-12-18",
-  "ABT|1d": "2026-12-19"
+  "ABT|1d": "2026-12-19",
+  "BNP.PA|1wk": "2026-12-19",
+  "GLE.PA|1wk": "2026-12-19",
+  "FME.DE|1wk": "2026-12-19",
+  "MNG.L|1wk": "2026-12-19",
+  "PLD|1wk": "2026-12-19"
  },
  "history": [
   {
@@ -2246,6 +2251,581 @@
    ],
    "chart_path": "docs/charts/ABT_1d.png",
    "key": "ABT|1d",
+   "date": "2026-12-19",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "BNP.PA",
+    "name": "BNP Paribas",
+    "index": "cac40",
+    "region": "europe",
+    "currency": "EUR"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-14T00:00:00",
+   "close": 92.29000091552734,
+   "score": 100.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 96.01102650960287,
+    "sma50": 91.07741455078126,
+    "sma200": 64.14791982650758,
+    "rsi": 49.47592113744994,
+    "mom": 2.3400039672851562,
+    "vol_ratio": 1.3735371562417662,
+    "value_avg": 1118407620.07294,
+    "atr": 5.443408946483725,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-14T00:00:00",
+       88.97000122070312
+      ]
+     ],
+     "start": "2026-11-30T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 76.98034632998811,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 81.87999725341797,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 91.49898590151518,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 94.17315930924492,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 97.0999984741211,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 103.0199966430664,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-02",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 88.97000122070312,
+   "target": 94.17315930924492,
+   "risk_reward": 0.57,
+   "warnings": [],
+   "chart_path": "docs/charts/BNP.PA_1wk.png",
+   "key": "BNP.PA|1wk",
+   "date": "2026-12-19",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "GLE.PA",
+    "name": "Société Générale",
+    "index": "cac40",
+    "region": "europe",
+    "currency": "EUR"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-14T00:00:00",
+   "close": 67.37000274658203,
+   "score": 100.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 70.63512051900229,
+    "sma50": 69.22414169311523,
+    "sma200": 40.218006982803345,
+    "rsi": 49.528354475771856,
+    "mom": 4.3300018310546875,
+    "vol_ratio": 1.7729421738261844,
+    "value_avg": 678220963.9383221,
+    "atr": 4.961253612313774,
+    "bars_since_cross": 1.0
+   },
+   "patterns": [
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-14T00:00:00",
+       63.16999816894531
+      ]
+     ],
+     "start": "2026-11-30T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 57.53771577698922,
+     "kind": "low_52w",
+     "strength": 4
+    },
+    {
+     "price": 58.59000015258789,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 63.17255665299856,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 69.94471185721359,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 72.99938819712786,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 75.32826067623074,
+     "kind": "resistance",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-04",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 63.16999816894531,
+   "target": 69.94471185721359,
+   "risk_reward": 0.61,
+   "warnings": [],
+   "chart_path": "docs/charts/GLE.PA_1wk.png",
+   "key": "GLE.PA|1wk",
+   "date": "2026-12-19",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "FME.DE",
+    "name": "Fresenius Medical Care",
+    "index": "dax40",
+    "region": "europe",
+    "currency": "EUR"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-14T00:00:00",
+   "close": 39.290000915527344,
+   "score": 100.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 39.97666651407878,
+    "sma50": 38.97087158203125,
+    "sma200": 38.29725666046143,
+    "rsi": 49.667692995148826,
+    "mom": 1.7900009155273438,
+    "vol_ratio": 1.3080156485993009,
+    "value_avg": 235838538.75917548,
+    "atr": 2.576361283970921,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "bullish_engulfing",
+     "label": "Avalement haussier",
+     "status": "completed",
+     "confidence": 0.45,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-14T00:00:00",
+       36.869998931884766
+      ]
+     ],
+     "start": "2026-11-30T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    },
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-11-30T00:00:00",
+       36.290000915527344
+      ]
+     ],
+     "start": "2026-11-16T00:00:00",
+     "end": "2026-11-30T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 36.87429526905951,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 37.64703716594497,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 38.307710818030664,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 39.36446906491576,
+     "kind": "resistance",
+     "strength": 4
+    },
+    {
+     "price": 40.21244523610062,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 42.3799991607666,
+     "kind": "resistance",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-23",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 36.869998931884766,
+   "target": 39.36446906491576,
+   "risk_reward": 0.03,
+   "warnings": [],
+   "chart_path": "docs/charts/FME.DE_1wk.png",
+   "key": "FME.DE|1wk",
+   "date": "2026-12-19",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "MNG.L",
+    "name": "M&G",
+    "index": "ftse100",
+    "region": "europe",
+    "currency": "GBp"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-14T00:00:00",
+   "close": 310.3999938964844,
+   "score": 100.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 330.9061767578125,
+    "sma50": 318.75799560546875,
+    "sma200": 242.28163665771484,
+    "rsi": 45.39416902112471,
+    "mom": 6.100006103515625,
+    "vol_ratio": 1.2789851138424846,
+    "value_avg": 7912317416.433517,
+    "atr": 15.73069550565232,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "morning_star",
+     "label": "Étoile du matin",
+     "status": "completed",
+     "confidence": 0.5,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-11-30T00:00:00",
+       316.5
+      ]
+     ],
+     "start": "2026-11-16T00:00:00",
+     "end": "2026-11-30T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 261.1485267211709,
+     "kind": "low_52w",
+     "strength": 4
+    },
+    {
+     "price": 278.7451233063535,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 302.29998779296875,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 324.28782056663755,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 335.29998779296875,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 360.0,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-03-11",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 278.93860288517976,
+   "target": 324.28782056663755,
+   "risk_reward": 0.44,
+   "warnings": [],
+   "chart_path": "docs/charts/MNG.L_1wk.png",
+   "key": "MNG.L|1wk",
+   "date": "2026-12-19",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "PLD",
+    "name": "Prologis",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-14T00:00:00",
+   "close": 128.86000061035156,
+   "score": 100.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 133.88009872436524,
+    "sma50": 133.515929107666,
+    "sma200": 114.83397239685058,
+    "rsi": 48.119150909929644,
+    "mom": 0.4590911865234375,
+    "vol_ratio": 1.9524477286984052,
+    "value_avg": 2644613108.097914,
+    "atr": 5.665368393625494,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.6158972124030501,
+     "neckline": 131.48475222067273,
+     "target": 141.81711668756452,
+     "points": [
+      [
+       "2026-10-19T00:00:00",
+       122.3918779977101
+      ],
+      [
+       "2026-11-02T00:00:00",
+       131.48475222067273
+      ],
+      [
+       "2026-11-16T00:00:00",
+       121.15238775378094
+      ]
+     ],
+     "start": "2026-10-19T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    },
+    {
+     "name": "morning_star",
+     "label": "Étoile du matin",
+     "status": "completed",
+     "confidence": 0.5,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-11-30T00:00:00",
+       124.92043094923659
+      ]
+     ],
+     "start": "2026-11-16T00:00:00",
+     "end": "2026-11-30T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 117.34828155595353,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 121.15238775378094,
+     "kind": "low_52w",
+     "strength": 7
+    },
+    {
+     "price": 124.11993496081399,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 127.04155509312962,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 133.46496866605403,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 139.47248732728744,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2026-12-16",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    },
+    {
+     "date": "2027-01-21",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 121.15238775378094,
+   "target": 141.81711668756452,
+   "risk_reward": 1.68,
+   "warnings": [],
+   "chart_path": "docs/charts/PLD_1wk.png",
+   "key": "PLD|1wk",
    "date": "2026-12-19",
    "notified": true
   }
