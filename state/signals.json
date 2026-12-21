@@ -23,7 +23,8 @@
   "GLE.PA|1wk": "2026-12-19",
   "FME.DE|1wk": "2026-12-19",
   "MNG.L|1wk": "2026-12-19",
-  "PLD|1wk": "2026-12-19"
+  "PLD|1wk": "2026-12-19",
+  "HWDN.L|1d": "2026-12-21"
  },
  "history": [
   {
@@ -2827,6 +2828,138 @@
    "chart_path": "docs/charts/PLD_1wk.png",
    "key": "PLD|1wk",
    "date": "2026-12-19",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "HWDN.L",
+    "name": "Howdens Joinery",
+    "index": "ftse100",
+    "region": "europe",
+    "currency": "GBp"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-21T00:00:00",
+   "close": 789.0,
+   "score": 88.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 809.3833333333333,
+    "sma50": 808.18796875,
+    "sma200": 795.6187564086914,
+    "rsi": 45.43424157274312,
+    "mom": 1.5,
+    "vol_ratio": 0.79123504905706,
+    "value_avg": 1039861930.625,
+    "atr": 15.87009299446881,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.6062554680664918,
+     "neckline": 799.0,
+     "target": 836.0,
+     "points": [
+      [
+       "2026-12-02T00:00:00",
+       762.0
+      ],
+      [
+       "2026-12-09T00:00:00",
+       799.0
+      ],
+      [
+       "2026-12-11T00:00:00",
+       772.0
+      ]
+     ],
+     "start": "2026-12-02T00:00:00",
+     "end": "2026-12-21T00:00:00"
+    },
+    {
+     "name": "morning_star",
+     "label": "Étoile du matin",
+     "status": "completed",
+     "confidence": 0.5,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-21T00:00:00",
+       781.0
+      ]
+     ],
+     "start": "2026-12-17T00:00:00",
+     "end": "2026-12-21T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 736.6182252557837,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 758.1297217134124,
+     "kind": "support",
+     "strength": 5
+    },
+    {
+     "price": 775.974369840802,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 793.947777586974,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 816.9566668875219,
+     "kind": "resistance",
+     "strength": 6
+    },
+    {
+     "price": 831.8886695415174,
+     "kind": "resistance",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-25",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 762.0,
+   "target": 836.0,
+   "risk_reward": 1.74,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/HWDN.L_1d.png",
+   "key": "HWDN.L|1d",
+   "date": "2026-12-21",
    "notified": true
   }
  ],
