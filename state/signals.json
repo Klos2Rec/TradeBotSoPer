@@ -24,7 +24,8 @@
   "FME.DE|1wk": "2026-12-19",
   "MNG.L|1wk": "2026-12-19",
   "PLD|1wk": "2026-12-19",
-  "HWDN.L|1d": "2026-12-21"
+  "HWDN.L|1d": "2026-12-21",
+  "DAL|1d": "2026-12-22"
  },
  "history": [
   {
@@ -2960,6 +2961,114 @@
    "chart_path": "docs/charts/HWDN.L_1d.png",
    "key": "HWDN.L|1d",
    "date": "2026-12-21",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "DAL",
+    "name": "Delta Air Lines",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-21T00:00:00",
+   "close": 82.20999908447266,
+   "score": 87.2,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 83.8076670328776,
+    "sma50": 82.39194244384765,
+    "sma200": 79.14759574890137,
+    "rsi": 49.611975880015585,
+    "mom": 1.5999984741210938,
+    "vol_ratio": 0.9306143893869241,
+    "value_avg": 463494673.08582306,
+    "atr": 2.8386207288403362,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "bullish_engulfing",
+     "label": "Avalement haussier",
+     "status": "completed",
+     "confidence": 0.45,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-17T00:00:00",
+       78.73999786376953
+      ]
+     ],
+     "start": "2026-12-15T00:00:00",
+     "end": "2026-12-17T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 76.00772680301577,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 78.04000091552734,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 80.16584359603097,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 83.38896225633377,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 85.6241465743577,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 87.01011502926224,
+     "kind": "resistance",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-13",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 78.73999786376953,
+   "target": 83.38896225633377,
+   "risk_reward": 0.34,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/DAL_1d.png",
+   "key": "DAL|1d",
+   "date": "2026-12-22",
    "notified": true
   }
  ],
