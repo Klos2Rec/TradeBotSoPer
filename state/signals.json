@@ -27,7 +27,8 @@
   "HWDN.L|1d": "2026-12-21",
   "DAL|1d": "2026-12-22",
   "BXP|1d": "2026-12-24",
-  "VMC|1d": "2026-12-24"
+  "VMC|1d": "2026-12-24",
+  "PSH.L|1d": "2026-12-24"
  },
  "history": [
   {
@@ -3311,6 +3312,129 @@
    ],
    "chart_path": "docs/charts/VMC_1d.png",
    "key": "VMC|1d",
+   "date": "2026-12-24",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "PSH.L",
+    "name": "Pershing Square Holdings",
+    "index": "ftse100",
+    "region": "europe",
+    "currency": "GBp"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-24T00:00:00",
+   "close": 4006.0,
+   "score": 88.1,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 3987.9136962890625,
+    "sma50": 3933.0939013671873,
+    "sma200": 3925.2936865234374,
+    "rsi": 49.387903268047296,
+    "mom": 80.170166015625,
+    "vol_ratio": 0.7368189021378344,
+    "value_avg": 732388521.9956299,
+    "atr": 209.44485480182212,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "triple_bottom",
+     "label": "Triple creux",
+     "status": "forming",
+     "confidence": 0.6298435802884066,
+     "neckline": 4061.8240374646653,
+     "target": 4417.808662451827,
+     "points": [
+      [
+       "2026-10-22T00:00:00",
+       3707.6676510699276
+      ],
+      [
+       "2026-11-23T00:00:00",
+       3705.839412477503
+      ],
+      [
+       "2026-12-03T00:00:00",
+       4061.8240374646653
+      ],
+      [
+       "2026-12-16T00:00:00",
+       3783.835940039164
+      ]
+     ],
+     "start": "2026-10-22T00:00:00",
+     "end": "2026-12-24T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 3581.8771006649763,
+     "kind": "low_52w",
+     "strength": 4
+    },
+    {
+     "price": 3709.0581176554847,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 3830.672475689675,
+     "kind": "support",
+     "strength": 7
+    },
+    {
+     "price": 4010.6480483083465,
+     "kind": "resistance",
+     "strength": 9
+    },
+    {
+     "price": 4208.076017107087,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 4346.211938857402,
+     "kind": "resistance",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-14",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    },
+    {
+     "date": "2027-02-18",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 3705.839412477503,
+   "target": 4417.808662451827,
+   "risk_reward": 1.37,
+   "warnings": [],
+   "chart_path": "docs/charts/PSH.L_1d.png",
+   "key": "PSH.L|1d",
    "date": "2026-12-24",
    "notified": true
   }
