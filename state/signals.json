@@ -25,7 +25,9 @@
   "MNG.L|1wk": "2026-12-19",
   "PLD|1wk": "2026-12-19",
   "HWDN.L|1d": "2026-12-21",
-  "DAL|1d": "2026-12-22"
+  "DAL|1d": "2026-12-22",
+  "BXP|1d": "2026-12-24",
+  "VMC|1d": "2026-12-24"
  },
  "history": [
   {
@@ -3069,6 +3071,247 @@
    "chart_path": "docs/charts/DAL_1d.png",
    "key": "DAL|1d",
    "date": "2026-12-22",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "BXP",
+    "name": "BXP, Inc.",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-22T00:00:00",
+   "close": 62.720001220703125,
+   "score": 97.5,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": true,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 62.88833312988281,
+    "sma50": 62.428399887084964,
+    "sma200": 61.524510536193844,
+    "rsi": 49.966567343904345,
+    "mom": 0.8899993896484375,
+    "vol_ratio": 1.2423961967140495,
+    "value_avg": 79384331.08537674,
+    "atr": 1.550563864234803,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "falling_wedge",
+     "label": "Biseau descendant",
+     "status": "forming",
+     "confidence": 0.5,
+     "neckline": 63.23141713780681,
+     "target": 67.0199966430664,
+     "points": [
+      [
+       "2026-08-18T00:00:00",
+       65.41940873918875
+      ],
+      [
+       "2026-10-14T00:00:00",
+       57.33000183105469
+      ],
+      [
+       "2026-11-05T00:00:00",
+       67.0199966430664
+      ],
+      [
+       "2026-11-24T00:00:00",
+       60.72999954223633
+      ],
+      [
+       "2026-11-25T00:00:00",
+       64.80999755859375
+      ],
+      [
+       "2026-12-14T00:00:00",
+       64.13999938964844
+      ]
+     ],
+     "start": "2026-08-18T00:00:00",
+     "end": "2026-12-22T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 58.96933440728894,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 60.541705433772634,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 61.59617181487081,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 62.88737857101048,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 64.87368991285658,
+     "kind": "resistance",
+     "strength": 5
+    },
+    {
+     "price": 66.48833474625418,
+     "kind": "resistance",
+     "strength": 4
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2026-12-31",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    },
+    {
+     "date": "2027-01-26",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 59.61887349223352,
+   "target": 67.0199966430664,
+   "risk_reward": 1.39,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/BXP_1d.png",
+   "key": "BXP|1d",
+   "date": "2026-12-24",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "VMC",
+    "name": "Vulcan Materials Company",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-22T00:00:00",
+   "close": 278.44000244140625,
+   "score": 87.2,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 282.5069976806641,
+    "sma50": 277.10459503173826,
+    "sma200": 275.3883519744873,
+    "rsi": 48.12988745858532,
+    "mom": 0.290008544921875,
+    "vol_ratio": 0.6624226199796072,
+    "value_avg": 371748155.36209106,
+    "atr": 7.6042916459381695,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "bullish_engulfing",
+     "label": "Avalement haussier",
+     "status": "completed",
+     "confidence": 0.45,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-21T00:00:00",
+       276.04998779296875
+      ]
+     ],
+     "start": "2026-12-17T00:00:00",
+     "end": "2026-12-21T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 259.50183922502225,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 268.5585815015275,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 281.1450666839453,
+     "kind": "resistance",
+     "strength": 5
+    },
+    {
+     "price": 287.91354681682196,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 294.6054512322827,
+     "kind": "resistance",
+     "strength": 4
+    },
+    {
+     "price": 302.2123674678423,
+     "kind": "resistance",
+     "strength": 3
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-16",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 276.04998779296875,
+   "target": 281.1450666839453,
+   "risk_reward": 1.13,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/VMC_1d.png",
+   "key": "VMC|1d",
+   "date": "2026-12-24",
    "notified": true
   }
  ],
