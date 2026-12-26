@@ -28,7 +28,8 @@
   "DAL|1d": "2026-12-22",
   "BXP|1d": "2026-12-24",
   "VMC|1d": "2026-12-24",
-  "PSH.L|1d": "2026-12-24"
+  "PSH.L|1d": "2026-12-24",
+  "VTRS|1d": "2026-12-26"
  },
  "history": [
   {
@@ -3436,6 +3437,112 @@
    "chart_path": "docs/charts/PSH.L_1d.png",
    "key": "PSH.L|1d",
    "date": "2026-12-24",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "VTRS",
+    "name": "Viatris",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-24T00:00:00",
+   "close": 19.579999923706055,
+   "score": 91.8,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 19.863968912760416,
+    "sma50": 19.488420181274414,
+    "sma200": 16.73211712837219,
+    "rsi": 49.47740462037053,
+    "mom": 0.2700004577636719,
+    "vol_ratio": 0.2627499131139629,
+    "value_avg": 180813130.5960083,
+    "atr": 0.5149910969372863,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-24T00:00:00",
+       19.479999542236328
+      ]
+     ],
+     "start": "2026-12-22T00:00:00",
+     "end": "2026-12-24T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 17.78833170328878,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 18.229427312903674,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 18.607689411133798,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 19.311222085990405,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 20.670000076293945,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 21.070402776983038,
+     "kind": "high_52w",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-25",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 19.479999542236328,
+   "target": 20.670000076293945,
+   "risk_reward": 10.9,
+   "warnings": [],
+   "chart_path": "docs/charts/VTRS_1d.png",
+   "key": "VTRS|1d",
+   "date": "2026-12-26",
    "notified": true
   }
  ],
