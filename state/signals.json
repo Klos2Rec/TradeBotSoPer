@@ -29,7 +29,9 @@
   "BXP|1d": "2026-12-24",
   "VMC|1d": "2026-12-24",
   "PSH.L|1d": "2026-12-24",
-  "VTRS|1d": "2026-12-26"
+  "VTRS|1d": "2026-12-26",
+  "IVZ|1wk": "2026-12-26",
+  "ACA.PA|1wk": "2026-12-26"
  },
  "history": [
   {
@@ -3542,6 +3544,270 @@
    "warnings": [],
    "chart_path": "docs/charts/VTRS_1d.png",
    "key": "VTRS|1d",
+   "date": "2026-12-26",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "IVZ",
+    "name": "Invesco",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-21T00:00:00",
+   "close": 28.299999237060547,
+   "score": 93.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 29.104307556152342,
+    "sma50": 27.600357208251953,
+    "sma200": 18.780995807647706,
+    "rsi": 49.57046376454198,
+    "mom": 0.3129596710205078,
+    "vol_ratio": 0.6608519786920021,
+    "value_avg": 772502160.3651047,
+    "atr": 1.9469336356767954,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "triple_bottom",
+     "label": "Triple creux",
+     "status": "forming",
+     "confidence": 0.6098688362656333,
+     "neckline": 28.732925056765783,
+     "target": 36.12129149290164,
+     "points": [
+      [
+       "2025-11-17T00:00:00",
+       21.445378224406255
+      ],
+      [
+       "2026-01-19T00:00:00",
+       28.732925056765783
+      ],
+      [
+       "2026-03-09T00:00:00",
+       21.92170159299206
+      ],
+      [
+       "2026-04-06T00:00:00",
+       21.344558620629925
+      ]
+     ],
+     "start": "2025-11-17T00:00:00",
+     "end": "2026-12-21T00:00:00"
+    },
+    {
+     "name": "hammer",
+     "label": "Marteau",
+     "status": "completed",
+     "confidence": 0.35,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-14T00:00:00",
+       26.1200008392334
+      ]
+     ],
+     "start": "2026-11-30T00:00:00",
+     "end": "2026-12-14T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 25.22801460924041,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 26.309999465942383,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 28.732925056765783,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 29.456793520287874,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 30.139999389648438,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 33.405804689306045,
+     "kind": "high_52w",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-26",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 24.406131965706955,
+   "target": 36.12129149290164,
+   "risk_reward": 2.01,
+   "warnings": [],
+   "chart_path": "docs/charts/IVZ_1wk.png",
+   "key": "IVZ|1wk",
+   "date": "2026-12-26",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "ACA.PA",
+    "name": "Crédit Agricole",
+    "index": "cac40",
+    "region": "europe",
+    "currency": "EUR"
+   },
+   "timeframe": "1wk",
+   "asof": "2026-12-21T00:00:00",
+   "close": 15.720000267028809,
+   "score": 92.8,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": true
+   },
+   "values": {
+    "sma30": 16.733922131856282,
+    "sma50": 16.271342830657957,
+    "sma200": 12.758398067951202,
+    "rsi": 45.887106984431036,
+    "mom": 0.005000114440917969,
+    "vol_ratio": 0.5727089543245344,
+    "value_avg": 407640123.3228618,
+    "atr": 0.7977028991859942,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.5534438632516527,
+     "neckline": 16.048208236694336,
+     "target": 18.074544508455933,
+     "points": [
+      [
+       "2026-03-23T00:00:00",
+       14.021871964932739
+      ],
+      [
+       "2026-04-13T00:00:00",
+       16.048208236694336
+      ],
+      [
+       "2026-04-27T00:00:00",
+       14.428041301006898
+      ]
+     ],
+     "start": "2026-03-23T00:00:00",
+     "end": "2026-12-21T00:00:00"
+    },
+    {
+     "name": "bullish_engulfing",
+     "label": "Avalement haussier",
+     "status": "completed",
+     "confidence": 0.45,
+     "neckline": null,
+     "target": null,
+     "points": [
+      [
+       "2026-12-21T00:00:00",
+       15.21500015258789
+      ]
+     ],
+     "start": "2026-12-07T00:00:00",
+     "end": "2026-12-21T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 14.021871964932739,
+     "kind": "low_52w",
+     "strength": 5
+    },
+    {
+     "price": 14.575628072778562,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 15.019430395246951,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 15.47956950775802,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 16.13660430908203,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 17.280254572334197,
+     "kind": "resistance",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-04",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 14.12459446865682,
+   "target": 18.074544508455933,
+   "risk_reward": 1.48,
+   "warnings": [],
+   "chart_path": "docs/charts/ACA.PA_1wk.png",
+   "key": "ACA.PA|1wk",
    "date": "2026-12-26",
    "notified": true
   }
