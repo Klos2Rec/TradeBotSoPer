@@ -31,7 +31,8 @@
   "PSH.L|1d": "2026-12-24",
   "VTRS|1d": "2026-12-26",
   "IVZ|1wk": "2026-12-26",
-  "ACA.PA|1wk": "2026-12-26"
+  "ACA.PA|1wk": "2026-12-26",
+  "6988.T|1d": "2026-12-28"
  },
  "history": [
   {
@@ -3809,6 +3810,127 @@
    "chart_path": "docs/charts/ACA.PA_1wk.png",
    "key": "ACA.PA|1wk",
    "date": "2026-12-26",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "6988.T",
+    "name": "Nitto Denko",
+    "index": "nikkei225",
+    "region": "asia",
+    "currency": "JPY"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-25T00:00:00",
+   "close": 3599.0,
+   "score": 92.8,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 3619.4,
+    "sma50": 3577.98,
+    "sma200": 3316.2096789550783,
+    "rsi": 49.00679707522845,
+    "mom": 21.0,
+    "vol_ratio": 0.27596386918878013,
+    "value_avg": 9812367210.0,
+    "atr": 81.0661007438641,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.5642682180036742,
+     "neckline": 3605.0,
+     "target": 3944.0,
+     "points": [
+      [
+       "2026-11-06T00:00:00",
+       3266.0
+      ],
+      [
+       "2026-11-18T00:00:00",
+       3605.0
+      ],
+      [
+       "2026-11-24T00:00:00",
+       3350.0
+      ]
+     ],
+     "start": "2026-11-06T00:00:00",
+     "end": "2026-12-25T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 3322.254281269061,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 3372.7143783343213,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 3525.5270428392373,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 3608.0999479840334,
+     "kind": "resistance",
+     "strength": 5
+    },
+    {
+     "price": 3747.56087648421,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 3915.0,
+     "kind": "high_52w",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-25",
+     "kind": "earnings",
+     "label": "Résultats"
+    },
+    {
+     "date": "2027-03-30",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    }
+   ],
+   "stop": 3436.8677985122717,
+   "target": 3944.0,
+   "risk_reward": 2.13,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/6988.T_1d.png",
+   "key": "6988.T|1d",
+   "date": "2026-12-28",
    "notified": true
   }
  ],
