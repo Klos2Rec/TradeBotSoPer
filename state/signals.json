@@ -32,7 +32,8 @@
   "VTRS|1d": "2026-12-26",
   "IVZ|1wk": "2026-12-26",
   "ACA.PA|1wk": "2026-12-26",
-  "6988.T|1d": "2026-12-28"
+  "6988.T|1d": "2026-12-28",
+  "8309.T|1d": "2026-12-29"
  },
  "history": [
   {
@@ -3931,6 +3932,127 @@
    "chart_path": "docs/charts/6988.T_1d.png",
    "key": "6988.T|1d",
    "date": "2026-12-28",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "8309.T",
+    "name": "Sumitomo Mitsui Trust Holdings, Inc.",
+    "index": "nikkei225",
+    "region": "asia",
+    "currency": "JPY"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-28T00:00:00",
+   "close": 1635.0,
+   "score": 88.2,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 1660.05,
+    "sma50": 1654.83,
+    "sma200": 1545.8808868408203,
+    "rsi": 48.817674943937334,
+    "mom": 20.0,
+    "vol_ratio": 0.42786041944359654,
+    "value_avg": 15665446752.5,
+    "atr": 41.568085733972694,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.6435043845404352,
+     "neckline": 1681.0,
+     "target": 1822.5,
+     "points": [
+      [
+       "2026-10-23T00:00:00",
+       1539.5
+      ],
+      [
+       "2026-11-05T00:00:00",
+       1681.0
+      ],
+      [
+       "2026-11-06T00:00:00",
+       1542.5
+      ]
+     ],
+     "start": "2026-10-23T00:00:00",
+     "end": "2026-12-28T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 1536.9888732073202,
+     "kind": "support",
+     "strength": 5
+    },
+    {
+     "price": 1569.6244466902858,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 1618.0,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 1653.5087672913085,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 1712.1455915542656,
+     "kind": "resistance",
+     "strength": 3
+    },
+    {
+     "price": 1755.2692607556808,
+     "kind": "resistance",
+     "strength": 3
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-29",
+     "kind": "earnings",
+     "label": "Résultats"
+    },
+    {
+     "date": "2027-03-30",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    }
+   ],
+   "stop": 1551.8638285320546,
+   "target": 1822.5,
+   "risk_reward": 2.26,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/8309.T_1d.png",
+   "key": "8309.T|1d",
+   "date": "2026-12-29",
    "notified": true
   }
  ],
