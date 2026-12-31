@@ -34,7 +34,8 @@
   "ACA.PA|1wk": "2026-12-26",
   "6988.T|1d": "2026-12-28",
   "8309.T|1d": "2026-12-29",
-  "SHW|1d": "2026-12-31"
+  "SHW|1d": "2026-12-31",
+  "9983.T|1d": "2026-12-31"
  },
  "history": [
   {
@@ -4173,6 +4174,127 @@
    ],
    "chart_path": "docs/charts/SHW_1d.png",
    "key": "SHW|1d",
+   "date": "2026-12-31",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "9983.T",
+    "name": "Fast Retailing Co., Ltd.",
+    "index": "nikkei225",
+    "region": "asia",
+    "currency": "JPY"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-30T00:00:00",
+   "close": 76500.0,
+   "score": 88.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": false,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 79609.33333333333,
+    "sma50": 78896.8,
+    "sma200": 74947.6000390625,
+    "rsi": 44.95095842125822,
+    "mom": 970.0,
+    "vol_ratio": 0.8017088153668652,
+    "value_avg": 74481764050.0,
+    "atr": 1793.3798218361997,
+    "bars_since_cross": 0.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.5968085106382979,
+     "neckline": 77710.0,
+     "target": 83980.0,
+     "points": [
+      [
+       "2026-10-13T00:00:00",
+       71440.0
+      ],
+      [
+       "2026-10-23T00:00:00",
+       77710.0
+      ],
+      [
+       "2026-10-29T00:00:00",
+       72580.0
+      ]
+     ],
+     "start": "2026-10-13T00:00:00",
+     "end": "2026-12-30T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 68764.08993166403,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 71440.0,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 72580.0,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 74884.6817754504,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 77294.72091590811,
+     "kind": "resistance",
+     "strength": 4
+    },
+    {
+     "price": 81680.35862692093,
+     "kind": "resistance",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-14",
+     "kind": "earnings",
+     "label": "Résultats"
+    },
+    {
+     "date": "2027-02-25",
+     "kind": "dividend",
+     "label": "Ex-dividende"
+    }
+   ],
+   "stop": 72913.2403563276,
+   "target": 83980.0,
+   "risk_reward": 2.09,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/9983.T_1d.png",
+   "key": "9983.T|1d",
    "date": "2026-12-31",
    "notified": true
   }
