@@ -35,7 +35,10 @@
   "6988.T|1d": "2026-12-28",
   "8309.T|1d": "2026-12-29",
   "SHW|1d": "2026-12-31",
-  "9983.T|1d": "2026-12-31"
+  "9983.T|1d": "2026-12-31",
+  "NDSN|1d": "2027-01-01",
+  "BRO|1d": "2027-01-01",
+  "KO|1d": "2027-01-01"
  },
  "history": [
   {
@@ -4296,6 +4299,362 @@
    "chart_path": "docs/charts/9983.T_1d.png",
    "key": "9983.T|1d",
    "date": "2026-12-31",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "NDSN",
+    "name": "Nordson Corporation",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-30T00:00:00",
+   "close": 322.94000244140625,
+   "score": 93.1,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 324.2337412516276,
+    "sma50": 323.8045849609375,
+    "sma200": 302.1425469970703,
+    "rsi": 48.48233495711175,
+    "mom": 4.771209716796875,
+    "vol_ratio": 0.5311197177886868,
+    "value_avg": 131852276.71188354,
+    "atr": 7.580244268437186,
+    "bars_since_cross": 1.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.6167570154972467,
+     "neckline": 329.266679457352,
+     "target": 353.5862917964506,
+     "points": [
+      [
+       "2026-11-06T00:00:00",
+       307.988272306165
+      ],
+      [
+       "2026-11-12T00:00:00",
+       329.266679457352
+      ],
+      [
+       "2026-11-20T00:00:00",
+       304.94706711825336
+      ]
+     ],
+     "start": "2026-11-06T00:00:00",
+     "end": "2026-12-30T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 284.68570293464813,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 292.7661869370711,
+     "kind": "support",
+     "strength": 2
+    },
+    {
+     "price": 304.476337716311,
+     "kind": "support",
+     "strength": 6
+    },
+    {
+     "price": 312.1617703303526,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 321.2797802047776,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 339.69648102216496,
+     "kind": "high_52w",
+     "strength": 6
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-17",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 307.7795139045319,
+   "target": 353.5862917964506,
+   "risk_reward": 2.02,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/NDSN_1d.png",
+   "key": "NDSN|1d",
+   "date": "2027-01-01",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "BRO",
+    "name": "Brown & Brown",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-30T00:00:00",
+   "close": 73.2300033569336,
+   "score": 93.0,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 74.0750005086263,
+    "sma50": 72.89492126464843,
+    "sma200": 66.67968593597412,
+    "rsi": 49.634195804760736,
+    "mom": 0.8000030517578125,
+    "vol_ratio": 0.690137243201773,
+    "value_avg": 151115984.58480835,
+    "atr": 1.6428903529732044,
+    "bars_since_cross": 3.0
+   },
+   "patterns": [
+    {
+     "name": "inverse_head_shoulders",
+     "label": "Épaule-Tête-Épaule inversée",
+     "status": "forming",
+     "confidence": 0.6,
+     "neckline": 74.82797269353458,
+     "target": 90.61756361905583,
+     "points": [
+      [
+       "2026-08-17T00:00:00",
+       68.53560563473579
+      ],
+      [
+       "2026-08-24T00:00:00",
+       74.58022385560173
+      ],
+      [
+       "2026-09-29T00:00:00",
+       58.86022530028633
+      ],
+      [
+       "2026-10-23T00:00:00",
+       74.6999227323558
+      ],
+      [
+       "2026-10-28T00:00:00",
+       64.7053603385428
+      ]
+     ],
+     "start": "2026-08-17T00:00:00",
+     "end": "2026-12-30T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 68.54159348706729,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 70.325772156658,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 74.38011004323884,
+     "kind": "resistance",
+     "strength": 6
+    },
+    {
+     "price": 76.06999969482422,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 78.87999725341797,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 80.43539950234269,
+     "kind": "high_52w",
+     "strength": 1
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-01-25",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 69.94422265098719,
+   "target": 90.61756361905583,
+   "risk_reward": 5.29,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/BRO_1d.png",
+   "key": "BRO|1d",
+   "date": "2027-01-01",
+   "notified": true
+  },
+  {
+   "instrument": {
+    "ticker": "KO",
+    "name": "Coca-Cola Company (The)",
+    "index": "sp500",
+    "region": "usa",
+    "currency": "USD"
+   },
+   "timeframe": "1d",
+   "asof": "2026-12-30T00:00:00",
+   "close": 94.11000061035156,
+   "score": 92.8,
+   "passed": true,
+   "criteria": {
+    "trend_ma_order": true,
+    "rsi_range": true,
+    "momentum_cross": true,
+    "liquidity": true,
+    "volume_confirmation": false,
+    "no_divergence": true,
+    "reversal_pattern": true,
+    "weekly_trend": true,
+    "market_regime": false
+   },
+   "values": {
+    "sma30": 95.0326535542806,
+    "sma50": 94.83433288574219,
+    "sma200": 85.09038372039795,
+    "rsi": 48.41228723024512,
+    "mom": 0.779998779296875,
+    "vol_ratio": 0.507047737579764,
+    "value_avg": 1628153128.238182,
+    "atr": 1.3504755069275287,
+    "bars_since_cross": 2.0
+   },
+   "patterns": [
+    {
+     "name": "double_bottom",
+     "label": "Double creux",
+     "status": "forming",
+     "confidence": 0.5609443878018425,
+     "neckline": 96.85198999945302,
+     "target": 103.62436959508527,
+     "points": [
+      [
+       "2026-10-28T00:00:00",
+       90.07961040382078
+      ],
+      [
+       "2026-11-05T00:00:00",
+       96.85198999945302
+      ],
+      [
+       "2026-11-06T00:00:00",
+       92.48623885914591
+      ]
+     ],
+     "start": "2026-10-28T00:00:00",
+     "end": "2026-12-30T00:00:00"
+    }
+   ],
+   "levels": [
+    {
+     "price": 86.41149610059526,
+     "kind": "support",
+     "strength": 1
+    },
+    {
+     "price": 89.5387900351796,
+     "kind": "support",
+     "strength": 4
+    },
+    {
+     "price": 91.86990016684803,
+     "kind": "support",
+     "strength": 3
+    },
+    {
+     "price": 94.22657498509135,
+     "kind": "resistance",
+     "strength": 2
+    },
+    {
+     "price": 97.19000244140625,
+     "kind": "resistance",
+     "strength": 1
+    },
+    {
+     "price": 100.00447847761956,
+     "kind": "high_52w",
+     "strength": 2
+    }
+   ],
+   "divergence": {
+    "bullish": false,
+    "bearish": false,
+    "details": []
+   },
+   "events": [
+    {
+     "date": "2027-02-09",
+     "kind": "earnings",
+     "label": "Résultats"
+    }
+   ],
+   "stop": 91.4090495964965,
+   "target": 103.62436959508527,
+   "risk_reward": 3.52,
+   "warnings": [
+    "Indice de référence sous sa MM200 (marché baissier)"
+   ],
+   "chart_path": "docs/charts/KO_1d.png",
+   "key": "KO|1d",
+   "date": "2027-01-01",
    "notified": true
   }
  ],
